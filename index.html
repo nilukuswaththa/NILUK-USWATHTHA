@@ -401,7 +401,7 @@
       color: #0b0b0d;
     }
 
-    /* Side Photo Strips */
+    /* Side Photo Strips (Desktop) */
     .side-strips {
       position: fixed;
       top: 74px;
@@ -481,10 +481,53 @@
       100% { transform: translateY(0); }
     }
 
+    /* Mobile Horizontal Strip */
+    .mobile-strip {
+      display: none;
+    }
+
     @media (max-width: 1380px) {
       .side-strips {
         display: none;
       }
+
+      .mobile-strip {
+        display: block;
+        overflow: hidden;
+        padding: 0.75rem 0;
+        border-top: 1px solid var(--border-soft);
+        border-bottom: 1px solid var(--border-soft);
+        background: rgba(17, 17, 21, 0.75);
+        mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+      }
+
+      .mobile-track {
+        display: flex;
+        gap: 0.65rem;
+        width: max-content;
+        animation: stripLeft 28s linear infinite;
+      }
+
+      .mobile-strip:hover .mobile-track {
+        animation-play-state: paused;
+      }
+
+      .mobile-photo {
+        width: 96px;
+        height: 116px;
+        flex: 0 0 auto;
+        object-fit: cover;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        cursor: zoom-in;
+        display: block;
+      }
+    }
+
+    @keyframes stripLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     .profile-meta {
@@ -847,7 +890,7 @@
   </style>
 </head>
 <body>
-  <!-- Left & Right Side Photo Strips -->
+  <!-- Left & Right Side Photo Strips (Desktop) -->
   <aside class="side-strips left" aria-label="Gallery left">
     <div class="side-track">
       <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
@@ -949,6 +992,29 @@
       </div>
     </section>
 
+    <!-- Mobile Horizontal Strip (under Hero) -->
+    <div class="mobile-strip" aria-label="Photo gallery strip">
+      <div class="mobile-track">
+        <img src="1.jpg" alt="Gallery Photo 1" class="mobile-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="mobile-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="mobile-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="mobile-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="mobile-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="mobile-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="mobile-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="mobile-photo" />
+        <!-- Seamless loop duplicate -->
+        <img src="1.jpg" alt="Gallery Photo 1" class="mobile-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="mobile-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="mobile-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="mobile-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="mobile-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="mobile-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="mobile-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="mobile-photo" />
+      </div>
+    </div>
+
     <!-- About & Statement -->
     <section id="about">
       <div class="container reveal">
@@ -1013,7 +1079,7 @@
         <div class="tab-panel active" id="tab-bands">
           <div class="grid-3">
             <div class="card">
-              <img src="seven.jpeg" alt="Seven Notes Live Band Dubai" class="card-photo" />
+              <img src="island.jpeg" alt="Seven Notes Live Band Dubai" class="card-photo" />
               <h3 data-i18n="band1_t">Seven Notes Live Band Dubai</h3>
               <span class="meta" data-i18n="band1_m">Bass Guitarist | 2021 – Present</span>
               <p data-i18n="band1_d">Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.</p>
@@ -1442,7 +1508,7 @@
       document.body.style.overflow = "";
     }
 
-    document.querySelectorAll(".card-photo, .hero-photo, .side-photo").forEach(img => {
+    document.querySelectorAll(".card-photo, .hero-photo, .side-photo, .mobile-photo").forEach(img => {
       img.addEventListener("click", () => openLightbox(img));
     });
 
