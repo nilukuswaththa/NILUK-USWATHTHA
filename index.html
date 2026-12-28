@@ -401,6 +401,92 @@
       color: #0b0b0d;
     }
 
+    /* Side Photo Strips */
+    .side-strips {
+      position: fixed;
+      top: 74px;
+      bottom: 0;
+      width: 132px;
+      z-index: 40;
+      pointer-events: none;
+      overflow: hidden;
+      padding: 0.75rem 0;
+      mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+      -webkit-mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+    }
+
+    .side-strips.left {
+      left: 0.65rem;
+    }
+
+    .side-strips.right {
+      right: 0.65rem;
+    }
+
+    html[dir="rtl"] .side-strips.left {
+      left: auto;
+      right: 0.65rem;
+    }
+
+    html[dir="rtl"] .side-strips.right {
+      right: auto;
+      left: 0.65rem;
+    }
+
+    .side-track {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      pointer-events: auto;
+    }
+
+    .side-strips.left .side-track {
+      animation: stripUp 34s linear infinite;
+    }
+
+    .side-strips.right .side-track {
+      animation: stripDown 38s linear infinite;
+    }
+
+    .side-strips:hover .side-track {
+      animation-play-state: paused;
+    }
+
+    .side-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+      cursor: zoom-in;
+      opacity: 0.86;
+      transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
+      display: block;
+    }
+
+    .side-photo:hover {
+      opacity: 1;
+      transform: scale(1.04);
+      border-color: var(--gold-light);
+    }
+
+    @keyframes stripUp {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-50%); }
+    }
+
+    @keyframes stripDown {
+      0% { transform: translateY(-50%); }
+      100% { transform: translateY(0); }
+    }
+
+    @media (max-width: 1380px) {
+      .side-strips {
+        display: none;
+      }
+    }
+
     .profile-meta {
       display: grid;
       gap: 0.45rem;
@@ -761,6 +847,35 @@
   </style>
 </head>
 <body>
+  <!-- Left & Right Side Photo Strips -->
+  <aside class="side-strips left" aria-label="Gallery left">
+    <div class="side-track">
+      <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
+      <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
+      <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
+      <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
+      <!-- Seamless loop duplicate -->
+      <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
+      <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
+      <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
+      <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
+    </div>
+  </aside>
+
+  <aside class="side-strips right" aria-label="Gallery right">
+    <div class="side-track">
+      <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
+      <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
+      <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
+      <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
+      <!-- Seamless loop duplicate -->
+      <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
+      <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
+      <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
+      <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
+    </div>
+  </aside>
+
   <header>
     <div class="container nav">
       <a href="#top" class="brand">NILUK USWATHTHA</a>
@@ -1161,6 +1276,7 @@
 
         <div class="grid-2">
           <div class="card">
+            <img src="kumaran.jpeg" alt="Kala Vibhushan Golden Award 2025" class="card-photo" />
             <h3 data-i18n="award1_title">Kala Vibhushan Golden Award 2025</h3>
             <span class="meta" data-i18n="award1_meta">National Recognition</span>
             <p data-i18n="award1_desc">Honored for over two decades of dedication, artistry, and contribution to Sri Lankan and international music.</p>
@@ -1326,7 +1442,7 @@
       document.body.style.overflow = "";
     }
 
-    document.querySelectorAll(".card-photo, .hero-photo").forEach(img => {
+    document.querySelectorAll(".card-photo, .hero-photo, .side-photo").forEach(img => {
       img.addEventListener("click", () => openLightbox(img));
     });
 
