@@ -313,6 +313,92 @@
       margin-bottom: 1.2rem;
       display: block;
       filter: contrast(1.05);
+      cursor: zoom-in;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .hero-photo:hover {
+      transform: scale(1.015);
+      border-color: var(--gold);
+    }
+
+    .card-photo {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      margin-bottom: 0.9rem;
+      display: block;
+      cursor: zoom-in;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card-photo:hover {
+      transform: scale(1.02);
+      border-color: var(--gold);
+    }
+
+    /* Photo Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background: rgba(5, 5, 7, 0.92);
+      backdrop-filter: blur(10px);
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(960px, 100%);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .lightbox-caption {
+      color: var(--gold-light);
+      font-size: 0.92rem;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 1.25rem;
+      right: 1.25rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--gold-light);
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover {
+      background: var(--gold);
+      color: #0b0b0d;
     }
 
     .profile-meta {
@@ -812,16 +898,19 @@
         <div class="tab-panel active" id="tab-bands">
           <div class="grid-3">
             <div class="card">
+              <img src="seven.jpeg" alt="Seven Notes Live Band Dubai" class="card-photo" />
               <h3 data-i18n="band1_t">Seven Notes Live Band Dubai</h3>
               <span class="meta" data-i18n="band1_m">Bass Guitarist | 2021 – Present</span>
               <p data-i18n="band1_d">Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.</p>
             </div>
             <div class="card">
+              <img src="ravi-and-the-clan.jpg" alt="Rajiv Sebastian — Rajiv and the Clan" class="card-photo" />
               <h3 data-i18n="band2_t">Rajiv Sebastian — Rajiv and the Clan</h3>
               <span class="meta" data-i18n="band2_m">Bass Guitarist | Dec 2015 – Jan 2021</span>
               <p data-i18n="band2_d">Major national & international concerts, studio sessions, and classic Sri Lankan 70s pop and baila productions.</p>
             </div>
             <div class="card">
+              <img src="superstar.jpg" alt="Mahinda Silva with Superstars" class="card-photo" />
               <h3 data-i18n="band3_t">Mahinda Silva with Superstars</h3>
               <span class="meta" data-i18n="band3_m">Bass Guitarist | 2012 – Nov 2014</span>
               <p data-i18n="band3_d">Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.</p>
@@ -847,20 +936,23 @@
         <div class="tab-panel" id="tab-tv">
           <div class="grid-3">
             <div class="card">
+              <img src="tnl-ridma.jpg" alt="TNL TV Dialog Ridma Rathriya" class="card-photo" />
               <h3 data-i18n="tv1_t">TNL TV — Dialog Ridma Rathriya</h3>
               <span class="meta" data-i18n="tv1_m">Official Bass Guitarist | 2015 – 2020</span>
               <p data-i18n="tv1_d">Five years performing alongside leading Sri Lankan artists in major televised live music presentations.</p>
               <div class="link-group">
-  <a class="press-link" href="https://youtu.be/2ayg8ymG5qs?is=no5GeJ_7TB5SM13g" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
-  <a class="press-link" href="https://youtu.be/dnKRUagSHEI?is=CihQSk4dbHTEfauO" target="_blank" rel="noopener">Clip 2 &#8599;</a>
-</div>
+                <a class="press-link" href="https://youtu.be/2ayg8ymG5qs?is=no5GeJ_7TB5SM13g" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+                <a class="press-link" href="https://youtu.be/dnKRUagSHEI?is=CihQSk4dbHTEfauO" target="_blank" rel="noopener">Clip 2 &#8599;</a>
+              </div>
             </div>
             <div class="card">
+              <img src="swarnavahini.jpg" alt="Swarnavahini" class="card-photo" />
               <h3 data-i18n="tv2_t">Swarnavahini</h3>
               <span class="meta" data-i18n="tv2_m">Hathdinnath Tharu & My Family | 2014 – 2020</span>
               <p data-i18n="tv2_d">Regular performing bass guitarist with the live bands of prime-time television music and entertainment programs.</p>
             </div>
             <div class="card">
+              <img src="rupavahini-thala.jpg" alt="Rupavahini Thala Bashana" class="card-photo" />
               <h3 data-i18n="tv3_t">Rupavahini — Thala Bashana</h3>
               <span class="meta" data-i18n="tv3_m">Live Music Bass Guitar</span>
               <p data-i18n="tv3_d">Performed bass guitar with the live band of <em>Thala Bashana</em>, telecast on Rupavahini.</p>
@@ -869,6 +961,7 @@
               </div>
             </div>
             <div class="card">
+              <img src="rupavahini2-thala.jpg" alt="Rupavahini Peo Rhythm Chat" class="card-photo" />
               <h3 data-i18n="tv4_t">Rupavahini — Peo Rhythm Chat</h3>
               <span class="meta" data-i18n="tv4_m">Rajiv and the Clan</span>
               <p data-i18n="tv4_d">Played bass guitar with Rajiv and the Clan, the famous Sri Lankan pop band of the 1970s, on Rupavahini's <em>Peo Rhythm Chat</em>.</p>
@@ -877,6 +970,7 @@
               </div>
             </div>
             <div class="card">
+              <img src="tv1.jpg" alt="TV 1 Roba Eve" class="card-photo" />
               <h3 data-i18n="tv5_t">TV 1 — Roba Eve</h3>
               <span class="meta" data-i18n="tv5_m">Live Music Television Programme</span>
               <p data-i18n="tv5_d">Played bass guitar with the programme's live band on <em>Roba Eve</em>, telecast on TV 1.</p>
@@ -885,6 +979,7 @@
               </div>
             </div>
             <div class="card">
+              <img src="yfm.jpg" alt="Y FM 92.1 Y Unplugged" class="card-photo" />
               <h3 data-i18n="tv6_t">Y FM 92.1 — Y Unplugged</h3>
               <span class="meta" data-i18n="tv6_m">Live Radio Studio Session</span>
               <p data-i18n="tv6_d">Played bass guitar for a live music programme in the Y FM studio with fellow musicians.</p>
@@ -893,11 +988,13 @@
               </div>
             </div>
             <div class="card">
+              <img src="sirasa.jpg" alt="Sirasa TV" class="card-photo" />
               <h3 data-i18n="tv7_t">Sirasa TV</h3>
               <span class="meta" data-i18n="tv7_m">Live Morning Programmes</span>
               <p data-i18n="tv7_d">Participated in multiple live morning programmes and televised musical segments alongside established artists and production teams.</p>
             </div>
             <div class="card">
+              <img src="tvderana.jpg" alt="TV Derana Malbara Derana" class="card-photo" />
               <h3 data-i18n="tv8_t">TV Derana — Malbara Derana</h3>
               <span class="meta" data-i18n="tv8_m">Morning Music Programme</span>
               <p data-i18n="tv8_d">Played bass guitar live with the programme's band alongside guest artists on <em>Malbara Derana</em>.</p>
@@ -947,6 +1044,7 @@
 
         <div class="grid-3">
           <div class="card">
+            <img src="matakada.jpg" alt="Mathakada — Original Song 01" class="card-photo" />
             <h3 data-i18n="song1_t">Mathakada</h3>
             <span class="meta" data-i18n="song1_m">Original Song 01</span>
             <p data-i18n="song1_d">Music, Melody & Vocals by Niluk Uswaththa.</p>
@@ -956,6 +1054,7 @@
             </div>
           </div>
           <div class="card">
+            <img src="malaksee.jpg" alt="Malak Se Oba — Original Song 02" class="card-photo" />
             <h3 data-i18n="song2_t">Malak Se Oba</h3>
             <span class="meta" data-i18n="song2_m">Original Song 02</span>
             <p data-i18n="song2_d">Lyrics, Music, Melody & Vocals by Niluk Uswaththa.</p>
@@ -1168,579 +1267,292 @@
       <p style="margin-top:0.85rem; font-size:0.82rem;" data-i18n="footer_sub">From the bass line to the spotlight — the journey continues.</p>
     </div>
   </footer>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo preview">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
   <script>
-    const translations = {
-      en: {
-        nav_profile: "Profile",
-        nav_experience: "Experience",
-        nav_music: "Music & Studio",
-        nav_press: "Press",
-        nav_awards: "Awards",
-        nav_booking: "Bookings",
-        nav_cta: "Book Niluk",
-        hero_eyebrow: "2002 – Present • Dubai, UAE",
-        hero_title: "NILUK USWATHTHA",
-        hero_sub: "Musician | Bass Guitarist | Vocalist | Composer | Live Performer",
-        hero_desc: "Over 24 years of professional excellence across live concerts, televised music productions, studio recording, and international stages across Europe, Sri Lanka, and the Middle East. Currently performing with <strong>Seven Notes Live Band Dubai</strong>.",
-        hero_cta_primary: "Book for Events & Studio",
-        hero_cta_secondary: "Press & Recognition",
-        stat1_val: "24+ Yrs",
-        stat1_lbl: "Musical Career",
-        stat2_val: "9+ Countries",
-        stat2_lbl: "Europe & Middle East",
-        stat3_val: "2025",
-        stat3_lbl: "Kala Vibhushan Award",
-        meta_name_lbl: "Full Name:",
-        meta_name_val: "Uswaththage Don Niluk Ranga Kumara",
-        meta_dob_lbl: "Date of Birth:",
-        meta_dob_val: "15 April 1988",
-        meta_base_lbl: "Based In:",
-        meta_base_val: "Dubai, United Arab Emirates",
-        meta_nat_lbl: "Nationality:",
-        meta_nat_val: "Sri Lankan",
-        meta_id_lbl: "Recognition:",
-        meta_id_val: "Sri Lankan Government–Issued Artist ID",
-        about_tag: "Professional Artist Profile",
-        about_title: "Two Decades of Heritage, Rhythm & Global Stages",
-        about_desc: "Beginning his musical journey in 2002, Niluk Uswaththa has built a versatile career as a bass guitarist, vocalist, composer, lead guitarist, recording musician, and live performer.",
-        bio_title: "Biography",
-        bio_meta: "Sri Lanka • Europe • Middle East",
-        bio_p1: "Throughout his career, Niluk has performed alongside legendary Sri Lankan artists including Rajiv Sebastian, Mahinda Silva, and Saman de Silva, appeared on major national television music programs, contributed bass guitar to acclaimed studio recordings, and represented Sri Lankan musical talent internationally.",
-        bio_p2: "Currently based in Dubai, he performs with Seven Notes Live Band Dubai while developing his independent career as a vocalist, composer, songwriter, and recording artist.",
-        skills_title: "Musical Philosophy & Skills",
-        skills_meta: "Core Expertise",
-        skill_1: "<strong>Bass Guitar:</strong> Live performance, studio recording, groove, rhythm & band arrangements",
-        skill_2: "<strong>Vocals:</strong> Lead & supporting vocals in Sri Lankan pop and contemporary repertoire",
-        skill_3: "<strong>Additional:</strong> Lead guitar, composition, songwriting, melody creation & stage-drama music",
-        skill_4: "<strong>Production:</strong> Live event organization, artist coordination & media production management",
-        quote_text: "“Music is not simply what I do. It is the language through which I connect with people.”",
-        quote_sub: "Learn from every musician. Respect every stage. Create with purpose. Never stop evolving.",
-        exp_tag: "Career Timeline",
-        exp_title: "Bands, Collaborations, TV, Radio & Production",
-        exp_desc: "Switch between tabs to explore Niluk's live-band leadership, television & radio history, and event production roles.",
-        tab_bands: "Bands & Artists",
-        tab_tv: "TV & Radio",
-        tab_prod: "Production & Events",
-        band1_t: "Seven Notes Live Band Dubai",
-        band1_m: "Bass Guitarist | 2021 – Present",
-        band1_d: "Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.",
-        band2_t: "Rajiv Sebastian — Rajiv and the Clan",
-        band2_m: "Bass Guitarist | Dec 2015 – Jan 2021",
-        band2_d: "Major national & international concerts, studio sessions, and classic Sri Lankan 70s pop and baila productions.",
-        band3_t: "Mahinda Silva with Superstars",
-        band3_m: "Bass Guitarist | 2012 – Nov 2014",
-        band3_d: "Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.",
-        band4_t: "Saman and the Clan",
-        band4_m: "Bass Guitarist | ~1 Year",
-        band4_d: "Live performances and professional musical productions alongside acclaimed Sri Lankan vocalist Saman de Silva.",
-        band5_t: "Panadura Yes",
-        band5_m: "Bass Guitarist | ~2 Years",
-        band5_d: "Professional live-band performance delivering diverse musical arrangements across Sri Lankan stages.",
-        band6_t: "Rhythm of the Universe — Jordan",
-        band6_m: "Lead Guitarist | 2007 – 2008",
-        band6_d: "International band experience in Jordan performing for multicultural audiences across diverse musical environments.",
-        tv1_t: "TNL TV — Dialog Ridma Rathriya",
-        tv1_m: "Official Bass Guitarist | 2015 – 2020",
-        tv1_d: "Five years performing alongside leading Sri Lankan artists in major televised live music presentations.",
-        tv2_t: "Swarnavahini",
-        tv2_m: "Hathdinnath Tharu & My Family | 2014 – 2020",
-        tv2_d: "Regular performing bass guitarist with the live bands of prime-time television music and entertainment programs.",
-        tv3_t: "Rupavahini — Thala Bashana",
-        tv3_m: "Live Music Bass Guitar",
-        tv3_d: "Performed bass guitar with the live band of <em>Thala Bashana</em>, telecast on Rupavahini.",
-        tv4_t: "Rupavahini — Peo Rhythm Chat",
-        tv4_m: "Rajiv and the Clan",
-        tv4_d: "Played bass guitar with Rajiv and the Clan, the famous Sri Lankan pop band of the 1970s, on Rupavahini's <em>Peo Rhythm Chat</em>.",
-        tv5_t: "TV 1 — Roba Eve",
-        tv5_m: "Live Music Television Programme",
-        tv5_d: "Played bass guitar with the programme's live band on <em>Roba Eve</em>, telecast on TV 1.",
-        tv6_t: "Y FM 92.1 — Y Unplugged",
-        tv6_m: "Live Radio Studio Session",
-        tv6_d: "Played bass guitar for a live music programme in the Y FM studio with fellow musicians.",
-        tv7_t: "Sirasa TV",
-        tv7_m: "Live Morning Programmes",
-        tv7_d: "Participated in multiple live morning programmes and televised musical segments alongside established artists and production teams.",
-        tv8_t: "TV Derana — Malbara Derana",
-        tv8_m: "Morning Music Programme",
-        tv8_d: "Played bass guitar live with the programme's band alongside guest artists on <em>Malbara Derana</em>.",
-        prod1_t: "4th of February (Pvt.) Limited",
-        prod1_m: "Production Manager & Music Freelancer | Sep 2016 – May 2021",
-        prod1_b1: "Managed daily production workflows, quality control, editing, printing, and duplication.",
-        prod1_b2: "Collaborated with writers, directors, managers, and technical crews across projects.",
-        prod1_b3: "Supported media management in Mac-based and networked production environments.",
-        prod2_t: "Music Event Organizer — Dubai, UAE",
-        prod2_m: "Live Entertainment & Operations",
-        prod2_b1: "Planned and managed live concerts, entertainment productions, and cultural events.",
-        prod2_b2: "Coordinated artists, musicians, sound/stage teams, venues, and sponsors.",
-        prod2_b3: "Supervised schedules, operational logistics, and stage production standards.",
-        music_tag: "Original Music & Recording",
-        music_title: "Studio Credits, Compositions & Live Sessions",
-        music_desc: "Independent songwriting and vocals alongside professional studio bass recording credits.",
-        song1_t: "Mathakada",
-        song1_m: "Original Song 01",
-        song1_d: "Music, Melody & Vocals by Niluk Uswaththa.",
-        song2_t: "Malak Se Oba",
-        song2_m: "Original Song 02",
-        song2_d: "Lyrics, Music, Melody & Vocals by Niluk Uswaththa.",
-        song3_t: "Original Songs & Torana Studio",
-        song3_m: "Bass Guitar Recording Credits",
-        song3_d: "Played bass guitar on original song recordings including <em>“Ape Dadda”</em> by Mariazelle Goonetilleke and <em>“Haal Massa (Viyole Viyole)”</em> by Yohani (music by Rajiv Sebastian), as well as sessions at Torana Recording Studio.",
-        eu_title: "Europe Performances",
-        tour_meta: "International Touring",
-        me_title: "Middle East Performances",
-        reg_meta: "Regional Presence",
-        press_tag: "Media & Newspaper Recognition",
-        press_title: "Featured in The Island",
-        press_desc: "Coverage of Niluk Uswaththa's career, Seven Notes Live Band Dubai, and international musical milestones.",
-        press_src: "The Island",
-        press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
-        press1_d: "Coverage of the 70s Pop Hits & Baila extravaganza celebrating Sri Lankan music in Dubai.",
-        press2_t: "02 — Memories of Milton: Live in Concert",
-        press2_d: "Feature on the tribute concert bringing classic Sri Lankan music to audiences in Dubai.",
-        press3_t: "03 — Seven Notes & Niluk Active in Dubai",
-        press3_d: "Spotlight on Niluk Uswaththa and Seven Notes Live Band Dubai's active live performance schedule.",
-        press4_t: "04 — Christmas & New Year Wishes",
-        press4_d: "Seasonal media feature highlighting artists and entertainers celebrating the festive season.",
-        awards_tag: "Awards & Official Credentials",
-        awards_title: "Recognized Contribution to Music",
-        award1_title: "Kala Vibhushan Golden Award 2025",
-        award1_meta: "National Recognition",
-        award1_desc: "Honored for over two decades of dedication, artistry, and contribution to Sri Lankan and international music.",
-        award2_title: "Sri Lankan Government–Issued Artist ID",
-        award2_meta: "Official Performing Arts Credential",
-        award2_desc: "Holder of an official Artist ID issued by the Government of Sri Lanka recognizing his professional standing in the performing arts.",
-        book_tag: "Professional Bookings & Collaborations",
-        book_title: "Book Niluk Uswaththa",
-        book_desc: "Available worldwide for live concerts, corporate events, weddings, TV productions, studio bass sessions, and original music projects.",
-        avail_title: "Available For",
-        chip_1: "Concerts",
-        chip_2: "Corporate Events",
-        chip_3: "Weddings",
-        chip_4: "Private Functions",
-        chip_5: "International Events",
-        chip_6: "Studio Recording",
-        chip_7: "TV Productions",
-        chip_8: "Live-Band Performances",
-        chip_9: "Original Music Projects",
-        lbl_email: "Direct Email",
-        lbl_wa: "WhatsApp (Sri Lanka & Dubai)",
-        lbl_base: "Base",
-        val_base: "Dubai, United Arab Emirates",
-        form_name: "Your Name",
-        form_email: "Email or WhatsApp",
-        form_type: "Inquiry Type",
-        form_msg: "Event Date, Location & Details",
-        form_submit: "Send via Email (nilukmusic@gmail.com)",
-        footer_tag: "24+ Years of Music. One Passion. A Lifetime on Stage.",
-        footer_sub: "From the bass line to the spotlight — the journey continues."
-      },
-      si: {
-        nav_profile: "පැතිකඩ",
-        nav_experience: "අත්දැකීම්",
-        nav_music: "සංගීතය & ස්ටුඩියෝ",
-        nav_press: "පුවත්පත්",
-        nav_awards: "සම්මාන",
-        nav_booking: "වෙන් කිරීම්",
-        nav_cta: "නිලුක් වෙන් කරන්න",
-        hero_eyebrow: "2002 – වර්තමානය • ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
-        hero_title: "නිලුක් උස්වත්ත",
-        hero_sub: "සංගීතඥයා | බේස් ගිටාර් වාදක | ගායක | නිර්මාණකරු | සජීවී වේදිකා ශිල්පී",
-        hero_desc: "යුරෝපය, ශ්‍රී ලංකාව සහ මැදපෙරදිග පුරා සජීවී ප්‍රසංග, රූපවාහිනී සංගීත නිෂ්පාදන සහ ස්ටුඩියෝ පටිගත කිරීම් සමඟ වසර 24කට වැඩි වෘත්තීය අත්දැකීම. දැනට <strong>Seven Notes Live Band Dubai</strong> සමඟ රඟ දක්වයි.",
-        hero_cta_primary: "උත්සව සහ ස්ටුඩියෝ සඳහා වෙන් කරන්න",
-        hero_cta_secondary: "පුවත්පත් සහ ඇගයීම්",
-        stat1_val: "24+ වසර",
-        stat1_lbl: "සංගීත දිවිය",
-        stat2_val: "9+ රටවල්",
-        stat2_lbl: "යුරෝපය & මැදපෙරදිග",
-        stat3_val: "2025",
-        stat3_lbl: "කලා විභූෂණ සම්මානය",
-        meta_name_lbl: "සම්පූර්ණ නම:",
-        meta_name_val: "උස්වත්තගේ දොන් නිලුක් රංග කුමාර",
-        meta_dob_lbl: "උපන් දිනය:",
-        meta_dob_val: "1988 අප්‍රේල් 15",
-        meta_base_lbl: "පදිංචිය:",
-        meta_base_val: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
-        meta_nat_lbl: "ජාතිකත්වය:",
-        meta_nat_val: "ශ්‍රී ලාංකික",
-        meta_id_lbl: "ඇගයීම:",
-        meta_id_val: "ශ්‍රී ලංකා රජයේ කලාකරු හැඳුනුම්පත",
-        about_tag: "වෘත්තීය කලාකරු පැතිකඩ",
-        about_title: "දශක දෙකක උරුමය, රිද්මය සහ ගෝලීය වේදිකා",
-        about_desc: "2002 දී සංගීත ගමන ඇරඹූ නිලුක් උස්වත්ත බේස් ගිටාර් වාදකයෙකු, ගායකයෙකු, නිර්මාණකරුවෙකු සහ සජීවී ශිල්පියෙකු ලෙස කටයුතු කරයි.",
-        bio_title: "ජීවන තොරතුරු",
-        bio_meta: "ශ්‍රී ලංකාව • යුරෝපය • මැදපෙරදිග",
-        bio_p1: "රජිව් සෙබස්තියන්, මහින්ද සිල්වා සහ සමන් ද සිල්වා වැනි ප්‍රවීණ ශිල්පීන් සමඟ වේදිකා බෙදාගනිමින් ජාතික රූපවාහිනී සහ ස්ටුඩියෝ නිර්මාණ රැසකට දායක වී ඇත.",
-        bio_p2: "දැනට ඩුබායි හි Seven Notes Live Band Dubai සමඟ රඟ දක්වමින් ස්වාධීන ගායන සහ නිර්මාණ කටයුතු පුළුල් කරයි.",
-        skills_title: "සංගීත දර්ශනය සහ කුසලතා",
-        skills_meta: "ප්‍රධාන විශේෂතා",
-        skill_1: "<strong>බේස් ගිටාර්:</strong> සජීවී වාදනය, ස්ටුඩියෝ පටිගත කිරීම සහ සංගීත සංයෝජනය",
-        skill_2: "<strong>ගායනය:</strong> ශ්‍රී ලාංකික පොප් සහ සමකාලීන ගායනය",
-        skill_3: "<strong>අතිරේක:</strong> ලීඩ් ගිටාර්, ගීත රචනය, තනු නිර්මාණය සහ වේදිකා නාට්‍ය සංගීතය",
-        skill_4: "<strong>නිෂ්පාදනය:</strong> සජීවී උත්සව සංවිධානය සහ මාධ්‍ය නිෂ්පාදන කළමනාකරණය",
-        quote_text: "“සංගීතය යනු මා කරන දෙයක් පමණක් නොවේ; එය මිනිසුන් සමඟ බැඳෙන භාෂාවයි.”",
-        quote_sub: "සෑම ශිල්පියෙකුගෙන්ම ඉගෙන ගන්න. සෑම වේදිකාවකටම ගරු කරන්න.",
-        exp_tag: "වෘත්තීය කාලරේඛාව",
-        exp_title: "සංගීත කණ්ඩායම්, රූපවාහිනී, ගුවන්විදුලි සහ නිෂ්පාදන",
-        exp_desc: "විවිධ ටැබ් මාරු කර නිලුක්ගේ සංගීත ගමන බලන්න.",
-        tab_bands: "කණ්ඩායම් & ශිල්පීන්",
-        tab_tv: "රූපවාහිනී & ගුවන්විදුලි",
-        tab_prod: "නිෂ්පාදන & උත්සව",
-        band1_t: "Seven Notes Live Band Dubai",
-        band1_m: "බේස් ගිටාර් වාදක | 2021 – වර්තමානය",
-        band1_d: "ප්‍රසංග, ආයතනික උත්සව, මංගල උත්සව, ජාත්‍යන්තර සංදර්ශන සහ සමකාලීන වේදිකා නිෂ්පාදන.",
-        band2_t: "රජිව් සෙබස්තියන් — Rajiv and the Clan",
-        band2_m: "බේස් ගිටාර් වාදක | 2015 දෙසැ – 2021 ජන",
-        band2_d: "ජාතික හා ජාත්‍යන්තර ප්‍රසංග, ස්ටුඩියෝ සැසි සහ 70 දශකයේ ශ්‍රී ලාංකික පොප් හා බයිලා නිර්මාණ.",
-        band3_t: "මහින්ද සිල්වා සමඟ Superstars",
-        band3_m: "බේස් ගිටාර් වාදක | 2012 – 2014 නොවැ",
-        band3_d: "ප්‍රවීණ ඩ්‍රම් වාදක මහින්ද සිල්වා යටතේ රිද්මය, කාලය සහ කණ්ඩායම් සමබරතාව පිළිබඳ විශිෂ්ටත්වය.",
-        band4_t: "Saman and the Clan",
-        band4_m: "බේස් ගිටාර් වාදක | ~වසර 1",
-        band4_d: "ප්‍රවීණ ගායක සමන් ද සිල්වා සමඟ සජීවී ප්‍රසංග සහ වෘත්තීය සංගීත නිෂ්පාදන.",
-        band5_t: "Panadura Yes",
-        band5_m: "බේස් ගිටාර් වාදක | ~වසර 2",
-        band5_d: "ශ්‍රී ලාංකික වේදිකා රැසක විවිධ සංගීත සංයෝජන සහිත සජීවී වාදනය.",
-        band6_t: "Rhythm of the Universe — ජෝර්දානය",
-        band6_m: "ලීඩ් ගිටාර් වාදක | 2007 – 2008",
-        band6_d: "ජෝර්දානයේ බහු-සංස්කෘතික ප්‍රේක්ෂකයින් ඉදිරියේ ජාත්‍යන්තර සංගීත අත්දැකීම.",
-        tv1_t: "TNL TV — Dialog Ridma Rathriya",
-        tv1_m: "නිල බේස් ගිටාර් වාදක | 2015 – 2020",
-        tv1_d: "ප්‍රධාන රූපවාහිනී සජීවී සංගීත වැඩසටහන්වල වසර පහක දායකත්වය.",
-        tv2_t: "ස්වර්ණවාහිනී",
-        tv2_m: "හත්දින්නත් තරු & My Family | 2014 – 2020",
-        tv2_d: "ප්‍රධාන රූපවාහිනී සංගීත සහ විනෝදාස්වාද වැඩසටහන්වල නිත්‍ය බේස් ගිටාර් වාදක.",
-        tv3_t: "රූපවාහිනී — තාල භාෂණ",
-        tv3_m: "සජීවී සංගීත බේස් ගිටාර්",
-        tv3_d: "රූපවාහිනියේ විකාශය වූ <em>තාල භාෂණ</em> සජීවී සංගීත කණ්ඩායම සමඟ වාදනය.",
-        tv4_t: "රූපවාහිනී — Peo Rhythm Chat",
-        tv4_m: "Rajiv and the Clan",
-        tv4_d: "70 දශකයේ ජනප්‍රිය සංගීත කණ්ඩායම වන Rajiv and the Clan සමඟ <em>Peo Rhythm Chat</em> වැඩසටහනේ වාදනය.",
-        tv5_t: "TV 1 — Roba Eve",
-        tv5_m: "සජීවී සංගීත රූපවාහිනී වැඩසටහන",
-        tv5_d: "TV 1 හි විකාශය වූ <em>Roba Eve</em> වැඩසටහනේ සජීවී කණ්ඩායම සමඟ බේස් වාදනය.",
-        tv6_t: "Y FM 92.1 — Y Unplugged",
-        tv6_m: "සජීවී ගුවන්විදුලි ස්ටුඩියෝ සැසිය",
-        tv6_d: "Y FM ස්ටුඩියෝවේ සජීවී සංගීත වැඩසටහනකට බේස් ගිටාර් වාදනයෙන් දායකත්වය.",
-        tv7_t: "සිරස TV",
-        tv7_m: "සජීවී උදෑසන වැඩසටහන්",
-        tv7_d: "ප්‍රවීණ ශිල්පීන් සහ නිෂ්පාදන කණ්ඩායම් සමඟ සජීවී උදෑසන සංගීත අංග රැසකට සහභාගී වීම.",
-        tv8_t: "TV Derana — මල්බර දෙරණ",
-        tv8_m: "උදෑසන සංගීත වැඩසටහන",
-        tv8_d: "<em>මල්බර දෙරණ</em> වැඩසටහනේ ආරාධිත ශිල්පීන් සමඟ සජීවී බේස් ගිටාර් වාදනය.",
-        prod1_t: "4th of February (Pvt.) Limited",
-        prod1_m: "නිෂ්පාදන කළමනාකරු & සංගීත ශිල්පී | 2016 සැප් – 2021 මැයි",
-        prod1_b1: "දෛනික නිෂ්පාදන ක්‍රියාවලි, තත්ත්ව පාලනය, සංස්කරණය සහ පිටපත් කිරීම කළමනාකරණය.",
-        prod1_b2: "රචකයින්, අධ්‍යක්ෂවරුන් සහ තාක්ෂණික කණ්ඩායම් සමඟ සම්බන්ධීකරණය.",
-        prod1_b3: "Mac මූලික සහ ජාලගත නිෂ්පාදන පරිසරවල මාධ්‍ය කළමනාකරණය.",
-        prod2_t: "සංගීත උත්සව සංවිධායක — ඩුබායි, UAE",
-        prod2_m: "සජීවී විනෝදාස්වාදය සහ මෙහෙයුම්",
-        prod2_b1: "සජීවී ප්‍රසංග, විනෝදාස්වාද නිෂ්පාදන සහ සංස්කෘතික උත්සව සැලසුම් කිරීම.",
-        prod2_b2: "කලාකරුවන්, ශබ්ද/වේදිකා කණ්ඩායම්, ස්ථාන සහ අනුග්‍රාහකයින් සම්බන්ධීකරණය.",
-        prod2_b3: "කාලසටහන්, මෙහෙයුම් සැපයුම් සහ වේදිකා ප්‍රමිතීන් අධීක්ෂණය.",
-        music_tag: "මුල් ගීත සහ පටිගත කිරීම්",
-        music_title: "ස්ටුඩියෝ දායකත්වය සහ සජීවී සැසි",
-        music_desc: "ස්වාධීන ගීත නිර්මාණ සහ වෘත්තීය බේස් ගිටාර් පටිගත කිරීම්.",
-        song1_t: "මතකදා",
-        song1_m: "මුල් ගීතය 01",
-        song1_d: "සංගීතය, තනුව සහ ගායනය නිලුක් උස්වත්ත විසිනි.",
-        song2_t: "මලක් සේ ඔබ",
-        song2_m: "මුල් ගීතය 02",
-        song2_d: "පද රචනය, සංගීතය, තනුව සහ ගායනය නිලුක් උස්වත්ත විසිනි.",
-        song3_t: "මුල් ගීත සහ Torana Studio",
-        song3_m: "බේස් ගිටාර් පටිගත කිරීම්",
-        song3_d: "මරියසෙල් ගුණතිලකගේ <em>“අපේ දැද්ද”</em> සහ යොහානිගේ <em>“හාල් මැස්සා (වියෝලේ වියෝලේ)”</em> ඇතුළු ගීත සහ Torana Studio සැසිවල බේස් වාදනය.",
-        eu_title: "යුරෝපීය ප්‍රසංග",
-        tour_meta: "ජාත්‍යන්තර සංචාර",
-        me_title: "මැදපෙරදිග ප්‍රසංග",
-        reg_meta: "කලාපීය පැවැත්ම",
-        press_tag: "මාධ්‍ය සහ පුවත්පත් ඇගයීම්",
-        press_title: "The Island පුවත්පතේ පළ වූ ලිපි",
-        press_desc: "නිලුක් උස්වත්ත සහ Seven Notes Live Band Dubai පිළිබඳ මාධ්‍ය වාර්තා.",
-        press_src: "The Island",
-        press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
-        press1_d: "ඩුබායි හි ශ්‍රී ලාංකික 70s Pop සහ Baila ප්‍රසංගය පිළිබඳ වාර්තාව.",
-        press2_t: "02 — Memories of Milton: Live in Concert",
-        press2_d: "සම්භාව්‍ය ශ්‍රී ලාංකික සංගීතය ඩුබායි ප්‍රේක්ෂකයින්ට ගෙන ආ උපහාර ප්‍රසංගය.",
-        press3_t: "03 — Seven Notes & Niluk Active in Dubai",
-        press3_d: "නිලුක් උස්වත්ත සහ Seven Notes Live Band Dubai හි සජීවී ප්‍රසංග කාලසටහන.",
-        press4_t: "04 — නත්තල් සහ අලුත් අවුරුදු සුබ පැතුම්",
-        press4_d: "උත්සව සමය සමරන කලාකරුවන් පිළිබඳ විශේෂ මාධ්‍ය වාර්තාව.",
-        awards_tag: "සම්මාන සහ නිල අක්තපත්‍ර",
-        awards_title: "සංගීතයට කළ දායකත්වය වෙනුවෙන් ඇගයීම්",
-        award1_title: "කලා විභූෂණ රන් සම්මානය 2025",
-        award1_meta: "ජාතික ඇගයීම",
-        award1_desc: "දශක දෙකකට වැඩි කාලයක් ශ්‍රී ලාංකික සහ ජාත්‍යන්තර සංගීතයට කළ සේවය වෙනුවෙන්.",
-        award2_title: "ශ්‍රී ලංකා රජයේ කලාකරු හැඳුනුම්පත",
-        award2_meta: "නිල රංග කලා අක්තපත්‍රය",
-        award2_desc: "රංග කලා ක්ෂේත්‍රයේ වෘත්තීය පිළිගැනීම සහිත නිල හැඳුනුම්පත.",
-        book_tag: "වෘත්තීය වෙන් කිරීම් සහ සහයෝගීතා",
-        book_title: "නිලුක් උස්වත්ත වෙන් කරන්න",
-        book_desc: "සජීවී ප්‍රසංග, ආයතනික උත්සව, මංගල උත්සව, රූපවාහිනී සහ ස්ටුඩියෝ වැඩසටහන් සඳහා ලොව පුරා ලබා ගත හැක.",
-        avail_title: "ලබා ගත හැකි අවස්ථා",
-        chip_1: "ප්‍රසංග",
-        chip_2: "ආයතනික උත්සව",
-        chip_3: "මංගල උත්සව",
-        chip_4: "පෞද්ගලික උත්සව",
-        chip_5: "ජාත්‍යන්තර උත්සව",
-        chip_6: "ස්ටුඩියෝ පටිගත කිරීම්",
-        chip_7: "රූපවාහිනී නිෂ්පාදන",
-        chip_8: "සජීවී සංගීත කණ්ඩායම්",
-        chip_9: "මුල් ගීත ව්‍යාපෘති",
-        lbl_email: "සෘජු ඊමේල්",
-        lbl_wa: "WhatsApp (ශ්‍රී ලංකාව & ඩුබායි)",
-        lbl_base: "මූලස්ථානය",
-        val_base: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
-        form_name: "ඔබේ නම",
-        form_email: "ඊමේල් හෝ WhatsApp",
-        form_type: "විමසීම් වර්ගය",
-        form_msg: "දිනය, ස්ථානය සහ විස්තර",
-        form_submit: "ඊමේල් මඟින් යවන්න (nilukmusic@gmail.com)",
-        footer_tag: "වසර 24+ සංගීතය. එකම ආශාව. වේදිකාවේ ජීවිතයක්.",
-        footer_sub: "බේස් රිද්මයේ සිට ආලෝක කදම්භය දක්වා — ගමන නොනවතී."
-      },
-      ar: {
-        nav_profile: "الملف الشخصي",
-        nav_experience: "الخبرات",
-        nav_music: "الموسيقى والاستوديو",
-        nav_press: "الصحافة",
-        nav_awards: "الجوائز",
-        nav_booking: "الحجوزات",
-        nav_cta: "احجز نيلوك",
-        hero_eyebrow: "2002 – حتى الآن • دبي، الإمارات",
-        hero_title: "نيلوك أوسواتثا",
-        hero_sub: "موسيقي | عازف جيتار باص | مغنٍ | مؤلف موسيقي | فنان مباشر",
-        hero_desc: "أكثر من 24 عامًا من التميز الاحترافي في الحفلات المباشرة والإنتاج التلفزيوني والتسجيل في الاستوديو والمسارح الدولية في أوروبا وسريلانكا والشرق الأوسط. يشارك حاليًا مع <strong>فرقة Seven Notes المباشرة في دبي</strong>.",
-        hero_cta_primary: "احجز للفعاليات والاستوديو",
-        hero_cta_secondary: "الصحافة والتكريم",
-        stat1_val: "+24 سنة",
-        stat1_lbl: "المسيرة الموسيقية",
-        stat2_val: "+9 دول",
-        stat2_lbl: "أوروبا والشرق الأوسط",
-        stat3_val: "2025",
-        stat3_lbl: "جائزة كالا فيبوشان",
-        meta_name_lbl: "الاسم الكامل:",
-        meta_name_val: "أوسواتثاغي دون نيلوك رانغا كومارا",
-        meta_dob_lbl: "تاريخ الميلاد:",
-        meta_dob_val: "15 أبريل 1988",
-        meta_base_lbl: "المقر:",
-        meta_base_val: "دبي، الإمارات العربية المتحدة",
-        meta_nat_lbl: "الجنسية:",
-        meta_nat_val: "سريلانكي",
-        meta_id_lbl: "الاعتماد:",
-        meta_id_val: "بطاقة فنان صادرة عن حكومة سريلانكا",
-        about_tag: "الملف الفني الاحترافي",
-        about_title: "عقدان من الإرث والإيقاع والمسارح العالمية",
-        about_desc: "بدأ نيلوك أوسواتثا رحلته الموسيقية عام 2002، وبنى مسيرة متنوعة كعازف جيتار باص ومغنٍ ومؤلف موسيقي وفنان أداء مباشر.",
-        bio_title: "السيرة الذاتية",
-        bio_meta: "سريلانكا • أوروبا • الشرق الأوسط",
-        bio_p1: "قدم عروضًا إلى جانب أبرز الفنانين السريلانكيين وشارك في برامج تلفزيونية وطنية وتسجيلات استوديو مرموقة.",
-        bio_p2: "يقيم حاليًا في دبي ويعمل مع Seven Notes Live Band Dubai مع تطوير أعماله الغنائية والموسيقية المستقلة.",
-        skills_title: "الفلسفة الموسيقية والمهارات",
-        skills_meta: "الخبرات الأساسية",
-        skill_1: "<strong>جيتار الباص:</strong> الأداء المباشر، التسجيل في الاستوديو، الإيقاع والتوزيع",
-        skill_2: "<strong>الغناء:</strong> غناء رئيسي ومساند في الريبرتوار السريلانكي والمعاصر",
-        skill_3: "<strong>إضافي:</strong> جيتار رئيسي، تأليف، كتابة أغانٍ، ألحان وموسيقى مسرحية",
-        skill_4: "<strong>الإنتاج:</strong> تنظيم الفعاليات المباشرة وتنسيق الفنانين وإدارة الإنتاج",
-        quote_text: "«الموسيقى ليست مجرد ما أفعله؛ إنها اللغة التي أتواصل بها مع الناس.»",
-        quote_sub: "تعلّم من كل موسيقي. احترم كل خشبة مسرح. أبدع بهدف.",
-        exp_tag: "الخط الزمني للمسيرة",
-        exp_title: "الفرق والتعاونات والتلفزيون والإذاعة والإنتاج",
-        exp_desc: "تنقّل بين التبويبات لاستكشاف مسيرة نيلوك في الفرق المباشرة والإعلام والإنتاج.",
-        tab_bands: "الفرق والفنانون",
-        tab_tv: "التلفزيون والإذاعة",
-        tab_prod: "الإنتاج والفعاليات",
-        band1_t: "Seven Notes Live Band Dubai",
-        band1_m: "عازف جيتار باص | 2021 – حتى الآن",
-        band1_d: "حفلات وفعاليات مؤسسية وأعراس وعروض دولية وثقافية وإنتاجات مسرحية معاصرة.",
-        band2_t: "راجيف سيباستيان — Rajiv and the Clan",
-        band2_m: "عازف جيتار باص | ديسمبر 2015 – يناير 2021",
-        band2_d: "حفلات وطنية ودولية وجلسات استوديو وأعمال بوب وبايلا سريلانكية من السبعينيات.",
-        band3_t: "ماهيندا سيلفا مع Superstars",
-        band3_m: "عازف جيتار باص | 2012 – نوفمبر 2014",
-        band3_d: "أداء بقيادة عازف الطبول ماهيندا سيلفا لتطوير الإيقاع والانضباط الجماعي.",
-        band4_t: "Saman and the Clan",
-        band4_m: "عازف جيتار باص | ~سنة واحدة",
-        band4_d: "عروض حية وإنتاجات موسيقية احترافية مع المغني السريلانكي سامان دي سيلفا.",
-        band5_t: "Panadura Yes",
-        band5_m: "عازف جيتار باص | ~سنتان",
-        band5_d: "أداء مباشر متنوع التوزيعات الموسيقية على المسارح السريلانكية.",
-        band6_t: "Rhythm of the Universe — الأردن",
-        band6_m: "عازف جيتار رئيسي | 2007 – 2008",
-        band6_d: "تجربة فرقة دولية في الأردن أمام جماهير متعددة الثقافات.",
-        tv1_t: "TNL TV — Dialog Ridma Rathriya",
-        tv1_m: "عازف باص رسمي | 2015 – 2020",
-        tv1_d: "خمس سنوات من العروض التلفزيونية المباشرة مع أبرز الفنانين السريلانكيين.",
-        tv2_t: "سوارناواهيني (Swarnavahini)",
-        tv2_m: "Hathdinnath Tharu & My Family | 2014 – 2020",
-        tv2_d: "عازف باص منتظم في فرق برامج الموسيقى والترفيه التلفزيونية في ذروة المشاهدة.",
-        tv3_t: "روبافاهيني — Thala Bashana",
-        tv3_m: "جيتار باص مباشر",
-        tv3_d: "عزف الباص مع الفرقة المباشرة لبرنامج <em>Thala Bashana</em> على قناة روبافاهيني.",
-        tv4_t: "روبافاهيني — Peo Rhythm Chat",
-        tv4_m: "Rajiv and the Clan",
-        tv4_d: "عزف الباص مع فرقة Rajiv and the Clan الشهيرة في برنامج <em>Peo Rhythm Chat</em>.",
-        tv5_t: "TV 1 — Roba Eve",
-        tv5_m: "برنامج موسيقي تلفزيوني مباشر",
-        tv5_d: "عزف الباص مع الفرقة المباشرة في <em>Roba Eve</em> على قناة TV 1.",
-        tv6_t: "Y FM 92.1 — Y Unplugged",
-        tv6_m: "جلسة إذاعية مباشرة في الاستوديو",
-        tv6_d: "عزف الباص في جلسة موسيقية مباشرة داخل استوديو Y FM.",
-        tv7_t: "سيراسا TV",
-        tv7_m: "برامج صباحية مباشرة",
-        tv7_d: "مشاركة في برامج وفقرات موسيقية صباحية متعددة مع فنانين وفرق إنتاج.",
-        tv8_t: "TV Derana — Malbara Derana",
-        tv8_m: "برنامج موسيقي صباحي",
-        tv8_d: "عزف باص مباشر مع فرقة البرنامج والضيوف في <em>Malbara Derana</em>.",
-        prod1_t: "4th of February (Pvt.) Limited",
-        prod1_m: "مدير إنتاج وموسيقي مستقل | سبتمبر 2016 – مايو 2021",
-        prod1_b1: "إدارة سير العمل اليومي ومراقبة الجودة والتحرير والطباعة والنسخ.",
-        prod1_b2: "التعاون مع الكتّاب والمخرجين والفرق التقنية عبر المشاريع.",
-        prod1_b3: "دعم إدارة الوسائط في بيئات إنتاج تعتمد على Mac والشبكات.",
-        prod2_t: "منظم فعاليات موسيقية — دبي، الإمارات",
-        prod2_m: "الترفيه المباشر والعمليات",
-        prod2_b1: "تخطيط وإدارة الحفلات المباشرة والإنتاجات الترفيهية والفعاليات الثقافية.",
-        prod2_b2: "تنسيق الفنانين وفرق الصوت والمسرح والأماكن والرعاة.",
-        prod2_b3: "الإشراف على الجداول واللوجستيات ومعايير الإنتاج المسرحي.",
-        music_tag: "أعمال أصلية وتسجيلات",
-        music_title: "أعمال الاستوديو والمؤلفات والجلسات المباشرة",
-        music_desc: "كتابة وغناء مستقل إلى جانب تسجيلات باص احترافية.",
-        song1_t: "ماثاكادا (Mathakada)",
-        song1_m: "أغنية أصلية 01",
-        song1_d: "الموسيقى واللحن والغناء: نيلوك أوسواتثا.",
-        song2_t: "مالاك سي أوبا (Malak Se Oba)",
-        song2_m: "أغنية أصلية 02",
-        song2_d: "الكلمات والموسيقى واللحن والغناء: نيلوك أوسواتثا.",
-        song3_t: "أغانٍ أصلية واستوديو تورانا",
-        song3_m: "اعتمادات تسجيل جيتار الباص",
-        song3_d: "عزف الباص في تسجيلات أصلية منها <em>«Ape Dadda»</em> لماريا زيل و<em>«Haal Massa»</em> ليوهاني، إضافة إلى جلسات في استوديو تورانا.",
-        eu_title: "عروض أوروبا",
-        tour_meta: "جولات دولية",
-        me_title: "عروض الشرق الأوسط",
-        reg_meta: "حضور إقليمي",
-        press_tag: "التغطية الإعلامية والصحفية",
-        press_title: "ظهوره في صحيفة The Island",
-        press_desc: "تغطية لمسيرة نيلوك أوسواتثا وفرقة Seven Notes Live Band Dubai.",
-        press_src: "The Island",
-        press1_t: "01 — راجيف سيباستيان: أمسية البوب والبايلا",
-        press1_d: "تغطية لأمسية أغاني السبعينيات والبايلا السريلانكية في دبي.",
-        press2_t: "02 — ذكريات ميلتون: حفل مباشر",
-        press2_d: "تقرير عن الحفل التكريمي للموسيقى السريلانكية الكلاسيكية في دبي.",
-        press3_t: "03 — نشاط Seven Notes ونيلوك في دبي",
-        press3_d: "إضاءة على جدول عروض نيلوك أوسواتثا وفرقة Seven Notes في دبي.",
-        press4_t: "04 — تهاني الكريسماس والعام الجديد",
-        press4_d: "تغطية موسمية تبرز الفنانين والترفيهيين في موسم الأعياد.",
-        awards_tag: "الجوائز والاعتمادات الرسمية",
-        awards_title: "تقدير المساهمة الموسيقية",
-        award1_title: "جائزة كالا فيبوشان الذهبية 2025",
-        award1_meta: "تكريم وطني",
-        award1_desc: "تكريم لأكثر من عقدين من العطاء الفني في الموسيقى السريلانكية والدولية.",
-        award2_title: "بطاقة فنان حكومية سريلانكية",
-        award2_meta: "اعتماد رسمي للفنون الأدائية",
-        award2_desc: "يحمل بطاقة الفنان الرسمية الصادرة عن حكومة سريلانكا.",
-        book_tag: "الحجوزات والتعاونات المهنية",
-        book_title: "احجز نيلوك أوسواتثا",
-        book_desc: "متاح عالميًا للحفلات المباشرة والفعاليات المؤسسية والأعراس والبرامج التلفزيونية وجلسات الاستوديو.",
-        avail_title: "متاح لـ",
-        chip_1: "الحفلات",
-        chip_2: "الفعاليات المؤسسية",
-        chip_3: "الأعراس",
-        chip_4: "المناسبات الخاصة",
-        chip_5: "الفعاليات الدولية",
-        chip_6: "تسجيل الاستوديو",
-        chip_7: "الإنتاج التلفزيوني",
-        chip_8: "العروض المباشرة",
-        chip_9: "مشاريع موسيقية أصلية",
-        lbl_email: "البريد الإلكتروني المباشر",
-        lbl_wa: "واتساب (سريلانكا ودبي)",
-        lbl_base: "المقر",
-        val_base: "دبي، الإمارات العربية المتحدة",
-        form_name: "اسمك",
-        form_email: "البريد الإلكتروني أو واتساب",
-        form_type: "نوع الاستفسار",
-        form_msg: "التاريخ والموقع والتفاصيل",
-        form_submit: "إرسال عبر البريد (nilukmusic@gmail.com)",
-        footer_tag: "+24 عامًا من الموسيقى. شغف واحد. عمر على المسرح.",
-        footer_sub: "من خط الباص إلى الأضواء — الرحلة مستمرة."
-      }
-    };
-
-    const langSelect = document.getElementById("langSelect");
-
-    function applyLanguage(lang) {
-      const dict = translations[lang] || translations.en;
-      document.documentElement.lang = lang;
-      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-
-      document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.dataset.i18n;
-        if (dict[key] !== undefined) {
-          el.innerHTML = dict[key];
-        }
-      });
-
-      localStorage.setItem("niluk_lang", lang);
-    }
-
-    const savedLang = localStorage.getItem("niluk_lang") || "en";
-    langSelect.value = savedLang;
-    applyLanguage(savedLang);
-
-    langSelect.addEventListener("change", (e) => {
-      applyLanguage(e.target.value);
-    });
-
     // Mobile menu
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
-    menuBtn.addEventListener("click", () => {
-      navLinks.classList.toggle("open");
-    });
+    menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a =>
+      a.addEventListener("click", () => navLinks.classList.remove("open"))
+    );
 
-    // Tabs
+    // Experience tabs
     const tabBtns = document.querySelectorAll(".tab-btn");
     const tabPanels = document.querySelectorAll(".tab-panel");
-    tabBtns.forEach((btn) => {
+    tabBtns.forEach(btn => {
       btn.addEventListener("click", () => {
-        const target = btn.dataset.tab;
-        tabBtns.forEach((b) => b.classList.remove("active"));
-        tabPanels.forEach((p) => p.classList.remove("active"));
+        tabBtns.forEach(b => b.classList.remove("active"));
+        tabPanels.forEach(p => p.classList.remove("active"));
         btn.classList.add("active");
-        document.getElementById(`tab-${target}`).classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
       });
     });
 
     // Scroll reveal
     const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-          }
-        });
-      },
+      entries => entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      }),
       { threshold: 0.12 }
     );
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
 
-    // Booking form -> opens mailto with prefilled details
+    // Photo Lightbox Modal
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+
+    function openLightbox(img) {
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt || "";
+      lightboxCaption.textContent = img.alt || "";
+      lightbox.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+      document.body.style.overflow = "";
+    }
+
+    document.querySelectorAll(".card-photo, .hero-photo").forEach(img => {
+      img.addEventListener("click", () => openLightbox(img));
+    });
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", e => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && lightbox.classList.contains("open")) {
+        closeLightbox();
+      }
+    });
+
+    // Booking form (opens default email client to nilukmusic@gmail.com)
     const bookingForm = document.getElementById("bookingForm");
     const formStatus = document.getElementById("formStatus");
-    bookingForm.addEventListener("submit", (e) => {
+    bookingForm.addEventListener("submit", e => {
       e.preventDefault();
       const name = document.getElementById("name").value.trim();
       const contact = document.getElementById("email").value.trim();
       const eventType = document.getElementById("eventType").value;
       const message = document.getElementById("message").value.trim();
 
-      const subject = encodeURIComponent(`Booking Inquiry: ${eventType} — ${name}`);
+      const subject = encodeURIComponent(`Booking Inquiry: ${eventType} - ${name}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nContact: ${contact}\nInquiry Type: ${eventType}\n\nDetails:\n${message}`
+        `Name: ${name}\nEmail / WhatsApp: ${contact}\nInquiry Type: ${eventType}\n\nDetails:\n${message}`
       );
-
       window.location.href = `mailto:nilukmusic@gmail.com?subject=${subject}&body=${body}`;
-      formStatus.textContent = `Opening your email client to send ${name}'s inquiry to nilukmusic@gmail.com.`;
+      formStatus.textContent = "Opening your email app to send this inquiry to nilukmusic@gmail.com...";
       bookingForm.reset();
     });
+
+    // Multi-language i18n dictionary (English, Sinhala, Arabic)
+    const translations = {
+      en: {}, // Captured dynamically from default DOM HTML on load
+      si: {
+        nav_profile: "පැතිකඩ",
+        nav_experience: "අත්දැකීම්",
+        nav_music: "සංගීතය සහ ස්ටුඩියෝ",
+        nav_press: "මාධ්‍ය වාර්තා",
+        nav_awards: "සම්මාන",
+        nav_booking: "වෙන්කරවා ගැනීම්",
+        nav_cta: "නිලුක් වෙන්කරගන්න",
+        hero_eyebrow: "2002 – වර්තමානය • ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
+        hero_title: "නිලුක් උස්වත්ත",
+        hero_sub: "සංගීතඥ | බේස් ගිටාර් වාදක | ගායක | සංගීත අධ්‍යක්ෂක | සජීවී වේදිකා කලාකරු",
+        hero_desc: "සජීවී ප්‍රසංග, රූපවාහිනී සංගීත වැඩසටහන්, ස්ටුඩියෝ පටිගත කිරීම් සහ යුරෝපය, ශ්‍රී ලංකාව හා මැද පෙරදිග ජාත්‍යන්තර වේදිකාවල වසර 24කට අධික වෘත්තීය අත්දැකීම්. වර්තමානයේ <strong>Seven Notes Live Band Dubai</strong> සමඟ සේවය කරයි.",
+        hero_cta_primary: "ප්‍රසංග සහ ස්ටුඩියෝ සඳහා වෙන්කරගන්න",
+        hero_cta_secondary: "මාධ්‍ය වාර්තා සහ ඇගයීම්",
+        stat1_val: "වසර 24+",
+        stat1_lbl: "සංගීත දිවිය",
+        stat2_val: "රටවල් 9+",
+        stat2_lbl: "යුරෝපය සහ මැද පෙරදිග",
+        stat3_val: "2025",
+        stat3_lbl: "කලා විභූෂණ සම්මානය",
+        meta_name_lbl: "සම්පූර්ණ නම:",
+        meta_name_val: "උස්වත්තගේ දොන් නිලුක් රංග කුමාර",
+        meta_dob_lbl: "උපන් දිනය:",
+        meta_dob_val: "1988 අප්‍රේල් 15",
+        meta_base_lbl: "වර්තමාන පදිංචිය:",
+        meta_base_val: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
+        meta_nat_lbl: "ජාතිකත්වය:",
+        meta_nat_val: "ශ්‍රී ලාංකික",
+        meta_id_lbl: "රාජ්‍ය ඇගයීම:",
+        meta_id_val: "ශ්‍රී ලංකා රජයේ කලාකරු හැඳුනුම්පත",
+        about_tag: "වෘත්තීය කලාකරු පැතිකඩ",
+        about_title: "උරුමය, රිද්මය සහ ජාත්‍යන්තර වේදිකා මත දශක දෙකක්",
+        about_desc: "2002 වසරේදී සිය සංගීත ගමන ආරම්භ කළ නිලුක් උස්වත්ත, බේස් ගිටාර් වාදකයෙකු, ගායකයෙකු, සංගීත නිර්මාපකයෙකු, ලීඩ් ගිටාර් වාදකයෙකු, පටිගත කිරීමේ සංගීතඥයෙකු සහ සජීවී වේදිකා කලාකරුවෙකු ලෙස විවිධ ක්ෂේත්‍රයන්හි දස්කම් දක්වා ඇත.",
+        bio_title: "චරිතාපදානය",
+        bio_meta: "ශ්‍රී ලංකාව • යුරෝපය • මැද පෙරදිග",
+        bio_p1: "සිය වෘත්තීය ජීවිතය පුරා රජීව් සෙබස්තියන්, මහින්ද සිල්වා සහ සමන් ද සිල්වා වැනි ප්‍රවීණ ශ්‍රී ලාංකික කලාකරුවන් සමඟ වාදනය කර ඇති අතර, ප්‍රධාන ජාතික රූපවාහිනී සංගීත වැඩසටහන්, ස්ටුඩියෝ පටිගත කිරීම් සහ ජාත්‍යන්තර ප්‍රසංග හරහා ශ්‍රී ලාංකික සංගීතය ලොවට ගෙන ගොස් ඇත.",
+        bio_p2: "වර්තමානයේ ඩුබායි හි පදිංචි ඔහු Seven Notes Live Band Dubai සමඟ කටයුතු කරන අතරම ස්වාධීන ගායකයෙකු, සංගීත නිර්මාපකයෙකු සහ ගීත රචකයෙකු ලෙසද ක්‍රියාකාරී වේ.",
+        skills_title: "සංගීත දර්ශනය සහ කුසලතා",
+        skills_meta: "මූලික නිපුණතා",
+        skill_1: "<strong>බේස් ගිටාර්:</strong> සජීවී ප්‍රසංග, ස්ටුඩියෝ පටිගත කිරීම්, රිද්මය සහ සංගීත සංයෝජනය",
+        skill_2: "<strong>ගායනය:</strong> ශ්‍රී ලාංකික පොප් සහ නූතන ගීත සඳහා ප්‍රධාන සහ සහාය ගායනය",
+        skill_3: "<strong>අමතර කුසලතා:</strong> ලීඩ් ගිටාර්, තනු නිර්මාණය, ගීත රචනය සහ වේදිකා නාට්‍ය සංගීතය",
+        skill_4: "<strong>නිෂ්පාදන කළමනාකරණය:</strong> සජීවී ප්‍රසංග සංවිධානය, කලාකරු සම්බන්ධීකරණය සහ මාධ්‍ය නිෂ්පාදනය",
+        quote_text: "“සංගීතය යනු මා කරන දෙයක් පමණක් නොව, මිනිසුන් සමඟ සම්බන්ධ වන මගේ භාෂාවයි.”",
+        quote_sub: "සෑම සංගීතඥයෙකුගෙන්ම ඉගෙන ගන්න. සෑම වේදිකාවකටම ගරු කරන්න. අරමුණක් ඇතිව නිර්මාණය කරන්න.",
+        exp_tag: "වෘත්තීය ඉතිහාසය",
+        exp_title: "සංගීත කණ්ඩායම්, රූපවාහිනී, ගුවන්විදුලි සහ නිෂ්පාදන",
+        exp_desc: "නිලුක්ගේ සජීවී සංගීත කණ්ඩායම්, රූපවාහිනී සහ ගුවන්විදුලි ඉතිහාසය, සහ ප්‍රසංග නිෂ්පාදන කාර්යභාරයන් බැලීමට ටැබ් අතර මාරු වන්න.",
+        tab_bands: "සංගීත කණ්ඩායම්",
+        tab_tv: "රූපවාහිනී සහ ගුවන්විදුලි",
+        tab_prod: "නිෂ්පාදන සහ ප්‍රසංග",
+        music_tag: "මුල් සංගීත නිර්මාණ සහ පටිගත කිරීම්",
+        music_title: "ස්ටුඩියෝ දායකත්වය, නිර්මාණ සහ සජීවී සැසි",
+        music_desc: "ස්වාධීන ගීත රචනය සහ ගායනය සමඟ වෘත්තීය ස්ටුඩියෝ බේස් ගිටාර් පටිගත කිරීම්.",
+        press_tag: "මාධ්‍ය සහ පුවත්පත් ඇගයීම්",
+        press_title: "The Island පුවත්පතේ පළ වූ ලිපි",
+        press_desc: "නිලුක් උස්වත්තගේ සංගීත දිවිය, Seven Notes Live Band Dubai සහ ජාත්‍යන්තර ජයග්‍රහණ පිළිබඳ මාධ්‍ය වාර්තා.",
+        awards_tag: "සම්මාන සහ නිල සුදුසුකම්",
+        awards_title: "සංගීත ක්ෂේත්‍රයට කළ දායකත්වය සඳහා ඇගයීම්",
+        award1_title: "කලා විභූෂණ රන් සම්මානය 2025",
+        award1_meta: "ජාතික ඇගයීම",
+        award1_desc: "ශ්‍රී ලාංකික සහ ජාත්‍යන්තර සංගීතය වෙනුවෙන් දශක දෙකකට අධික කාලයක් කළ කැපවීම සහ දායකත්වය වෙනුවෙන් පිරිනමන ලදී.",
+        award2_title: "ශ්‍රී ලංකා රජයේ කලාකරු හැඳුනුම්පත",
+        award2_meta: "නිල කලා ක්ෂේත්‍ර සහතිකය",
+        award2_desc: "ප්‍රාසාංගික කලා ක්ෂේත්‍රයේ වෘත්තීය තත්ත්වය තහවුරු කරමින් ශ්‍රී ලංකා රජය විසින් නිකුත් කළ නිල කලාකරු හැඳුනුම්පත් හිමියෙකි.",
+        book_tag: "වෘත්තීය වෙන්කරවා ගැනීම් සහ සහයෝගීතා",
+        book_title: "නිලුක් උස්වත්ත වෙන්කරවා ගන්න",
+        book_desc: "සජීවී ප්‍රසංග, ආයතනික උත්සව, විවාහ මංගල්‍යයන්, රූපවාහිනී වැඩසටහන් සහ ස්ටුඩියෝ පටිගත කිරීම් සඳහා ලොව පුරා ලබා ගත හැක.",
+        avail_title: "ලබා ගත හැකි අවස්ථා",
+        lbl_email: "සෘජු විද්‍යුත් තැපෑල",
+        lbl_wa: "WhatsApp (ශ්‍රී ලංකාව සහ ඩුබායි)",
+        lbl_base: "ස්ථානය",
+        val_base: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
+        form_name: "ඔබගේ නම",
+        form_email: "ඊමේල් හෝ WhatsApp අංකය",
+        form_type: "විමසීමේ වර්ගය",
+        form_msg: "දිනය, ස්ථානය සහ විස්තර",
+        form_submit: "ඊමේල් මගින් යවන්න (nilukmusic@gmail.com)",
+        footer_tag: "වසර 24+ ක සංගීතය. එකම ආශාවක්. වේදිකාව මත ජීවිතයක්.",
+        footer_sub: "බේස් නාදයේ සිට වේදිකාවේ ආලෝකය දක්වා — ගමන තවමත් ඉදිරියට."
+      },
+      ar: {
+        nav_profile: "نبذة",
+        nav_experience: "الخبرات",
+        nav_music: "الموسيقى والاستوديو",
+        nav_press: "الصحافة",
+        nav_awards: "الجوائز",
+        nav_booking: "الحجوزات",
+        nav_cta: "احجز نيلوك",
+        hero_eyebrow: "2002 – الحاضر • دبي، الإمارات العربية المتحدة",
+        hero_title: "نيلوك أوسواثا",
+        hero_sub: "موسيقي | عازف باس جيتار | مغني | ملحن | مؤدي مباشر",
+        hero_desc: "أكثر من 24 عامًا من التميز المهني في الحفلات المباشرة، والإنتاج التلفزيوني الموسيقي، والتسجيل في الاستوديو، والمسارح الدولية في أوروبا وسريلانكا والشرق الأوسط. يقدم حاليًا عروضه مع فرقة <strong>Seven Notes Live Band Dubai</strong>.",
+        hero_cta_primary: "احجز للفعاليات والاستوديو",
+        hero_cta_secondary: "التغطية الصحفية والتقدير",
+        stat1_val: "+24 سنة",
+        stat1_lbl: "مسيرة موسيقية",
+        stat2_val: "+9 دول",
+        stat2_lbl: "أوروبا والشرق الأوسط",
+        stat3_val: "2025",
+        stat3_lbl: "جائزة كالا فيبوشان",
+        meta_name_lbl: "الاسم الكامل:",
+        meta_name_val: "أوسواثاغي دون نيلوك رانغا كومارا",
+        meta_dob_lbl: "تاريخ الميلاد:",
+        meta_dob_val: "15 أبريل 1988",
+        meta_base_lbl: "مقر الإقامة:",
+        meta_base_val: "دبي، الإمارات العربية المتحدة",
+        meta_nat_lbl: "الجنسية:",
+        meta_nat_val: "سريلانكي",
+        meta_id_lbl: "الاعتماد الرسمي:",
+        meta_id_val: "بطاقة فنان صادرة عن حكومة سريلانكا",
+        about_tag: "الملف الفني المهني",
+        about_title: "عقدان من التراث والإيقاع والمسارح العالمية",
+        about_desc: "بدأ نيلوك أوسواثا مسيرته الموسيقية عام 2002، وبنى مسيرة متنوعة كعازف باس جيتار ومغني وملحن وعازف ليد جيتار وموسيقي تسجيلات ومؤدي مباشر.",
+        bio_title: "السيرة الذاتية",
+        bio_meta: "سريلانكا • أوروبا • الشرق الأوسط",
+        bio_p1: "طوال مسيرته، عزف نيلوك إلى جانب أبرز الفنانين السريلانكيين مثل راجيف سيباستيان، ماهيندا سيلفا، وسامان دي سيلفا، وشارك في أبرز البرامج التلفزيونية الموسيقية والتسجيلات الاستوديوية.",
+        bio_p2: "يقيم حاليًا في دبي حيث يعزف مع فرقة Seven Notes Live Band Dubai، بينما يواصل تطوير مسيرته المستقلة كمغني وملحن وكاتب أغاني.",
+        skills_title: "الفلسفة الموسيقية والمهارات",
+        skills_meta: "الخبرات الأساسية",
+        skill_1: "<strong>باس جيتار:</strong> الأداء المباشر، التسجيل في الاستوديو، الإيقاع والتوزيع الموسيقي",
+        skill_2: "<strong>الغناء:</strong> غناء رئيسي ومساند في البوب السريلانكي والأعمال المعاصرة",
+        skill_3: "<strong>مهارات إضافية:</strong> ليد جيتار، التلحين، كتابة الأغاني وموسيقى المسرح",
+        skill_4: "<strong>الإنتاج:</strong> تنظيم الحفلات المباشرة، تنسيق الفنانين وإدارة الإنتاج الإعلامي",
+        quote_text: "“الموسيقى ليست مجرد ما أفعله، بل هي اللغة التي أتواصل بها مع الناس.”",
+        quote_sub: "تعلم من كل موسيقي. احترم كل مسرح. أبدع بهدف. لا تتوقف عن التطور.",
+        exp_tag: "المسيرة المهنية",
+        exp_title: "الفرق، التلفزيون، الإذاعة والإنتاج",
+        exp_desc: "تصفح علامات التبويب لاستكشاف تاريخ نيلوك في الفرق المباشرة، والتلفزيون والإذاعة، وتنظيم الفعاليات.",
+        tab_bands: "الفرق والفنانون",
+        tab_tv: "التلفزيون والإذاعة",
+        tab_prod: "الإنتاج والفعاليات",
+        music_tag: "الأعمال الأصلية والتسجيلات",
+        music_title: "أعمال الاستوديو، الألحان والجلسات المباشرة",
+        music_desc: "أعمال غنائية وتأليف مستقل إلى جانب تسجيلات الباس جيتار الاحترافية في الاستوديو.",
+        press_tag: "التغطية الإعلامية والصحفية",
+        press_title: "مقالات مميزة في صحيفة The Island",
+        press_desc: "تغطية لمسيرة نيلوك أوسواثا وفرقة Seven Notes Live Band Dubai وإنجازاته الدولية.",
+        awards_tag: "الجوائز والاعتمادات الرسمية",
+        awards_title: "تقدير رسمي للإسهام الموسيقي",
+        award1_title: "جائزة كالا فيبوشان الذهبية 2025",
+        award1_meta: "تقدير وطني",
+        award1_desc: "تكريمًا لأكثر من عقدين من التفاني والإبداع والإسهام في الموسيقى السريلانكية والدولية.",
+        award2_title: "بطاقة فنان صادرة عن حكومة سريلانكا",
+        award2_meta: "اعتماد رسمي في الفنون الأدائية",
+        award2_desc: "حاصل على بطاقة فنان رسمية من حكومة سريلانكا تقديرًا لمكانته المهنية في الفنون الأدائية.",
+        book_tag: "الحجوزات المهنية والتعاون",
+        book_title: "احجز نيلوك أوسواثا",
+        book_desc: "متاح عالميًا للحفلات المباشرة، فعاليات الشركات، حفلات الزفاف، الإنتاج التلفزيوني، وجلسات الاستوديو.",
+        avail_title: "متاح لـ",
+        lbl_email: "البريد الإلكتروني المباشر",
+        lbl_wa: "واتساب (سريلانكا ودبي)",
+        lbl_base: "المقر",
+        val_base: "دبي، الإمارات العربية المتحدة",
+        form_name: "الاسم",
+        form_email: "البريد الإلكتروني أو الواتساب",
+        form_type: "نوع الاستفسار",
+        form_msg: "التاريخ، الموقع والتفاصيل",
+        form_submit: "إرسال عبر البريد الإلكتروني (nilukmusic@gmail.com)",
+        footer_tag: "+24 عامًا من الموسيقى. شغف واحد. عمر على المسرح.",
+        footer_sub: "من نغمات الباس إلى أضواء المسرح — الرحلة مستمرة."
+      }
+    };
+
+    // Save default English HTML for every [data-i18n] element
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      translations.en[el.dataset.i18n] = el.innerHTML;
+    });
+
+    const langSelect = document.getElementById("langSelect");
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.dataset.i18n;
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        } else if (translations.en[key] !== undefined) {
+          el.innerHTML = translations.en[key];
+        }
+      });
+      localStorage.setItem("niluk_lang", lang);
+    }
+
+    langSelect.addEventListener("change", e => setLanguage(e.target.value));
+    const savedLang = localStorage.getItem("niluk_lang");
+    if (savedLang && translations[savedLang]) {
+      langSelect.value = savedLang;
+      setLanguage(savedLang);
+    }
   </script>
 </body>
 </html>
