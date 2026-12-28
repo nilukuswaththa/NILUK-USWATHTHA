@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niluk Uswaththa | Musician, Bass Guitarist, Vocalist & Composer</title>
+  <meta name="description" content="Official portfolio of Niluk Uswaththa — Sri Lankan musician, bass guitarist, vocalist, composer, and live performer based in Dubai, UAE." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #08080a;
+      --bg-elevated: #111115;
+      --bg-card: #15151b;
+      --border: rgba(212, 175, 55, 0.22);
+      --border-soft: rgba(255, 255, 255, 0.08);
+      --gold: #d4af37;
+      --gold-light: #f0d77b;
+      --gold-dim: rgba(212, 175, 55, 0.12);
+      --text: #f3f1ea;
+      --text-muted: #a6a39a;
+      --radius: 14px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      --max-w: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.09), transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(212, 175, 55, 0.06), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: "Cinzel", Georgia, serif;
+      letter-spacing: 0.03em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(100% - 2.5rem, var(--max-w));
+      margin-inline: auto;
+    }
+
+    /* Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 8, 10, 0.78);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+    }
+
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.12em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-cta {
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      transition: 0.25s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold);
+      color: #0b0b0d;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      border-radius: 8px;
+      padding: 0.4rem 0.7rem;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 7rem 0 4.5rem;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--gold-dim);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, #fff 20%, var(--gold-light) 65%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--gold-light);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      max-width: 60ch;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.82rem 1.5rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.25s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #0b0b0d;
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(212, 175, 55, 0.35);
+    }
+
+    .btn-outline {
+      border-color: var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 540px;
+    }
+
+    .stat-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--gold-light);
+      font-family: "Cinzel", Georgia, serif;
+    }
+
+    .stat-box span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .hero-card {
+      background: linear-gradient(160deg, rgba(212, 175, 55, 0.12), rgba(17, 17, 21, 0.96) 45%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+      margin-bottom: 1.2rem;
+      display: block;
+      filter: contrast(1.05);
+    }
+
+    .profile-meta {
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .profile-meta strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section {
+      padding: 5.5rem 0;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 2.6rem;
+    }
+
+    .section-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.55rem;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+      margin-bottom: 0.75rem;
+      color: #fff;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border);
+      transform: translateY(-3px);
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      color: var(--gold-light);
+      margin-bottom: 0.35rem;
+    }
+
+    .card .meta {
+      font-size: 0.82rem;
+      color: var(--gold);
+      margin-bottom: 0.85rem;
+      display: block;
+      font-weight: 500;
+    }
+
+    .card p, .card li {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .card ul {
+      padding-left: 1.15rem;
+      margin-top: 0.65rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    /* Quote */
+    .quote-box {
+      margin-top: 2rem;
+      padding: 1.8rem 2rem;
+      border-left: 3px solid var(--gold);
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.08), transparent);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .quote-box blockquote {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.2rem;
+      color: var(--gold-light);
+      margin-bottom: 0.65rem;
+    }
+
+    .quote-box p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .tab-btn {
+      padding: 0.6rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      border-color: var(--gold);
+      background: var(--gold-dim);
+      color: var(--gold-light);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* Chips */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.9rem;
+    }
+
+    .chip {
+      padding: 0.38rem 0.82rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-soft);
+      color: var(--text);
+    }
+
+    /* Press & Media Links */
+    .link-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1.15rem;
+      margin-top: 0.9rem;
+    }
+
+    .press-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .press-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Form */
+    .form-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.82rem 0.95rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: #0d0d11;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-status {
+      font-size: 0.9rem;
+      margin-top: 0.6rem;
+      min-height: 1.4rem;
+      color: var(--gold-light);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 3rem 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    footer .closing-title {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--gold-light);
+      margin-bottom: 0.4rem;
+    }
+
+    /* Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links, .nav-cta {
+        display: none;
+      }
+
+      .menu-btn {
+        display: inline-block;
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: #0d0d11;
+        padding: 1.25rem 1.5rem;
+        border-bottom: 1px solid var(--border-soft);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">NILUK USWATHTHA</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#music">Music & Studio</a></li>
+        <li><a href="#press">Press</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#booking">Bookings</a></li>
+      </ul>
+      <a href="#booking" class="nav-cta">Book Niluk</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" style="border-top:none;">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">2002 – Present &bull; Dubai, UAE</span>
+          <h1>NILUK USWATHTHA</h1>
+          <div class="hero-sub">Musician | Bass Guitarist | Vocalist | Composer | Live Performer</div>
+          <p>
+            Over 24 years of professional excellence across live concerts, televised music productions, studio recording,
+            and international stages across Europe, Sri Lanka, and the Middle East. Currently performing with
+            <strong>Seven Notes Live Band Dubai</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Book for Events & Studio</a>
+            <a href="#press" class="btn btn-outline">Press & Recognition</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>24+ Yrs</strong>
+              <span>Musical Career</span>
+            </div>
+            <div class="stat-box">
+              <strong>9+ Countries</strong>
+              <span>Europe & Middle East</span>
+            </div>
+            <div class="stat-box">
+              <strong>2025</strong>
+              <span>Kala Vibhushan Award</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal">
+          <img
+            src="niluk-portrait.jpg"
+            alt="Niluk Uswaththa with bass guitar fretboard"
+            class="hero-photo"
+          />
+          <div class="profile-meta">
+            <div>Full Name: <strong>Uswaththage Don Niluk Ranga Kumara</strong></div>
+            <div>Date of Birth: <strong>15 April 1988</strong></div>
+            <div>Based In: <strong>Dubai, United Arab Emirates</strong></div>
+            <div>Nationality: <strong>Sri Lankan</strong></div>
+            <div>Recognition: <strong>Sri Lankan Government–Issued Artist ID</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Statement -->
+    <section id="about">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Professional Artist Profile</span>
+          <h2>Two Decades of Heritage, Rhythm & Global Stages</h2>
+          <p>
+            Beginning his musical journey in 2002, Niluk Uswaththa has built a versatile career as a bass guitarist,
+            vocalist, composer, lead guitarist, recording musician, and live performer.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Biography</h3>
+            <span class="meta">Sri Lanka &bull; Europe &bull; Middle East</span>
+            <p>
+              Throughout his career, Niluk has performed alongside legendary Sri Lankan artists including Rajiv Sebastian,
+              Mahinda Silva, and Saman de Silva, appeared on major national television music programs, contributed bass guitar
+              to acclaimed studio recordings, and represented Sri Lankan musical talent internationally.
+            </p>
+            <p style="margin-top:0.8rem;">
+              Currently based in Dubai, he performs with Seven Notes Live Band Dubai while developing his independent career
+              as a vocalist, composer, songwriter, and recording artist.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Musical Philosophy & Skills</h3>
+            <span class="meta">Core Expertise</span>
+            <ul>
+              <li><strong>Bass Guitar:</strong> Live performance, studio recording, groove, rhythm & band arrangements</li>
+              <li><strong>Vocals:</strong> Lead & supporting vocals in Sri Lankan pop and contemporary repertoire</li>
+              <li><strong>Additional:</strong> Lead guitar, composition, songwriting, melody creation & stage-drama music</li>
+              <li><strong>Production:</strong> Live event organization, artist coordination & media production management</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="quote-box">
+          <blockquote>“Music is not simply what I do. It is the language through which I connect with people.”</blockquote>
+          <p>Learn from every musician. Respect every stage. Create with purpose. Never stop evolving.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Tabs -->
+    <section id="experience">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Career Timeline</span>
+          <h2>Bands, Collaborations, TV, Radio & Production</h2>
+          <p>Switch between tabs to explore Niluk's live-band leadership, television & radio history, and event production roles.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="bands">Bands & Artists</button>
+          <button class="tab-btn" data-tab="tv">TV & Radio</button>
+          <button class="tab-btn" data-tab="production">Production & Events</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-bands">
+          <div class="grid-3">
+            <div class="card">
+              <h3>Seven Notes Live Band Dubai</h3>
+              <span class="meta">Bass Guitarist | 2021 – Present</span>
+              <p>Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.</p>
+            </div>
+            <div class="card">
+              <h3>Rajiv Sebastian — Rajiv and the Clan</h3>
+              <span class="meta">Bass Guitarist | Dec 2015 – Jan 2021</span>
+              <p>Major national & international concerts, studio sessions, and classic Sri Lankan 70s pop and baila productions.</p>
+            </div>
+            <div class="card">
+              <h3>Mahinda Silva with Superstars</h3>
+              <span class="meta">Bass Guitarist | 2012 – Nov 2014</span>
+              <p>Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.</p>
+            </div>
+            <div class="card">
+              <h3>Saman and the Clan</h3>
+              <span class="meta">Bass Guitarist | ~1 Year</span>
+              <p>Live performances and professional musical productions alongside acclaimed Sri Lankan vocalist Saman de Silva.</p>
+            </div>
+            <div class="card">
+              <h3>Panadura Yes</h3>
+              <span class="meta">Bass Guitarist | ~2 Years</span>
+              <p>Professional live-band performance delivering diverse musical arrangements across Sri Lankan stages.</p>
+            </div>
+            <div class="card">
+              <h3>Rhythm of the Universe — Jordan</h3>
+              <span class="meta">Lead Guitarist | 2007 – 2008</span>
+              <p>International band experience in Jordan performing for multicultural audiences across diverse musical environments.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-tv">
+          <div class="grid-3">
+            <div class="card">
+              <h3>TNL TV — Dialog Ridma Rathriya</h3>
+              <span class="meta">Official Bass Guitarist | 2015 – 2020</span>
+              <p>Five years performing alongside leading Sri Lankan artists in major televised live music presentations.</p>
+              <div class="link-group">
+                <a class="press-link" href="https://varunamultimedia.me" target="_blank" rel="noopener">varunamultimedia.me &#8599;</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Swarnavahini</h3>
+              <span class="meta">Hathdinnath Tharu & My Family | 2014 – 2020</span>
+              <p>Regular performing bass guitarist with the live bands of prime-time television music and entertainment programs.</p>
+            </div>
+
+            <div class="card">
+              <h3>Rupavahini — Thala Bashana</h3>
+              <span class="meta">Live Music Bass Guitar</span>
+              <p>Performed bass guitar with the live band of <em>Thala Bashana</em>, telecast on Rupavahini.</p>
+              <div class="link-group">
+                <a class="press-link" href="https://youtu.be/NAmpRbqUGXI" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Rupavahini — Peo Rhythm Chat</h3>
+              <span class="meta">Rajiv and the Clan</span>
+              <p>Played bass guitar with Rajiv and the Clan, the famous Sri Lankan pop band of the 1970s, on Rupavahini's <em>Peo Rhythm Chat</em>.</p>
+              <div class="link-group">
+                <a class="press-link" href="https://youtu.be/nSv3BXg4_wk" target="_blank" rel="noopener">Watch on YouTube &#8599;</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>TV 1 — Roba Eve</h3>
+              <span class="meta">Live Music Television Programme</span>
+              <p>Played bass guitar with the programme's live band on <em>Roba Eve</em>, telecast on TV 1.</p>
+              <div class="link-group">
+                <a class="press-link" href="https://www.facebook.com/share/v/1A2NBtQVog/" target="_blank" rel="noopener">Watch on Facebook &#8599;</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Y FM 92.1 — Y Unplugged</h3>
+              <span class="meta">Live Radio Studio Session</span>
+              <p>Played bass guitar for a live music programme in the Y FM studio with fellow musicians.</p>
+              <div class="link-group">
+                <a class="press-link" href="https://www.facebook.com/share/1APRrTP9hg" target="_blank" rel="noopener">View on Facebook &#8599;</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Sirasa TV</h3>
+              <span class="meta">Live Morning Programmes</span>
+              <p>Participated in multiple live morning programmes and televised musical segments alongside established artists and production teams.</p>
+            </div>
+
+            <div class="card">
+              <h3>TV Derana — Malbara Derana</h3>
+              <span class="meta">Morning Music Programme</span>
+              <p>Played bass guitar live with the programme's band alongside guest artists on <em>Malbara Derana</em>.</p>
+              <div class="link-group">
+                <a class="press-link" href="https://youtu.be/C25KfkxzSKM" target="_blank" rel="noopener">Clip 1 &#8599;</a>
+                <a class="press-link" href="https://youtu.be/EJ4VCIGWFRA" target="_blank" rel="noopener">Clip 2 &#8599;</a>
+                <a class="press-link" href="https://youtu.be/r26BWPzIHTO" target="_blank" rel="noopener">Clip 3 &#8599;</a>
+                <a class="press-link" href="https://www.facebook.com/share/v/1VbZSEt6hC" target="_blank" rel="noopener">Facebook &#8599;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-production">
+          <div class="grid-2">
+            <div class="card">
+              <h3>4th of February (Pvt.) Limited</h3>
+              <span class="meta">Production Manager & Music Freelancer | Sep 2016 – May 2021</span>
+              <ul>
+                <li>Managed daily production workflows, quality control, editing, printing, and duplication.</li>
+                <li>Collaborated with writers, directors, managers, and technical crews across projects.</li>
+                <li>Supported media management in Mac-based and networked production environments.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Music Event Organizer — Dubai, UAE</h3>
+              <span class="meta">Live Entertainment & Operations</span>
+              <ul>
+                <li>Planned and managed live concerts, entertainment productions, and cultural events.</li>
+                <li>Coordinated artists, musicians, sound/stage teams, venues, and sponsors.</li>
+                <li>Supervised schedules, operational logistics, and stage production standards.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Original Music & Studio -->
+    <section id="music">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Original Music & Recording</span>
+          <h2>Studio Credits, Compositions & Live Sessions</h2>
+          <p>Independent songwriting and vocals alongside professional studio bass recording credits.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>Mathakada</h3>
+            <span class="meta">Original Song 01</span>
+            <p>Music, Melody & Vocals by Niluk Uswaththa.</p>
+          </div>
+          <div class="card">
+            <h3>Malak Se Oba</h3>
+            <span class="meta">Original Song 02</span>
+            <p>Lyrics, Music, Melody & Vocals by Niluk Uswaththa.</p>
+          </div>
+          <div class="card">
+            <h3>Original Songs & Torana Studio</h3>
+            <span class="meta">Bass Guitar Recording Credits</span>
+            <p>
+              Played bass guitar on original song recordings including <em>“Ape Dadda”</em> by Mariazelle Goonetilleke
+              and <em>“Haal Massa (Viyole Viyole)”</em> by Yohani (music by Rajiv Sebastian), as well as sessions at
+              Torana Recording Studio.
+            </p>
+            <div class="link-group">
+              <a class="press-link" href="https://youtu.be/guhnOGoid-w" target="_blank" rel="noopener">Track 1 &#8599;</a>
+              <a class="press-link" href="https://youtu.be/YfthIleltyM" target="_blank" rel="noopener">Track 2 &#8599;</a>
+              <a class="press-link" href="https://youtu.be/93U2yAPzBu8" target="_blank" rel="noopener">Track 3 &#8599;</a>
+              <a class="press-link" href="https://youtu.be/O5Q5s-rZ_oI" target="_blank" rel="noopener">Track 4 &#8599;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:1.5rem;">
+          <div class="card">
+            <h3>Europe Performances</h3>
+            <span class="meta">International Touring</span>
+            <div class="chips">
+              <span class="chip">Denmark</span>
+              <span class="chip">France</span>
+              <span class="chip">Sweden</span>
+              <span class="chip">Austria</span>
+              <span class="chip">Italy</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Middle East Performances</h3>
+            <span class="meta">Regional Presence</span>
+            <div class="chips">
+              <span class="chip">United Arab Emirates</span>
+              <span class="chip">Jordan</span>
+              <span class="chip">Bahrain</span>
+              <span class="chip">Gulf Region</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Press & Media -->
+    <section id="press">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Media & Newspaper Recognition</span>
+          <h2>Featured in The Island</h2>
+          <p>Coverage of Niluk Uswaththa's career, Seven Notes Live Band Dubai, and international musical milestones.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>01 — Rajiv Sebastian: Pop & Baila Extravaganza</h3>
+            <span class="meta">The Island</span>
+            <p>Coverage of the 70s Pop Hits & Baila extravaganza celebrating Sri Lankan music in Dubai.</p>
+            <div class="link-group">
+              <a class="press-link" href="https://island.lk/rajiv-lights-up-dubai-with-pop-and-baila-extravaganza/" target="_blank" rel="noopener">Read Article &#8599;</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>02 — Memories of Milton: Live in Concert</h3>
+            <span class="meta">The Island</span>
+            <p>Feature on the tribute concert bringing classic Sri Lankan music to audiences in Dubai.</p>
+            <div class="link-group">
+              <a class="press-link" href="https://island.lk/memories-of-milton-live-in-concert-to-enchant-dubai/" target="_blank" rel="noopener">Read Article &#8599;</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>03 — Seven Notes & Niluk Active in Dubai</h3>
+            <span class="meta">The Island</span>
+            <p>Spotlight on Niluk Uswaththa and Seven Notes Live Band Dubai's active live performance schedule.</p>
+            <div class="link-group">
+              <a class="press-link" href="https://island.lk/seven-notes-and-niluk-active-in-dubai/" target="_blank" rel="noopener">Read Article &#8599;</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>04 — Christmas & New Year Wishes</h3>
+            <span class="meta">The Island</span>
+            <p>Seasonal media feature highlighting artists and entertainers celebrating the festive season.</p>
+            <div class="link-group">
+              <a class="press-link" href="https://island.lk/greetings-to-make-your-christmas-and-new-year-extra-bright/" target="_blank" rel="noopener">Read Article &#8599;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Awards & Official Credentials</span>
+          <h2>Recognized Contribution to Music</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Kala Vibhushan Golden Award 2025</h3>
+            <span class="meta">National Recognition</span>
+            <p>Honored for over two decades of dedication, artistry, and contribution to Sri Lankan and international music.</p>
+          </div>
+          <div class="card">
+            <h3>Sri Lankan Government–Issued Artist ID</h3>
+            <span class="meta">Official Performing Arts Credential</span>
+            <p>Holder of an official Artist ID issued by the Government of Sri Lanka recognizing his professional standing in the performing arts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Professional Bookings & Collaborations</span>
+          <h2>Book Niluk Uswaththa</h2>
+          <p>Available worldwide for live concerts, corporate events, weddings, TV productions, studio bass sessions, and original music projects.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Available For</h3>
+            <div class="chips">
+              <span class="chip">Concerts</span>
+              <span class="chip">Corporate Events</span>
+              <span class="chip">Weddings</span>
+              <span class="chip">Private Functions</span>
+              <span class="chip">International Events</span>
+              <span class="chip">Studio Recording</span>
+              <span class="chip">TV Productions</span>
+              <span class="chip">Live-Band Performances</span>
+              <span class="chip">Original Music Projects</span>
+            </div>
+            <p style="margin-top:1.4rem;">
+              <strong>Base:</strong> Dubai, United Arab Emirates<br />
+              <strong>Instagram / Facebook / YouTube:</strong> Replace with official profile URLs
+            </p>
+          </div>
+
+          <form class="card form-grid" id="bookingForm">
+            <div>
+              <label for="name">Your Name</label>
+              <input id="name" type="text" placeholder="Enter your name" required />
+            </div>
+            <div>
+              <label for="email">Email or WhatsApp</label>
+              <input id="email" type="text" placeholder="you@example.com / +971..." required />
+            </div>
+            <div>
+              <label for="eventType">Inquiry Type</label>
+              <select id="eventType">
+                <option>Concert / Live Performance</option>
+                <option>Corporate Event / Wedding</option>
+                <option>Studio Recording Session</option>
+                <option>TV / Media Production</option>
+                <option>Musical Collaboration</option>
+              </select>
+            </div>
+            <div>
+              <label for="message">Event Date, Location & Details</label>
+              <textarea id="message" placeholder="Tell us about your event or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Booking Inquiry</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="closing-title">NILUK USWATHTHA</div>
+      <p>24+ Years of Music. One Passion. A Lifetime on Stage.</p>
+      <p style="margin-top:0.5rem; font-size:0.82rem;">From the bass line to the spotlight &mdash; the journey continues.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    // Tabs
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        tabPanels.forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(`tab-${target}`).classList.add("active");
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Booking form validation demo
+    const bookingForm = document.getElementById("bookingForm");
+    const formStatus = document.getElementById("formStatus");
+    bookingForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      formStatus.textContent = `Thank you, ${name}. Your inquiry is ready! Connect Formspree or mailto: to receive emails directly.`;
+      bookingForm.reset();
+    });
+  </script>
+</body>
+</html>
