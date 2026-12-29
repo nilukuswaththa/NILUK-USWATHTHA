@@ -1,140 +1,142 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-  <meta name="google-site-verification" content="WE3Px-WvZ33cAEp12jspMWLwcS81oOgn7D-UK2tysqk" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Niluk Uswaththa | Musician, Bass Guitarist, Vocalist & Composer</title>
-  <meta name="description" content="Official portfolio of Niluk Uswaththa — Sri Lankan musician, bass guitarist, vocalist, composer, and live performer based in Dubai, UAE." />
-  <link rel="canonical" href="https://lashanchamod.github.io/NILUK-USWATHTHA/" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Niluk Uswaththa",
-  "jobTitle": "Musician, Bass Guitarist, Vocalist and Composer",
-  "url": "https://lashanchamod.github.io/NILUK-USWATHTHA/"
-}
-</script>
+  <title>Niluk Uswaththa — Official Artist Profile & EPK</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
   <style>
     :root {
-      --bg: #08080a;
-      --bg-elevated: #111115;
-      --bg-card: #15151b;
-      --border: rgba(212, 175, 55, 0.22);
-      --border-soft: rgba(255, 255, 255, 0.08);
+      --bg: #0b0b0d;
+      --surface: #141418;
+      --surface-2: #1c1c22;
+      --text: #f5f3ee;
+      --muted: #b7b2a6;
       --gold: #d4af37;
-      --gold-light: #f0d77b;
-      --gold-dim: rgba(212, 175, 55, 0.12);
-      --text: #f3f1ea;
-      --text-muted: #a6a39a;
-      --radius: 14px;
-      --shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
-      --max-w: 1180px;
+      --gold-soft: rgba(212, 175, 55, 0.16);
+      --border: rgba(255, 255, 255, 0.1);
+      --radius: 18px;
+      --max: 1160px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
-      font-family: "Inter", system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.09), transparent 35%),
-        radial-gradient(circle at 85% 25%, rgba(212, 175, 55, 0.06), transparent 30%),
-        var(--bg);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #1b1710 0%, var(--bg) 48%);
       color: var(--text);
       line-height: 1.65;
       overflow-x: hidden;
     }
 
-    html[lang="si"] body {
-      font-family: "Noto Sans Sinhala", "Inter", system-ui, sans-serif;
-    }
-
-    html[lang="ar"] body {
-      font-family: "Noto Sans Arabic", "Inter", system-ui, sans-serif;
-    }
-
-    h1, h2, h3, .brand {
-      font-family: "Cinzel", Georgia, serif;
-      letter-spacing: 0.03em;
-    }
-
-    html[lang="si"] h1,
-    html[lang="si"] h2,
-    html[lang="si"] h3,
-    html[lang="si"] .brand {
-      font-family: "Noto Sans Sinhala", "Cinzel", serif;
-      letter-spacing: 0;
-    }
-
-    html[lang="ar"] h1,
-    html[lang="ar"] h2,
-    html[lang="ar"] h3,
-    html[lang="ar"] .brand {
-      font-family: "Noto Sans Arabic", "Cinzel", serif;
-      letter-spacing: 0;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .container {
-      width: min(100% - 2.5rem, var(--max-w));
-      margin-inline: auto;
+      width: min(var(--max), 92%);
+      margin: 0 auto;
     }
 
-    /* Navigation */
-    header {
+    /* Left & Right Side Photo Strips (Desktop) */
+    .side-strips {
       position: fixed;
+      top: 74px;
+      bottom: 0;
+      width: 112px;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 15;
+      opacity: 0.72;
+      -webkit-mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+      mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+    }
+
+    .side-strips.left { left: 10px; }
+    .side-strips.right { right: 10px; }
+
+    .side-track {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 8px 0;
+      will-change: transform;
+    }
+
+    .side-strips.left .side-track {
+      animation: sideScrollUp 34s linear infinite;
+    }
+
+    .side-strips.right .side-track {
+      animation: sideScrollDown 38s linear infinite;
+    }
+
+    .side-photo {
+      width: 100%;
+      height: 148px;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+      background: var(--surface-2);
+      flex-shrink: 0;
+    }
+
+    @keyframes sideScrollUp {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-50%); }
+    }
+
+    @keyframes sideScrollDown {
+      0% { transform: translateY(-50%); }
+      100% { transform: translateY(0); }
+    }
+
+    @media (max-width: 1380px) {
+      .side-strips { display: none; }
+    }
+
+    /* Header */
+    header {
+      position: sticky;
       top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
+      z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(8, 8, 10, 0.78);
-      border-bottom: 1px solid var(--border-soft);
+      background: rgba(11, 11, 13, 0.82);
+      border-bottom: 1px solid var(--border);
     }
 
     .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.85rem;
       height: 74px;
+      gap: 1rem;
     }
 
     .brand {
-      font-size: 1.15rem;
+      font-family: 'Cinzel', serif;
       font-weight: 700;
-      color: var(--gold-light);
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
+      font-size: 1.05rem;
+      color: var(--gold);
       white-space: nowrap;
     }
 
     .nav-links {
       display: flex;
-      gap: 1.25rem;
+      gap: 1.35rem;
       list-style: none;
-      font-size: 0.86rem;
-      color: var(--text-muted);
+      font-size: 0.9rem;
+      color: var(--muted);
     }
 
-    .nav-links a:hover {
-      color: var(--gold-light);
-    }
+    .nav-links a:hover { color: var(--gold); }
 
     .nav-actions {
       display: flex;
@@ -143,25 +145,26 @@
     }
 
     .lang-select {
-      padding: 0.45rem 0.75rem;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid rgba(212, 175, 55, 0.4);
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      color: var(--gold-light);
-      font-size: 0.8rem;
+      padding: 0.48rem 0.8rem;
+      font-size: 0.84rem;
       font-weight: 600;
       cursor: pointer;
-      width: auto;
+      outline: none;
     }
 
+    .lang-select:focus { border-color: var(--gold); }
+
     .nav-cta {
-      padding: 0.55rem 1.1rem;
+      padding: 0.58rem 1.05rem;
       border-radius: 999px;
       border: 1px solid var(--gold);
-      color: var(--gold-light);
-      font-size: 0.82rem;
+      color: var(--gold);
+      font-size: 0.85rem;
       font-weight: 600;
-      letter-spacing: 0.06em;
       transition: 0.25s ease;
       white-space: nowrap;
     }
@@ -175,340 +178,165 @@
       display: none;
       background: none;
       border: 1px solid var(--border);
-      color: var(--gold-light);
-      border-radius: 8px;
-      padding: 0.4rem 0.7rem;
-      font-size: 1.1rem;
+      color: var(--text);
+      font-size: 1.25rem;
+      padding: 0.35rem 0.65rem;
+      border-radius: 10px;
       cursor: pointer;
     }
 
     /* Hero */
     .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      padding: 7rem 0 4.5rem;
+      padding: 4.5rem 0 3.2rem;
       position: relative;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 3rem;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 2.5rem;
       align-items: center;
     }
 
     .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.4rem 0.9rem;
+      display: inline-block;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--gold-dim);
-      color: var(--gold-light);
+      background: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold);
       font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.1rem;
+      font-weight: 600;
     }
 
-    .hero h1 {
-      font-size: clamp(2.4rem, 5.2vw, 4.4rem);
-      line-height: 1.1;
-      margin-bottom: 1rem;
-      background: linear-gradient(135deg, #fff 20%, var(--gold-light) 65%, var(--gold) 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.4rem, 5vw, 4.1rem);
+      line-height: 1.08;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.9rem;
     }
 
     .hero-sub {
-      font-size: 1.05rem;
-      color: var(--gold-light);
+      font-size: 1.08rem;
+      color: var(--gold);
       font-weight: 500;
-      margin-bottom: 1rem;
+      margin-bottom: 1.15rem;
     }
 
     .hero p {
-      color: var(--text-muted);
-      max-width: 60ch;
-      margin-bottom: 1.8rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin-bottom: 1.7rem;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 0.9rem;
-      margin-bottom: 2.2rem;
+      margin-bottom: 2rem;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.82rem 1.5rem;
+      gap: 0.5rem;
+      padding: 0.85rem 1.45rem;
       border-radius: 999px;
-      font-size: 0.9rem;
       font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
       cursor: pointer;
       transition: 0.25s ease;
-      border: 1px solid transparent;
     }
 
-    .btn-primary {
-      background: linear-gradient(135deg, var(--gold-light), var(--gold));
-      color: #0b0b0d;
-      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.25);
-    }
+    .btn-primary { background: var(--gold); color: #0b0b0d; }
+    .btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
 
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 14px 32px rgba(212, 175, 55, 0.35);
-    }
-
-    .btn-outline {
-      border-color: var(--border);
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--gold);
-      color: var(--gold-light);
-    }
+    .btn-outline { border-color: var(--border); color: var(--text); background: rgba(255, 255, 255, 0.02); }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
 
     .hero-stats {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1rem;
-      max-width: 540px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.9rem;
     }
 
     .stat-box {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-soft);
-      border-radius: 12px;
-      padding: 0.9rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
     }
 
     .stat-box strong {
       display: block;
-      font-size: 1.25rem;
-      color: var(--gold-light);
-      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--gold);
     }
 
     .stat-box span {
-      font-size: 0.78rem;
-      color: var(--text-muted);
+      font-size: 0.82rem;
+      color: var(--muted);
     }
 
     .hero-card {
-      background: linear-gradient(160deg, rgba(212, 175, 55, 0.12), rgba(17, 17, 21, 0.96) 45%);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 2rem;
-      box-shadow: var(--shadow);
+      background: linear-gradient(165deg, var(--surface-2), var(--surface));
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 24px;
+      padding: 1.25rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
     }
 
     .hero-photo {
       width: 100%;
-      aspect-ratio: 4 / 5;
+      aspect-ratio: 4 / 4.4;
       object-fit: cover;
-      object-position: center 20%;
-      border-radius: 14px;
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
-      margin-bottom: 1.2rem;
+      object-position: center 15%;
+      border-radius: 16px;
       display: block;
-      filter: contrast(1.05);
-      cursor: zoom-in;
-      transition: transform 0.25s ease, border-color 0.25s ease;
-    }
-
-    .hero-photo:hover {
-      transform: scale(1.015);
-      border-color: var(--gold);
-    }
-
-    .card-photo {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      border-radius: 10px;
-      border: 1px solid var(--border-soft);
-      margin-bottom: 0.9rem;
-      display: block;
-      cursor: zoom-in;
-      transition: transform 0.25s ease, border-color 0.25s ease;
-    }
-
-    .card-photo:hover {
-      transform: scale(1.02);
-      border-color: var(--gold);
-    }
-
-    /* Photo Lightbox Modal */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 999;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      background: rgba(5, 5, 7, 0.92);
-      backdrop-filter: blur(10px);
-    }
-
-    .lightbox.open {
-      display: flex;
-    }
-
-    .lightbox-inner {
-      position: relative;
-      max-width: min(960px, 100%);
-      max-height: 90vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .lightbox img {
-      max-width: 100%;
-      max-height: 80vh;
-      object-fit: contain;
-      border-radius: 12px;
+      margin-bottom: 1rem;
       border: 1px solid var(--border);
-      box-shadow: var(--shadow);
     }
 
-    .lightbox-caption {
-      color: var(--gold-light);
-      font-size: 0.92rem;
-      text-align: center;
+    .profile-meta {
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.88rem;
     }
 
-    .lightbox-close {
-      position: fixed;
-      top: 1.25rem;
-      right: 1.25rem;
-      width: 44px;
-      height: 44px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      color: var(--gold-light);
-      font-size: 1.4rem;
-      line-height: 1;
-      cursor: pointer;
-    }
-
-    .lightbox-close:hover {
-      background: var(--gold);
-      color: #0b0b0d;
-    }
-
-    /* Side Photo Strips (Desktop) */
-    .side-strips {
-      position: fixed;
-      top: 74px;
-      bottom: 0;
-      width: 132px;
-      z-index: 40;
-      pointer-events: none;
-      overflow: hidden;
-      padding: 0.75rem 0;
-      mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
-      -webkit-mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
-    }
-
-    .side-strips.left {
-      left: 0.65rem;
-    }
-
-    .side-strips.right {
-      right: 0.65rem;
-    }
-
-    html[dir="rtl"] .side-strips.left {
-      left: auto;
-      right: 0.65rem;
-    }
-
-    html[dir="rtl"] .side-strips.right {
-      right: auto;
-      left: 0.65rem;
-    }
-
-    .side-track {
+    .profile-meta div {
       display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      pointer-events: auto;
+      justify-content: space-between;
+      gap: 1rem;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+      padding-bottom: 0.45rem;
     }
 
-    .side-strips.left .side-track {
-      animation: stripUp 34s linear infinite;
-    }
+    .profile-meta div:last-child { border-bottom: none; padding-bottom: 0; }
+    .profile-meta span { color: var(--muted); }
+    .profile-meta strong { text-align: right; font-weight: 600; }
 
-    .side-strips.right .side-track {
-      animation: stripDown 38s linear infinite;
-    }
-
-    .side-strips:hover .side-track {
-      animation-play-state: paused;
-    }
-
-    .side-photo {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
-      cursor: zoom-in;
-      opacity: 0.86;
-      transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
-      display: block;
-    }
-
-    .side-photo:hover {
-      opacity: 1;
-      transform: scale(1.04);
-      border-color: var(--gold-light);
-    }
-
-    @keyframes stripUp {
-      0% { transform: translateY(0); }
-      100% { transform: translateY(-50%); }
-    }
-
-    @keyframes stripDown {
-      0% { transform: translateY(-50%); }
-      100% { transform: translateY(0); }
-    }
-
-    /* Repeating Horizontal Photo Strip (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) */
+    /* Seamless Gallery Strips Between Sections */
     .gallery-strip {
-      display: block;
+      width: 100%;
       overflow: hidden;
       padding: 0.85rem 0;
-      border-top: 1px solid var(--border-soft);
-      border-bottom: 1px solid var(--border-soft);
-      background: rgba(17, 17, 21, 0.75);
-      mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
-      -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+      border-top: 1px solid rgba(212, 175, 55, 0.14);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+      background: rgba(20, 20, 24, 0.55);
     }
 
     .gallery-track {
       display: flex;
-      gap: 0.75rem;
+      gap: 0.85rem;
       width: max-content;
-      animation: stripLeft 42s linear infinite;
+      animation: galleryMarquee 42s linear infinite;
+      will-change: transform;
     }
 
     .gallery-strip:hover .gallery-track {
@@ -516,389 +344,384 @@
     }
 
     .gallery-photo {
-      width: 104px;
-      height: 124px;
-      flex: 0 0 auto;
+      height: 118px;
+      width: 176px;
       object-fit: cover;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      cursor: zoom-in;
-      display: block;
+      object-position: center 20%;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      flex-shrink: 0;
+      cursor: pointer;
       transition: transform 0.25s ease, border-color 0.25s ease;
+      background: var(--surface-2);
     }
 
     .gallery-photo:hover {
-      transform: scale(1.05);
-      border-color: var(--gold-light);
+      transform: translateY(-2px) scale(1.02);
+      border-color: var(--gold);
     }
 
-    @keyframes stripLeft {
+    @keyframes galleryMarquee {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
 
-    @media (max-width: 1380px) {
-      .side-strips {
-        display: none;
-      }
-    }
-
-    .profile-meta {
-      display: grid;
-      gap: 0.45rem;
-      font-size: 0.86rem;
-      color: var(--text-muted);
-    }
-
-    .profile-meta strong {
-      color: var(--text);
-      font-weight: 500;
-    }
-
     /* Sections */
     section {
-      padding: 5.5rem 0;
-      border-top: 1px solid var(--border-soft);
+      padding: 4.5rem 0;
+      border-top: 1px solid var(--border);
     }
 
-    .section-head {
-      max-width: 720px;
-      margin-bottom: 2.6rem;
-    }
+    .section-head { margin-bottom: 2.2rem; }
 
     .section-tag {
+      color: var(--gold);
       font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 0.55rem;
+      font-weight: 700;
       display: block;
+      margin-bottom: 0.45rem;
     }
 
-    .section-head h2 {
-      font-size: clamp(1.7rem, 3.2vw, 2.5rem);
-      margin-bottom: 0.75rem;
-      color: #fff;
-    }
-
-    .section-head p {
-      color: var(--text-muted);
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 1.65rem;
-      transition: border-color 0.25s ease, transform 0.25s ease;
-    }
-
-    .card:hover {
-      border-color: var(--border);
-      transform: translateY(-3px);
-    }
-
-    .card h3 {
-      font-size: 1.15rem;
-      color: var(--gold-light);
-      margin-bottom: 0.35rem;
-    }
-
-    .card .meta {
-      font-size: 0.82rem;
-      color: var(--gold);
-      margin-bottom: 0.85rem;
-      display: block;
-      font-weight: 500;
-    }
-
-    .card p, .card li {
-      color: var(--text-muted);
-      font-size: 0.94rem;
-    }
-
-    .card ul {
-      padding-left: 1.15rem;
-      padding-inline-start: 1.15rem;
-      margin-top: 0.65rem;
-      display: grid;
-      gap: 0.35rem;
-    }
-
-    /* Quote */
-    .quote-box {
-      margin-top: 2rem;
-      padding: 1.8rem 2rem;
-      border-left: 3px solid var(--gold);
-      border-inline-start: 3px solid var(--gold);
-      background: linear-gradient(90deg, rgba(212, 175, 55, 0.08), transparent);
-      border-radius: 0 var(--radius) var(--radius) 0;
-    }
-
-    .quote-box blockquote {
-      font-family: "Cinzel", Georgia, serif;
-      font-size: 1.2rem;
-      color: var(--gold-light);
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.7rem, 3.4vw, 2.5rem);
       margin-bottom: 0.65rem;
     }
 
-    .quote-box p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
+    .section-head p {
+      color: var(--muted);
+      max-width: 66ch;
     }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.35rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(212, 175, 55, 0.45);
+      transform: translateY(-3px);
+    }
+
+    .card-photo {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 12px;
+      display: block;
+      margin-bottom: 1rem;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      cursor: pointer;
+    }
+
+    .event-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+
+    .event-photo {
+      aspect-ratio: 4 / 3;
+      margin-bottom: 0;
+      cursor: pointer;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.45rem;
+      color: var(--gold);
+    }
+
+    .card .meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .card ul { padding-left: 1.15rem; display: grid; gap: 0.45rem; }
 
     /* Tabs */
     .tabs {
       display: flex;
       flex-wrap: wrap;
       gap: 0.65rem;
-      margin-bottom: 1.8rem;
+      margin-bottom: 1.5rem;
     }
 
     .tab-btn {
-      padding: 0.6rem 1.2rem;
+      padding: 0.65rem 1.15rem;
       border-radius: 999px;
-      border: 1px solid var(--border-soft);
-      background: var(--bg-elevated);
-      color: var(--text-muted);
-      font-size: 0.86rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
       font-weight: 600;
+      font-size: 0.88rem;
       cursor: pointer;
       transition: 0.2s ease;
     }
 
     .tab-btn.active, .tab-btn:hover {
+      background: var(--gold);
+      color: #0b0b0d;
       border-color: var(--gold);
-      background: var(--gold-dim);
-      color: var(--gold-light);
     }
 
-    .tab-panel {
-      display: none;
-    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
 
-    .tab-panel.active {
-      display: block;
-    }
-
-    /* Chips */
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-top: 0.9rem;
-    }
+    /* Chips & Links */
+    .chips { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 0.75rem; }
 
     .chip {
-      padding: 0.38rem 0.82rem;
+      padding: 0.45rem 0.85rem;
       border-radius: 999px;
-      font-size: 0.8rem;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-soft);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
       color: var(--text);
     }
 
-    /* Press & Media Links */
-    .link-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem 1.15rem;
-      margin-top: 0.9rem;
-    }
+    .link-group { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 0.9rem; }
 
     .press-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
-      color: var(--gold-light);
-      font-size: 0.85rem;
+      gap: 0.4rem;
+      font-size: 0.86rem;
+      color: var(--gold);
       font-weight: 600;
+      padding: 0.42rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      background: rgba(212, 175, 55, 0.06);
     }
 
-    .press-link:hover {
-      text-decoration: underline;
+    .press-link:hover { background: var(--gold); color: #0b0b0d; }
+
+    /* Quote */
+    .quote-box {
+      margin-top: 1.5rem;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.14), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      text-align: center;
     }
 
-    /* Contact & Socials */
-    .contact-list {
-      display: grid;
-      gap: 0.85rem;
-      margin-top: 1.2rem;
+    .quote-box blockquote {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.15rem, 2.3vw, 1.55rem);
+      color: var(--text);
+      margin-bottom: 0.6rem;
     }
+
+    .quote-box p { color: var(--muted); font-size: 0.92rem; }
+
+    /* Contact & Form */
+    .contact-list { display: grid; gap: 0.85rem; margin-top: 1rem; }
 
     .contact-item {
-      padding: 0.9rem 1rem;
-      border-radius: 10px;
-      background: #0d0d11;
-      border: 1px solid var(--border-soft);
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
-    .contact-item strong {
-      display: block;
-      color: var(--gold-light);
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 0.2rem;
-    }
-
-    .contact-item a:hover {
-      color: var(--gold-light);
-      text-decoration: underline;
-    }
-
-    .whatsapp-links {
+      padding: 0.95rem 1.1rem;
+      border-radius: 14px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
       display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
       flex-wrap: wrap;
-      gap: 0.6rem 1.1rem;
     }
 
-    .social-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      margin-top: 1.2rem;
+    .whatsapp-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+    .whatsapp-links a {
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold);
+      font-size: 0.86rem;
+      font-weight: 600;
     }
+
+    .whatsapp-links a:hover { background: var(--gold); color: #0b0b0d; }
+
+    .social-row { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem; }
 
     .social-pill {
-      padding: 0.5rem 0.95rem;
+      padding: 0.55rem 0.95rem;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: var(--gold-dim);
-      color: var(--gold-light);
-      font-size: 0.84rem;
+      background: var(--surface-2);
+      font-size: 0.86rem;
       font-weight: 600;
-      transition: 0.2s ease;
     }
 
-    .social-pill:hover {
-      background: var(--gold);
-      color: #0b0b0d;
-    }
+    .social-pill:hover { border-color: var(--gold); color: var(--gold); }
 
-    /* Form */
-    .form-grid {
-      display: grid;
-      gap: 1rem;
-    }
+    .form-grid { display: grid; gap: 0.9rem; }
 
     label {
       display: block;
-      font-size: 0.82rem;
-      color: var(--text-muted);
+      font-size: 0.84rem;
+      color: var(--muted);
       margin-bottom: 0.35rem;
     }
 
     input, select, textarea {
       width: 100%;
       padding: 0.82rem 0.95rem;
-      border-radius: 10px;
-      border: 1px solid var(--border-soft);
-      background: #0d0d11;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
       color: var(--text);
       font-family: inherit;
-      font-size: 0.92rem;
-      outline: none;
-      transition: border-color 0.2s ease;
+      font-size: 0.94rem;
     }
 
     input:focus, select:focus, textarea:focus {
+      outline: none;
       border-color: var(--gold);
     }
 
-    textarea {
-      min-height: 120px;
-      resize: vertical;
-    }
+    textarea { min-height: 120px; resize: vertical; }
 
-    .form-status {
-      font-size: 0.9rem;
-      margin-top: 0.6rem;
-      min-height: 1.4rem;
-      color: var(--gold-light);
-    }
+    .form-status { font-size: 0.88rem; color: var(--gold); min-height: 1.2rem; }
 
     /* Footer */
     footer {
-      border-top: 1px solid var(--border-soft);
-      padding: 3rem 0;
+      border-top: 1px solid var(--border);
+      padding: 2.6rem 0 3.4rem;
       text-align: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
+      color: var(--muted);
     }
 
-    footer .closing-title {
-      font-family: "Cinzel", Georgia, serif;
+    .closing-title {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
       font-size: 1.35rem;
-      color: var(--gold-light);
-      margin-bottom: 0.4rem;
+      letter-spacing: 0.14em;
+      margin-bottom: 0.5rem;
     }
 
     .footer-links {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 0.6rem 1.25rem;
+      gap: 1.1rem;
       margin-top: 1rem;
-      font-size: 0.86rem;
+      font-size: 0.88rem;
     }
 
-    .footer-links a:hover {
-      color: var(--gold-light);
-      text-decoration: underline;
+    .footer-links a:hover { color: var(--gold); }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 5, 7, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
     }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(960px, 95vw);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75);
+      background: #0b0b0d;
+    }
+
+    .lightbox-caption {
+      color: var(--text);
+      font-size: 0.92rem;
+      text-align: center;
+    }
+
+    .lightbox-close,
+    .lightbox-nav {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 46px;
+      height: 46px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      background: rgba(20, 20, 24, 0.9);
+      color: var(--gold);
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .lightbox-close { top: 20px; right: 20px; transform: none; font-size: 1.7rem; }
+    .lightbox-prev { left: 18px; }
+    .lightbox-next { right: 18px; }
+    .lightbox-close:hover, .lightbox-nav:hover { background: var(--gold); color: #0b0b0d; }
 
     /* Reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.65s ease, transform 0.65s ease;
-    }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.65s ease, transform 0.65s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    /* RTL Support for Arabic */
+    html[dir="rtl"] body { font-family: 'Inter', 'Tahoma', sans-serif; }
+    html[dir="rtl"] .profile-meta strong { text-align: left; }
 
     @media (max-width: 920px) {
-      .hero-grid, .grid-2, .grid-3 {
-        grid-template-columns: 1fr;
-      }
-
-      .nav-links, .nav-cta {
+      .hero-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .nav-links {
         display: none;
-      }
-
-      .menu-btn {
-        display: inline-block;
-      }
-
-      .nav-links.open {
-        display: flex;
-        flex-direction: column;
         position: absolute;
         top: 74px;
         left: 0;
         right: 0;
-        background: #0d0d11;
-        padding: 1.25rem 1.5rem;
-        border-bottom: 1px solid var(--border-soft);
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 1.2rem 4%;
+        gap: 0.9rem;
       }
+      .nav-links.open { display: flex; }
+      .menu-btn { display: inline-block; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .gallery-photo { height: 96px; width: 144px; }
     }
   </style>
 </head>
@@ -907,28 +730,44 @@
   <aside class="side-strips left" aria-label="Gallery left">
     <div class="side-track">
       <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
+      <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" />
       <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
+      <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" />
       <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
+      <img src="extra5.jpeg" alt="Extra Photo 5" class="side-photo" />
       <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
+      <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" />
       <!-- Seamless loop duplicate -->
       <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
+      <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" />
       <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
+      <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" />
       <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
+      <img src="extra5.jpeg" alt="Extra Photo 5" class="side-photo" />
       <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
+      <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" />
     </div>
   </aside>
 
   <aside class="side-strips right" aria-label="Gallery right">
     <div class="side-track">
       <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
+      <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" />
       <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
+      <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" />
       <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
+      <img src="extra6.jpeg" alt="Extra Photo 6" class="side-photo" />
       <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
+      <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" />
       <!-- Seamless loop duplicate -->
       <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
+      <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" />
       <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
+      <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" />
       <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
+      <img src="extra6.jpeg" alt="Extra Photo 6" class="side-photo" />
       <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
+      <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" />
     </div>
   </aside>
 
@@ -1005,36 +844,28 @@
       </div>
     </section>
 
-    <!-- Gallery Strip 01 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <!-- Gallery Strip 01 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
         <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
         <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="extra2.jpeg" alt="Extra Photo 2" class="gallery-photo" />
         <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
         <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
         <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
         <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
         <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
         <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
         <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="extra2.jpeg" alt="Extra Photo 2" class="gallery-photo" />
         <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
         <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
         <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
         <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
         <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
       </div>
     </div>
 
@@ -1102,19 +933,34 @@
         <div class="tab-panel active" id="tab-bands">
           <div class="grid-3">
             <div class="card">
-              <img src="seven.jpeg" alt="Seven Notes Live Band Dubai" class="card-photo" />
+              <img
+                src="seven.jpeg"
+                alt="Seven Notes Live Band Dubai"
+                class="card-photo"
+                data-gallery='["seven.jpeg","seven1.jpeg","seven2.jpeg","seven3.jpeg","seven4.jpeg","seven5.jpeg","seven6.jpeg","seven7.jpeg","seven8.jpeg","seven9.jpeg"]'
+              />
               <h3 data-i18n="band1_t">Seven Notes Live Band Dubai</h3>
               <span class="meta" data-i18n="band1_m">Bass Guitarist | 2021 – Present</span>
               <p data-i18n="band1_d">Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.</p>
             </div>
             <div class="card">
-              <img src="ravi-and-the-clan.jpg" alt="Rajiv Sebastian — Rajiv and the Clan" class="card-photo" />
+              <img
+                src="ravi-and-the-clan.jpg"
+                alt="Rajiv Sebastian — Rajiv and the Clan"
+                class="card-photo"
+                data-gallery='["ravi-and-the-clan.jpg","rajiv1.jpeg","rajiv2.jpeg","rajiv3.jpeg","rajiv4.jpeg","rajiv5.jpeg","rajiv6.jpeg","rajiv7.jpeg","rajiv8.jpeg"]'
+              />
               <h3 data-i18n="band2_t">Rajiv Sebastian — Rajiv and the Clan</h3>
               <span class="meta" data-i18n="band2_m">Bass Guitarist | Dec 2015 – Jan 2021</span>
               <p data-i18n="band2_d">Major national & international concerts, studio sessions, and classic Sri Lankan 70s pop and baila productions.</p>
             </div>
             <div class="card">
-              <img src="superstar.jpg" alt="Mahinda Silva with Superstars" class="card-photo" />
+              <img
+                src="supestarnew.jpeg"
+                alt="Mahinda Silva with Superstars"
+                class="card-photo"
+                data-gallery='["supestarnew.jpeg","star1.jpeg","star2.jpeg","superstar.jpg"]'
+              />
               <h3 data-i18n="band3_t">Mahinda Silva with Superstars</h3>
               <span class="meta" data-i18n="band3_m">Bass Guitarist | 2012 – Nov 2014</span>
               <p data-i18n="band3_d">Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.</p>
@@ -1126,16 +972,65 @@
               <p data-i18n="band4_d">Live performances and professional musical productions alongside acclaimed Sri Lankan vocalist Saman de Silva.</p>
             </div>
             <div class="card">
-              <img src="panadura.jpeg" alt="Panadura Yes" class="card-photo" />
+              <img
+                src="panadura.jpeg"
+                alt="Panadura Yes"
+                class="card-photo"
+                data-gallery='["panadura.jpeg","panadura1.jpeg","panadura2.jpeg","panadura3.jpeg","panadura4.jpeg","panadura5.jpeg","panadura6.jpeg"]'
+              />
               <h3 data-i18n="band5_t">Panadura Yes</h3>
               <span class="meta" data-i18n="band5_m">Bass Guitarist | ~2 Years</span>
               <p data-i18n="band5_d">Professional live-band performance delivering diverse musical arrangements across Sri Lankan stages.</p>
             </div>
             <div class="card">
-              <img src="jordan.jpeg" alt="Rhythm of the Universe — Jordan" class="card-photo" />
+              <img
+                src="jordan.jpeg"
+                alt="Rhythm of the Universe — Jordan"
+                class="card-photo"
+                data-gallery='["jordan.jpeg","maliban.jpeg"]'
+              />
               <h3 data-i18n="band6_t">Rhythm of the Universe — Jordan</h3>
               <span class="meta" data-i18n="band6_m">Lead Guitarist | 2007 – 2008</span>
               <p data-i18n="band6_d">International band experience in Jordan performing for multicultural audiences across diverse musical environments.</p>
+            </div>
+            <div class="card">
+              <img
+                src="cloud9.jpeg"
+                alt="Cloud 9 Music Band"
+                class="card-photo"
+                data-gallery='["cloud9.jpeg","cloud1.jpeg","cloud2.jpeg","cloud3.jpeg"]'
+              />
+              <h3 data-i18n="band7_t">Cloud 9 Music Band</h3>
+              <span class="meta" data-i18n="band7_m">Live Band | 2009</span>
+              <p data-i18n="band7_d">Live performances and ensemble stage arrangements during 2009.</p>
+            </div>
+            <div class="card">
+              <img src="o2.jpeg" alt="O2 Music Band" class="card-photo" />
+              <h3 data-i18n="band8_t">O2 Music Band</h3>
+              <span class="meta" data-i18n="band8_m">Live Band</span>
+              <p data-i18n="band8_d">Live-band performances and contemporary stage repertoire.</p>
+            </div>
+            <div class="card">
+              <img
+                src="reset.jpeg"
+                alt="Reset Music Band"
+                class="card-photo"
+                data-gallery='["reset.jpeg","reset1.jpeg"]'
+              />
+              <h3 data-i18n="band9_t">Reset Music Band</h3>
+              <span class="meta" data-i18n="band9_m">Live Band</span>
+              <p data-i18n="band9_d">Live concert and stage-band appearances.</p>
+            </div>
+            <div class="card">
+              <img
+                src="downtown.jpeg"
+                alt="Downtown Live Music Band UAE (Dubai)"
+                class="card-photo"
+                data-gallery='["downtown.jpeg","down1.jpeg","down2.jpeg","down3.jpeg","down4.jpeg"]'
+              />
+              <h3 data-i18n="band10_t">Downtown Live Music Band UAE (Dubai)</h3>
+              <span class="meta" data-i18n="band10_m">Live Band | 2021 – 2022</span>
+              <p data-i18n="band10_d">Live entertainment and stage performances across Dubai, UAE.</p>
             </div>
           </div>
         </div>
@@ -1216,8 +1111,12 @@
         </div>
 
         <div class="tab-panel" id="tab-production">
-          <div class="grid-2">
+          <div class="grid-3">
             <div class="card">
+              <div class="event-gallery" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+                <img src="february1.jpeg" alt="4th of February (Pvt.) Limited — Production 1" class="card-photo event-photo" />
+                <img src="february2.jpeg" alt="4th of February (Pvt.) Limited — Production 2" class="card-photo event-photo" />
+              </div>
               <h3 data-i18n="prod1_t">4th of February (Pvt.) Limited</h3>
               <span class="meta" data-i18n="prod1_m">Production Manager & Music Freelancer | Sep 2016 – May 2021</span>
               <ul>
@@ -1227,6 +1126,14 @@
               </ul>
             </div>
             <div class="card">
+              <div class="event-gallery">
+                <img src="event1.jpeg" alt="Music Event Organizer Dubai — Event 1" class="card-photo event-photo" />
+                <img src="event2.jpeg" alt="Music Event Organizer Dubai — Event 2" class="card-photo event-photo" />
+                <img src="event3.jpeg" alt="Music Event Organizer Dubai — Event 3" class="card-photo event-photo" />
+                <img src="event4.jpeg" alt="Music Event Organizer Dubai — Event 4" class="card-photo event-photo" />
+                <img src="event5.jpeg" alt="Music Event Organizer Dubai — Event 5" class="card-photo event-photo" />
+                <img src="event6.jpeg" alt="Music Event Organizer Dubai — Event 6" class="card-photo event-photo" />
+              </div>
               <h3 data-i18n="prod2_t">Music Event Organizer — Dubai, UAE</h3>
               <span class="meta" data-i18n="prod2_m">Live Entertainment & Operations</span>
               <ul>
@@ -1235,41 +1142,38 @@
                 <li data-i18n="prod2_b3">Supervised schedules, operational logistics, and stage production standards.</li>
               </ul>
             </div>
+            <div class="card">
+              <img src="orchestra.jpeg" alt="Orchestra Performance — Bass Guitarist" class="card-photo" />
+              <h3 data-i18n="prod3_t">A Proud Musical Moment — Orchestra</h3>
+              <span class="meta" data-i18n="prod3_m">Bass Guitarist | Special Milestone</span>
+              <p data-i18n="prod3_d">
+                Honoured to have performed with an orchestra as a bass guitarist alongside talented musicians — a special
+                milestone spanning television, radio, studio recordings, and live stages.
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Gallery Strip 02 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <!-- Gallery Strip 02 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="extra3.jpeg" alt="Extra Photo 3" class="gallery-photo" />
         <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
         <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="extra5.jpeg" alt="Extra Photo 5" class="gallery-photo" />
         <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
         <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="extra3.jpeg" alt="Extra Photo 3" class="gallery-photo" />
         <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
         <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="extra5.jpeg" alt="Extra Photo 5" class="gallery-photo" />
         <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
         <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
       </div>
     </div>
 
@@ -1345,36 +1249,22 @@
       </div>
     </section>
 
-    <!-- Gallery Strip 03 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <!-- Gallery Strip 03 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="extra6.jpeg" alt="Extra Photo 6" class="gallery-photo" />
         <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
         <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <img src="extra8.jpeg" alt="Extra Photo 8" class="gallery-photo" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="extra6.jpeg" alt="Extra Photo 6" class="gallery-photo" />
         <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
         <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <img src="extra8.jpeg" alt="Extra Photo 8" class="gallery-photo" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
       </div>
     </div>
 
@@ -1389,13 +1279,14 @@
 
         <div class="grid-2">
           <div class="card">
-            <h3 data-i18n="press1_t">01 — Rajiv Sebastian: Pop & Baila Extravaganza</h3>
+            <h3 data-i18n="press1_t">01 — Rajiv Sebastian: Pop &amp; Baila Extravaganza</h3>
             <span class="meta" data-i18n="press_src">The Island</span>
-            <p data-i18n="press1_d">Coverage of the 70s Pop Hits & Baila extravaganza celebrating Sri Lankan music in Dubai.</p>
+            <p data-i18n="press1_d">Coverage of the 70s Pop Hits &amp; Baila extravaganza celebrating Sri Lankan music in Dubai.</p>
             <div class="link-group">
               <a class="press-link" href="https://island.lk/rajiv-lights-up-dubai-with-pop-and-baila-extravaganza/" target="_blank" rel="noopener">Read Article &#8599;</a>
             </div>
           </div>
+
           <div class="card">
             <h3 data-i18n="press2_t">02 — Memories of Milton: Live in Concert</h3>
             <span class="meta" data-i18n="press_src">The Island</span>
@@ -1404,56 +1295,70 @@
               <a class="press-link" href="https://island.lk/memories-of-milton-live-in-concert-to-enchant-dubai/" target="_blank" rel="noopener">Read Article &#8599;</a>
             </div>
           </div>
+
           <div class="card">
-            <h3 data-i18n="press3_t">03 — Seven Notes & Niluk Active in Dubai</h3>
+            <h3 data-i18n="press3_t">03 — Seven Notes &amp; Niluk Active in Dubai</h3>
             <span class="meta" data-i18n="press_src">The Island</span>
             <p data-i18n="press3_d">Spotlight on Niluk Uswaththa and Seven Notes Live Band Dubai's active live performance schedule.</p>
             <div class="link-group">
               <a class="press-link" href="https://island.lk/seven-notes-and-niluk-active-in-dubai/" target="_blank" rel="noopener">Read Article &#8599;</a>
             </div>
           </div>
+
           <div class="card">
-            <h3 data-i18n="press4_t">04 — Christmas & New Year Wishes</h3>
+            <h3 data-i18n="press4_t">04 — Christmas &amp; New Year Wishes</h3>
             <span class="meta" data-i18n="press_src">The Island</span>
             <p data-i18n="press4_d">Seasonal media feature highlighting artists and entertainers celebrating the festive season.</p>
             <div class="link-group">
               <a class="press-link" href="https://island.lk/greetings-to-make-your-christmas-and-new-year-extra-bright/" target="_blank" rel="noopener">Read Article &#8599;</a>
             </div>
           </div>
+
+          <div class="card">
+            <h3 data-i18n="press5_t">05 — Success for Seven Notes in Dubai</h3>
+            <span class="meta" data-i18n="press_src">The Island</span>
+            <p data-i18n="press5_d">Read the full article — Success for Seven Notes in Dubai.</p>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="press6_t">06 — Back Home … For a Special Occasion</h3>
+            <span class="meta" data-i18n="press6_m">The Island | 26 May 2026</span>
+            <p data-i18n="press6_d">The article features Niluk Uswaththa of Seven Notes and discusses his return to Sri Lanka, his musical activities in Dubai, and the development of the Dubai entertainment scene.</p>
+            <div class="link-group">
+              <a class="press-link" href="https://island.lk/back-home-for-a-special-occasion/?fbclid=IwdGRzaAWgOZ9jbGNrBaA5lGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfY0R4Lk8bltNLMp3EadcRO7j0IwnQ0OjJdv50c8LX0i0fso8rYOv8WiEy_PI_aem_gKrcOMcJOBYeO2oPwQHWjQ&sfnsn=mo" target="_blank" rel="noopener">Read Article — Back home … for a special occasion &#8599;</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="press7_t">07 — Dubai Scene … Opening Up</h3>
+            <span class="meta" data-i18n="press_src">The Island</span>
+            <p data-i18n="press7_d">Read the full article — Dubai scene … opening up.</p>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="press8_t">08 — First International Tour for Seven Notes</h3>
+            <span class="meta" data-i18n="press_src">The Island</span>
+            <p data-i18n="press8_d">Music has taken me through many memorable journeys, collaborations and live performances. My work with Rajiv Sebastian, together with Seven Notes Live Band Dubai, has been another important chapter in that journey. From the 70’s Pop Hits &amp; Baila extravaganza to the upcoming “Memories of Milton – Live in Concert”, it has been a privilege to be part of projects that celebrate and keep Sri Lankan music alive in Dubai. ❤🎶</p>
+          </div>
         </div>
       </div>
     </section>
-
-    <!-- Gallery Strip 04 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <!-- Gallery Strip 04 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
         <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
         <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
         <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
         <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
         <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
         <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
       </div>
     </div>
 
@@ -1482,36 +1387,20 @@
       </div>
     </section>
 
-    <!-- Gallery Strip 05 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <!-- Gallery Strip 05 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
       </div>
     </div>
 
@@ -1559,6 +1448,7 @@
 
             <div class="social-row">
               <a class="social-pill" href="https://www.instagram.com/niluk_uswaththa?knvt=c2V4cWlrMjIydzU4" target="_blank" rel="noopener">Instagram &#8599;</a>
+              <a class="social-pill" href="https://www.threads.com/@niluk_uswaththa" target="_blank" rel="noopener">Threads &#8599;</a>
               <a class="social-pill" href="https://youtube.com/@nilukuswaththa6752?si=euYkgKtorLicpLfC" target="_blank" rel="noopener">YouTube Channel &#8599;</a>
             </div>
           </div>
@@ -1602,7 +1492,9 @@
         <a href="mailto:nilukmusic@gmail.com">nilukmusic@gmail.com</a>
         <a href="https://wa.me/94779749339" target="_blank" rel="noopener">WA: +94 77 974 9339</a>
         <a href="https://wa.me/971506890280" target="_blank" rel="noopener">WA: +971 50 689 0280</a>
+        <a href="https://www.facebook.com/share/1ATiZVi2gU/" target="_blank" rel="noopener">Facebook</a>
         <a href="https://www.instagram.com/niluk_uswaththa?knvt=c2V4cWlrMjIydzU4" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.threads.com/@niluk_uswaththa" target="_blank" rel="noopener">Threads</a>
         <a href="https://youtube.com/@nilukuswaththa6752?si=euYkgKtorLicpLfC" target="_blank" rel="noopener">YouTube</a>
       </div>
       <p style="margin-top:0.85rem; font-size:0.82rem;" data-i18n="footer_sub">From the bass line to the spotlight — the journey continues.</p>
@@ -1612,288 +1504,708 @@
   <!-- Photo Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
     <button class="lightbox-close" id="lightboxClose" aria-label="Close photo preview">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">&#8250;</button>
     <div class="lightbox-inner">
       <img id="lightboxImg" src="" alt="" />
       <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
   </div>
-  <script>
-    // Mobile menu
-    const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
-    menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
-    navLinks.querySelectorAll("a").forEach(a =>
-      a.addEventListener("click", () => navLinks.classList.remove("open"))
-    );
-
-    // Experience tabs
-    const tabBtns = document.querySelectorAll(".tab-btn");
-    const tabPanels = document.querySelectorAll(".tab-panel");
-    tabBtns.forEach(btn => {
-      btn.addEventListener("click", () => {
-        tabBtns.forEach(b => b.classList.remove("active"));
-        tabPanels.forEach(p => p.classList.remove("active"));
-        btn.classList.add("active");
-        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
-      });
-    });
-
-    // Scroll reveal
-    const observer = new IntersectionObserver(
-      entries => entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add("visible");
-      }),
-      { threshold: 0.12 }
-    );
-    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
-
-    // Photo Lightbox Modal
-    const lightbox = document.getElementById("lightbox");
-    const lightboxImg = document.getElementById("lightboxImg");
-    const lightboxCaption = document.getElementById("lightboxCaption");
-    const lightboxClose = document.getElementById("lightboxClose");
-
-    function openLightbox(img) {
-      lightboxImg.src = img.currentSrc || img.src;
-      lightboxImg.alt = img.alt || "";
-      lightboxCaption.textContent = img.alt || "";
-      lightbox.classList.add("open");
-      document.body.style.overflow = "hidden";
-    }
-
-    function closeLightbox() {
-      lightbox.classList.remove("open");
-      lightboxImg.src = "";
-      document.body.style.overflow = "";
-    }
-
-    document.querySelectorAll(".card-photo, .hero-photo, .side-photo, .gallery-photo").forEach(img => {
-      img.addEventListener("click", () => openLightbox(img));
-    });
-
-    lightboxClose.addEventListener("click", closeLightbox);
-    lightbox.addEventListener("click", e => {
-      if (e.target === lightbox) closeLightbox();
-    });
-    document.addEventListener("keydown", e => {
-      if (e.key === "Escape" && lightbox.classList.contains("open")) {
-        closeLightbox();
-      }
-    });
-
-    // Booking form (opens default email client to nilukmusic@gmail.com)
-    const bookingForm = document.getElementById("bookingForm");
-    const formStatus = document.getElementById("formStatus");
-    bookingForm.addEventListener("submit", e => {
-      e.preventDefault();
-      const name = document.getElementById("name").value.trim();
-      const contact = document.getElementById("email").value.trim();
-      const eventType = document.getElementById("eventType").value;
-      const message = document.getElementById("message").value.trim();
-
-      const subject = encodeURIComponent(`Booking Inquiry: ${eventType} - ${name}`);
-      const body = encodeURIComponent(
-        `Name: ${name}\nEmail / WhatsApp: ${contact}\nInquiry Type: ${eventType}\n\nDetails:\n${message}`
-      );
-      window.location.href = `mailto:nilukmusic@gmail.com?subject=${subject}&body=${body}`;
-      formStatus.textContent = "Opening your email app to send this inquiry to nilukmusic@gmail.com...";
-      bookingForm.reset();
-    });
-
-    // Multi-language i18n dictionary (English, Sinhala, Arabic)
+<script>
     const translations = {
-      en: {}, // Captured dynamically from default DOM HTML on load
+      en: {
+        nav_profile: "Profile",
+        nav_experience: "Experience",
+        nav_music: "Music & Studio",
+        nav_press: "Press",
+        nav_awards: "Awards",
+        nav_booking: "Bookings",
+        nav_cta: "Book Niluk",
+        hero_eyebrow: "2002 – Present • Dubai, UAE",
+        hero_title: "NILUK USWATHTHA",
+        hero_sub: "Musician | Bass Guitarist | Vocalist | Composer | Live Performer",
+        hero_desc: "Over 24 years of professional excellence across live concerts, televised music productions, studio recording, and international stages across Europe, Sri Lanka, and the Middle East. Currently performing with <strong>Seven Notes Live Band Dubai</strong>.",
+        hero_cta_primary: "Book for Events & Studio",
+        hero_cta_secondary: "Press & Recognition",
+        stat1_val: "24+ Yrs",
+        stat1_lbl: "Musical Career",
+        stat2_val: "9+ Countries",
+        stat2_lbl: "Europe & Middle East",
+        stat3_val: "2025",
+        stat3_lbl: "Kala Vibhushan Award",
+        meta_name_lbl: "Full Name:",
+        meta_name_val: "Uswaththage Don Niluk Ranga Kumara",
+        meta_dob_lbl: "Date of Birth:",
+        meta_dob_val: "15 April 1988",
+        meta_base_lbl: "Based In:",
+        meta_base_val: "Dubai, United Arab Emirates",
+        meta_nat_lbl: "Nationality:",
+        meta_nat_val: "Sri Lankan",
+        meta_id_lbl: "Recognition:",
+        meta_id_val: "Sri Lankan Government–Issued Artist ID",
+        about_tag: "Professional Artist Profile",
+        about_title: "Two Decades of Heritage, Rhythm & Global Stages",
+        about_desc: "Beginning his musical journey in 2002, Niluk Uswaththa has built a versatile career as a bass guitarist, vocalist, composer, lead guitarist, recording musician, and live performer.",
+        bio_title: "Biography",
+        bio_meta: "Sri Lanka • Europe • Middle East",
+        bio_p1: "Throughout his career, Niluk has performed alongside legendary Sri Lankan artists including Rajiv Sebastian, Mahinda Silva, and Saman de Silva, appeared on major national television music programs, contributed bass guitar to acclaimed studio recordings, and represented Sri Lankan musical talent internationally.",
+        bio_p2: "Currently based in Dubai, he performs with Seven Notes Live Band Dubai while developing his independent career as a vocalist, composer, songwriter, and recording artist.",
+        skills_title: "Musical Philosophy & Skills",
+        skills_meta: "Core Expertise",
+        skill_1: "<strong>Bass Guitar:</strong> Live performance, studio recording, groove, rhythm & band arrangements",
+        skill_2: "<strong>Vocals:</strong> Lead & supporting vocals in Sri Lankan pop and contemporary repertoire",
+        skill_3: "<strong>Additional:</strong> Lead guitar, composition, songwriting, melody creation & stage-drama music",
+        skill_4: "<strong>Production:</strong> Live event organization, artist coordination & media production management",
+        quote_text: "“Music is not simply what I do. It is the language through which I connect with people.”",
+        quote_sub: "Learn from every musician. Respect every stage. Create with purpose. Never stop evolving.",
+        exp_tag: "Career Timeline",
+        exp_title: "Bands, Collaborations, TV, Radio & Production",
+        exp_desc: "Switch between tabs to explore Niluk's live-band leadership, television & radio history, and event production roles.",
+        tab_bands: "Bands & Artists",
+        tab_tv: "TV & Radio",
+        tab_prod: "Production & Events",
+        band1_t: "Seven Notes Live Band Dubai",
+        band1_m: "Bass Guitarist | 2021 – Present",
+        band1_d: "Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.",
+        band2_t: "Rajiv Sebastian — Rajiv and the Clan",
+        band2_m: "Bass Guitarist | Dec 2015 – Jan 2021",
+        band2_d: "Major national & international concerts, studio sessions, and classic Sri Lankan 70s pop and baila productions.",
+        band3_t: "Mahinda Silva with Superstars",
+        band3_m: "Bass Guitarist | 2012 – Nov 2014",
+        band3_d: "Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.",
+        band4_t: "Saman and the Clan",
+        band4_m: "Bass Guitarist | ~1 Year",
+        band4_d: "Live performances and professional musical productions alongside acclaimed Sri Lankan vocalist Saman de Silva.",
+        band5_t: "Panadura Yes",
+        band5_m: "Bass Guitarist | ~2 Years",
+        band5_d: "Professional live-band performance delivering diverse musical arrangements across Sri Lankan stages.",
+        band6_t: "Rhythm of the Universe — Jordan",
+        band6_m: "Lead Guitarist | 2007 – 2008",
+        band6_d: "International band experience in Jordan performing for multicultural audiences across diverse musical environments.",
+        band7_t: "Cloud 9 Music Band",
+        band7_m: "Live Band | 2009",
+        band7_d: "Live performances and ensemble stage arrangements during 2009.",
+        band8_t: "O2 Music Band",
+        band8_m: "Live Band",
+        band8_d: "Live-band performances and contemporary stage repertoire.",
+        band9_t: "Reset Music Band",
+        band9_m: "Live Band",
+        band9_d: "Live concert and stage-band appearances.",
+        band10_t: "Downtown Live Music Band UAE (Dubai)",
+        band10_m: "Live Band | 2021 – 2022",
+        band10_d: "Live entertainment and stage performances across Dubai, UAE.",
+        tv1_t: "TNL TV — Dialog Ridma Rathriya",
+        tv1_m: "Official Bass Guitarist | 2015 – 2020",
+        tv1_d: "Five years performing alongside leading Sri Lankan artists in major televised live music presentations.",
+        tv2_t: "Swarnavahini",
+        tv2_m: "Hathdinnath Tharu & My Family | 2014 – 2020",
+        tv2_d: "Regular performing bass guitarist with the live bands of prime-time television music and entertainment programs.",
+        tv3_t: "Rupavahini — Thala Bashana",
+        tv3_m: "Live Music Bass Guitar",
+        tv3_d: "Performed bass guitar with the live band of <em>Thala Bashana</em>, telecast on Rupavahini.",
+        tv4_t: "Rupavahini — Peo Rhythm Chat",
+        tv4_m: "Rajiv and the Clan",
+        tv4_d: "Played bass guitar with Rajiv and the Clan, the famous Sri Lankan pop band of the 1970s, on Rupavahini's <em>Peo Rhythm Chat</em>.",
+        tv5_t: "TV 1 — Roba Eve",
+        tv5_m: "Live Music Television Programme",
+        tv5_d: "Played bass guitar with the programme's live band on <em>Roba Eve</em>, telecast on TV 1.",
+        tv6_t: "Y FM 92.1 — Y Unplugged",
+        tv6_m: "Live Radio Studio Session",
+        tv6_d: "Played bass guitar for a live music programme in the Y FM studio with fellow musicians.",
+        tv7_t: "Sirasa TV",
+        tv7_m: "Live Morning Programmes",
+        tv7_d: "Participated in multiple live morning programmes and televised musical segments alongside established artists and production teams.",
+        tv8_t: "TV Derana — Malbara Derana",
+        tv8_m: "Morning Music Programme",
+        tv8_d: "Played bass guitar live with the programme's band alongside guest artists on <em>Malbara Derana</em>.",
+        prod1_t: "4th of February (Pvt.) Limited",
+        prod1_m: "Production Manager & Music Freelancer | Sep 2016 – May 2021",
+        prod1_b1: "Managed daily production workflows, quality control, editing, printing, and duplication.",
+        prod1_b2: "Collaborated with writers, directors, managers, and technical crews across projects.",
+        prod1_b3: "Supported media management in Mac-based and networked production environments.",
+        prod2_t: "Music Event Organizer — Dubai, UAE",
+        prod2_m: "Live Entertainment & Operations",
+        prod2_b1: "Planned and managed live concerts, entertainment productions, and cultural events.",
+        prod2_b2: "Coordinated artists, musicians, sound/stage teams, venues, and sponsors.",
+        prod2_b3: "Supervised schedules, operational logistics, and stage production standards.",
+        prod3_t: "A Proud Musical Moment — Orchestra",
+        prod3_m: "Bass Guitarist | Special Milestone",
+        prod3_d: "Honoured to have performed with an orchestra as a bass guitarist alongside talented musicians — a special milestone spanning television, radio, studio recordings, and live stages.",
+        music_tag: "Original Music & Recording",
+        music_title: "Studio Credits, Compositions & Live Sessions",
+        music_desc: "Independent songwriting and vocals alongside professional studio bass recording credits.",
+        song1_t: "Mathakada",
+        song1_m: "Original Song 01",
+        song1_d: "Music, Melody & Vocals by Niluk Uswaththa.",
+        song2_t: "Malak Se Oba",
+        song2_m: "Original Song 02",
+        song2_d: "Lyrics, Music, Melody & Vocals by Niluk Uswaththa.",
+        song3_t: "Original Songs & Torana Studio",
+        song3_m: "Bass Guitar Recording Credits",
+        song3_d: "Played bass guitar on original song recordings including <em>“Ape Dadda”</em> by Mariazelle Goonetilleke and <em>“Haal Massa (Viyole Viyole)”</em> by Yohani (music by Rajiv Sebastian), as well as sessions at Torana Recording Studio.",
+        eu_title: "Europe Performances",
+        tour_meta: "International Touring",
+        me_title: "Middle East Performances",
+        reg_meta: "Regional Presence",
+        press_tag: "Media & Newspaper Recognition",
+        press_title: "Featured in The Island",
+        press_desc: "Coverage of Niluk Uswaththa's career, Seven Notes Live Band Dubai, and international musical milestones.",
+        press_src: "The Island",
+        press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
+        press1_d: "Coverage of the 70s Pop Hits & Baila extravaganza celebrating Sri Lankan music in Dubai.",
+        press2_t: "02 — Memories of Milton: Live in Concert",
+        press2_d: "Feature on the tribute concert bringing classic Sri Lankan music to audiences in Dubai.",
+        press3_t: "03 — Seven Notes & Niluk Active in Dubai",
+        press3_d: "Spotlight on Niluk Uswaththa and Seven Notes Live Band Dubai's active live performance schedule.",
+        press4_t: "04 — Christmas & New Year Wishes",
+        press4_d: "Seasonal media feature highlighting artists and entertainers celebrating the festive season.",
+        awards_tag: "Awards & Official Credentials",
+        awards_title: "Recognized Contribution to Music",
+        award1_title: "Kala Vibhushan Golden Award 2025",
+        award1_meta: "National Recognition",
+        award1_desc: "Honored for over two decades of dedication, artistry, and contribution to Sri Lankan and international music.",
+        award2_title: "Sri Lankan Government–Issued Artist ID",
+        award2_meta: "Official Performing Arts Credential",
+        award2_desc: "Holder of an official Artist ID issued by the Government of Sri Lanka recognizing his professional standing in the performing arts.",
+        book_tag: "Professional Bookings & Collaborations",
+        book_title: "Book Niluk Uswaththa",
+        book_desc: "Available worldwide for live concerts, corporate events, weddings, TV productions, studio bass sessions, and original music projects.",
+        avail_title: "Available For",
+        chip_1: "Concerts",
+        chip_2: "Corporate Events",
+        chip_3: "Weddings",
+        chip_4: "Private Functions",
+        chip_5: "International Events",
+        chip_6: "Studio Recording",
+        chip_7: "TV Productions",
+        chip_8: "Live-Band Performances",
+        chip_9: "Original Music Projects",
+        lbl_email: "Direct Email",
+        lbl_wa: "WhatsApp (Sri Lanka & Dubai)",
+        lbl_base: "Base",
+        val_base: "Dubai, United Arab Emirates",
+        form_name: "Your Name",
+        form_email: "Email or WhatsApp",
+        form_type: "Inquiry Type",
+        form_msg: "Event Date, Location & Details",
+        form_submit: "Send via Email (nilukmusic@gmail.com)",
+        footer_tag: "24+ Years of Music. One Passion. A Lifetime on Stage.",
+        footer_sub: "From the bass line to the spotlight — the journey continues."
+      },
       si: {
         nav_profile: "පැතිකඩ",
         nav_experience: "අත්දැකීම්",
         nav_music: "සංගීතය සහ ස්ටුඩියෝ",
-        nav_press: "මාධ්‍ය වාර්තා",
+        nav_press: "මාධ්‍ය",
         nav_awards: "සම්මාන",
-        nav_booking: "වෙන්කරවා ගැනීම්",
-        nav_cta: "නිලුක් වෙන්කරගන්න",
+        nav_booking: "වෙන්කිරීම්",
+        nav_cta: "නිලුක් වෙන්කරන්න",
         hero_eyebrow: "2002 – වර්තමානය • ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
         hero_title: "නිලුක් උස්වත්ත",
-        hero_sub: "සංගීතඥ | බේස් ගිටාර් වාදක | ගායක | සංගීත අධ්‍යක්ෂක | සජීවී වේදිකා කලාකරු",
-        hero_desc: "සජීවී ප්‍රසංග, රූපවාහිනී සංගීත වැඩසටහන්, ස්ටුඩියෝ පටිගත කිරීම් සහ යුරෝපය, ශ්‍රී ලංකාව හා මැද පෙරදිග ජාත්‍යන්තර වේදිකාවල වසර 24කට අධික වෘත්තීය අත්දැකීම්. වර්තමානයේ <strong>Seven Notes Live Band Dubai</strong> සමඟ සේවය කරයි.",
-        hero_cta_primary: "ප්‍රසංග සහ ස්ටුඩියෝ සඳහා වෙන්කරගන්න",
-        hero_cta_secondary: "මාධ්‍ය වාර්තා සහ ඇගයීම්",
-        stat1_val: "වසර 24+",
+        hero_sub: "සංගීතඥ | බේස් ගිටාර් වාදක | ගායන ශිල්පී | නිර්මාපක | සජීවී ප්‍රසංග ශිල්පී",
+        hero_desc: "සජීවී ප්‍රසංග, රූපවාහිනී සංගීත නිෂ්පාදන, ස්ටුඩියෝ පටිගත කිරීම් සහ යුරෝපය, ශ්‍රී ලංකාව සහ මැදපෙරදිග වේදිකා හරහා වසර 24කට වැඩි වෘත්තීය විශිෂ්ටත්වය. දැනට <strong>Seven Notes Live Band Dubai</strong> සමඟ රඟ දක්වයි.",
+        hero_cta_primary: "උත්සව සහ ස්ටුඩියෝ සඳහා වෙන්කරන්න",
+        hero_cta_secondary: "මාධ්‍ය සහ ඇගයීම්",
+        stat1_val: "24+ වසර",
         stat1_lbl: "සංගීත දිවිය",
-        stat2_val: "රටවල් 9+",
-        stat2_lbl: "යුරෝපය සහ මැද පෙරදිග",
+        stat2_val: "9+ රටවල්",
+        stat2_lbl: "යුරෝපය සහ මැදපෙරදිග",
         stat3_val: "2025",
         stat3_lbl: "කලා විභූෂණ සම්මානය",
         meta_name_lbl: "සම්පූර්ණ නම:",
         meta_name_val: "උස්වත්තගේ දොන් නිලුක් රංග කුමාර",
         meta_dob_lbl: "උපන් දිනය:",
         meta_dob_val: "1988 අප්‍රේල් 15",
-        meta_base_lbl: "වර්තමාන පදිංචිය:",
+        meta_base_lbl: "පදිංචිය:",
         meta_base_val: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
         meta_nat_lbl: "ජාතිකත්වය:",
         meta_nat_val: "ශ්‍රී ලාංකික",
-        meta_id_lbl: "රාජ්‍ය ඇගයීම:",
+        meta_id_lbl: "ඇගයීම:",
         meta_id_val: "ශ්‍රී ලංකා රජයේ කලාකරු හැඳුනුම්පත",
         about_tag: "වෘත්තීය කලාකරු පැතිකඩ",
-        about_title: "උරුමය, රිද්මය සහ ජාත්‍යන්තර වේදිකා මත දශක දෙකක්",
-        about_desc: "2002 වසරේදී සිය සංගීත ගමන ආරම්භ කළ නිලුක් උස්වත්ත, බේස් ගිටාර් වාදකයෙකු, ගායකයෙකු, සංගීත නිර්මාපකයෙකු, ලීඩ් ගිටාර් වාදකයෙකු, පටිගත කිරීමේ සංගීතඥයෙකු සහ සජීවී වේදිකා කලාකරුවෙකු ලෙස විවිධ ක්ෂේත්‍රයන්හි දස්කම් දක්වා ඇත.",
-        bio_title: "චරිතාපදානය",
-        bio_meta: "ශ්‍රී ලංකාව • යුරෝපය • මැද පෙරදිග",
-        bio_p1: "සිය වෘත්තීය ජීවිතය පුරා රජීව් සෙබස්තියන්, මහින්ද සිල්වා සහ සමන් ද සිල්වා වැනි ප්‍රවීණ ශ්‍රී ලාංකික කලාකරුවන් සමඟ වාදනය කර ඇති අතර, ප්‍රධාන ජාතික රූපවාහිනී සංගීත වැඩසටහන්, ස්ටුඩියෝ පටිගත කිරීම් සහ ජාත්‍යන්තර ප්‍රසංග හරහා ශ්‍රී ලාංකික සංගීතය ලොවට ගෙන ගොස් ඇත.",
-        bio_p2: "වර්තමානයේ ඩුබායි හි පදිංචි ඔහු Seven Notes Live Band Dubai සමඟ කටයුතු කරන අතරම ස්වාධීන ගායකයෙකු, සංගීත නිර්මාපකයෙකු සහ ගීත රචකයෙකු ලෙසද ක්‍රියාකාරී වේ.",
+        about_title: "දශක දෙකක උරුමය, රිද්මය සහ ගෝලීය වේදිකා",
+        about_desc: "2002 වසරේ සිය සංගීත ගමන ආරම්භ කළ නිලුක් උස්වත්ත බේස් ගිටාර් වාදකයෙකු, ගායන ශිල්පියෙකු, නිර්මාපකයෙකු සහ සජීවී ප්‍රසංග ශිල්පියෙකු ලෙස කැපී පෙනේ.",
+        bio_title: "ජීවන තොරතුරු",
+        bio_meta: "ශ්‍රී ලංකාව • යුරෝපය • මැදපෙරදිග",
+        bio_p1: "රජීව් සෙබස්තියන්, මහින්ද සිල්වා සහ සමන් ද සිල්වා ඇතුළු ප්‍රවීණ ශ්‍රී ලාංකික කලාකරුවන් සමඟ වේදිකාගත වී ඇති අතර ජාතික රූපවාහිනී වැඩසටහන් සහ ස්ටුඩියෝ පටිගත කිරීම් රැසකට දායක වී ඇත.",
+        bio_p2: "වර්තමානයේ ඩුබායි හි සිට Seven Notes Live Band Dubai සමඟ කටයුතු කරන අතර ස්වාධීන ගායන සහ නිර්මාණ කටයුතුද පුළුල් කරයි.",
         skills_title: "සංගීත දර්ශනය සහ කුසලතා",
-        skills_meta: "මූලික නිපුණතා",
-        skill_1: "<strong>බේස් ගිටාර්:</strong> සජීවී ප්‍රසංග, ස්ටුඩියෝ පටිගත කිරීම්, රිද්මය සහ සංගීත සංයෝජනය",
-        skill_2: "<strong>ගායනය:</strong> ශ්‍රී ලාංකික පොප් සහ නූතන ගීත සඳහා ප්‍රධාන සහ සහාය ගායනය",
-        skill_3: "<strong>අමතර කුසලතා:</strong> ලීඩ් ගිටාර්, තනු නිර්මාණය, ගීත රචනය සහ වේදිකා නාට්‍ය සංගීතය",
-        skill_4: "<strong>නිෂ්පාදන කළමනාකරණය:</strong> සජීවී ප්‍රසංග සංවිධානය, කලාකරු සම්බන්ධීකරණය සහ මාධ්‍ය නිෂ්පාදනය",
-        quote_text: "“සංගීතය යනු මා කරන දෙයක් පමණක් නොව, මිනිසුන් සමඟ සම්බන්ධ වන මගේ භාෂාවයි.”",
-        quote_sub: "සෑම සංගීතඥයෙකුගෙන්ම ඉගෙන ගන්න. සෑම වේදිකාවකටම ගරු කරන්න. අරමුණක් ඇතිව නිර්මාණය කරන්න.",
-        exp_tag: "වෘත්තීය ඉතිහාසය",
+        skills_meta: "ප්‍රධාන හැකියාවන්",
+        skill_1: "<strong>බේස් ගිටාර්:</strong> සජීවී වාදනය, ස්ටුඩියෝ පටිගත කිරීම්, රිද්මය සහ සංගීත සැකසුම්",
+        skill_2: "<strong>ගායනය:</strong> ශ්‍රී ලාංකික පොප් සහ සමකාලීන ගීත සඳහා ප්‍රධාන සහ සහාය ගායනය",
+        skill_3: "<strong>අතිරේක:</strong> ලීඩ් ගිටාර්, සංගීත නිර්මාණය, ගීත රචනය සහ වේදිකා නාට්‍ය සංගීතය",
+        skill_4: "<strong>නිෂ්පාදනය:</strong> සජීවී ප්‍රසංග සංවිධානය, කලාකරු සම්බන්ධීකරණය සහ මාධ්‍ය කළමනාකරණය",
+        quote_text: "“සංගීතය යනු මා කරන දෙයක් පමණක් නොවේ; එය මිනිසුන් සමඟ සම්බන්ධ වන භාෂාවයි.”",
+        quote_sub: "සෑම සංගීතඥයෙකුගෙන්ම ඉගෙන ගන්න. සෑම වේදිකාවකටම ගරු කරන්න. අරමුණකින් නිර්මාණය කරන්න.",
+        exp_tag: "වෘත්තීය ගමන්මඟ",
         exp_title: "සංගීත කණ්ඩායම්, රූපවාහිනී, ගුවන්විදුලි සහ නිෂ්පාදන",
-        exp_desc: "නිලුක්ගේ සජීවී සංගීත කණ්ඩායම්, රූපවාහිනී සහ ගුවන්විදුලි ඉතිහාසය, සහ ප්‍රසංග නිෂ්පාදන කාර්යභාරයන් බැලීමට ටැබ් අතර මාරු වන්න.",
-        tab_bands: "සංගීත කණ්ඩායම්",
+        exp_desc: "නිලුක්ගේ සජීවී කණ්ඩායම්, රූපවාහිනී/ගුවන්විදුලි ඉතිහාසය සහ ප්‍රසංග නිෂ්පාදන භූමිකාවන් බැලීමට ටැබ් මාරු කරන්න.",
+        tab_bands: "කණ්ඩායම් සහ කලාකරුවන්",
         tab_tv: "රූපවාහිනී සහ ගුවන්විදුලි",
-        tab_prod: "නිෂ්පාදන සහ ප්‍රසංග",
-        music_tag: "මුල් සංගීත නිර්මාණ සහ පටිගත කිරීම්",
-        music_title: "ස්ටුඩියෝ දායකත්වය, නිර්මාණ සහ සජීවී සැසි",
-        music_desc: "ස්වාධීන ගීත රචනය සහ ගායනය සමඟ වෘත්තීය ස්ටුඩියෝ බේස් ගිටාර් පටිගත කිරීම්.",
+        tab_prod: "නිෂ්පාදන සහ උත්සව",
+        band1_t: "Seven Notes Live Band Dubai",
+        band1_m: "බේස් ගිටාර් වාදක | 2021 – වර්තමානය",
+        band1_d: "ප්‍රසංග, ආයතනික උත්සව, මංගල උත්සව, ජාත්‍යන්තර සංදර්ශන සහ සංස්කෘතික වැඩසටහන්.",
+        band2_t: "Rajiv Sebastian — Rajiv and the Clan",
+        band2_m: "බේස් ගිටාර් වාදක | 2015 දෙසැ – 2021 ජන",
+        band2_d: "ජාතික සහ ජාත්‍යන්තර ප්‍රසංග, ස්ටුඩියෝ සැසි සහ 70 දශකයේ පොප් සහ බයිලා නිෂ්පාදන.",
+        band3_t: "Mahinda Silva with Superstars",
+        band3_m: "බේස් ගිටාර් වාදක | 2012 – 2014 නොවැ",
+        band3_d: "ප්‍රවීණ ඩ්‍රම් වාදක මහින්ද සිල්වා යටතේ රිද්මය සහ සාමූහික වාදන විනය ප්‍රගුණ කිරීම.",
+        band4_t: "Saman and the Clan",
+        band4_m: "බේස් ගිටාර් වාදක | ~වසර 1",
+        band4_d: "ප්‍රවීණ ගායන ශිල්පී සමන් ද සිල්වා සමඟ සජීවී ප්‍රසංග සහ සංගීත නිෂ්පාදන.",
+        band5_t: "Panadura Yes",
+        band5_m: "බේස් ගිටාර් වාදක | ~වසර 2",
+        band5_d: "ශ්‍රී ලංකාවේ වේදිකා රැසක විවිධ සංගීත සැකසුම් සමඟ සජීවී වාදනය.",
+        band6_t: "Rhythm of the Universe — Jordan",
+        band6_m: "ලීඩ් ගිටාර් වාදක | 2007 – 2008",
+        band6_d: "ජෝර්දානයේ ජාත්‍යන්තර සංගීත කණ්ඩායම් අත්දැකීම සහ බහු සංස්කෘතික ප්‍රසංග.",
+        band7_t: "Cloud 9 Music Band",
+        band7_m: "සජීවී කණ්ඩායම | 2009",
+        band7_d: "2009 වසරේ සජීවී ප්‍රසංග සහ වේදිකා සංගීත සැකසුම්.",
+        band8_t: "O2 Music Band",
+        band8_m: "සජීවී කණ්ඩායම",
+        band8_d: "සජීවී ප්‍රසංග සහ සමකාලීන වේදිකා ගීතාවලිය.",
+        band9_t: "Reset Music Band",
+        band9_m: "සජීවී කණ්ඩායම",
+        band9_d: "සජීවී ප්‍රසංග සහ වේදිකා පෙනී සිටීම්.",
+        band10_t: "Downtown Live Music Band UAE (Dubai)",
+        band10_m: "සජීවී කණ්ඩායම | 2021 – 2022",
+        band10_d: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය පුරා සජීවී විනෝදාස්වාද ප්‍රසංග.",
+        tv1_t: "TNL TV — Dialog Ridma Rathriya",
+        tv1_m: "නිල බේස් ගිටාර් වාදක | 2015 – 2020",
+        tv1_d: "වසර පහක් පුරා ප්‍රධාන රූපවාහිනී සජීවී සංගීත වැඩසටහන් සඳහා දායක වීම.",
+        tv2_t: "Swarnavahini",
+        tv2_m: "හත්දින්නත් තරු සහ My Family | 2014 – 2020",
+        tv2_d: "ප්‍රධාන රූපවාහිනී සංගීත වැඩසටහන්වල සජීවී කණ්ඩායම් සමඟ නිත්‍ය බේස් ගිටාර් වාදනය.",
+        tv3_t: "Rupavahini — Thala Bashana",
+        tv3_m: "සජීවී සංගීත බේස් ගිටාර්",
+        tv3_d: "ජාතික රූපවාහිනියේ <em>තාල භාෂණ</em> වැඩසටහනේ සජීවී කණ්ඩායම සමඟ වාදනය.",
+        tv4_t: "Rupavahini — Peo Rhythm Chat",
+        tv4_m: "Rajiv and the Clan",
+        tv4_d: "70 දශකයේ ප්‍රකට Rajiv and the Clan සමඟ <em>Peo Rhythm Chat</em> වැඩසටහනේ බේස් වාදනය.",
+        tv5_t: "TV 1 — Roba Eve",
+        tv5_m: "සජීවී සංගීත රූපවාහිනී වැඩසටහන",
+        tv5_d: "TV 1 හි <em>Roba Eve</em> වැඩසටහනේ සජීවී කණ්ඩායම සමඟ බේස් ගිටාර් වාදනය.",
+        tv6_t: "Y FM 92.1 — Y Unplugged",
+        tv6_m: "සජීවී ගුවන්විදුලි ස්ටුඩියෝ සැසිය",
+        tv6_d: "Y FM ස්ටුඩියෝවේ සජීවී සංගීත වැඩසටහනක් සඳහා බේස් ගිටාර් වාදනය.",
+        tv7_t: "Sirasa TV",
+        tv7_m: "සජීවී උදෑසන වැඩසටහන්",
+        tv7_d: "ප්‍රවීණ කලාකරුවන් සමඟ සජීවී උදෑසන රූපවාහිනී සංගීත අංග රැසකට සහභාගී වීම.",
+        tv8_t: "TV Derana — Malbara Derana",
+        tv8_m: "උදෑසන සංගීත වැඩසටහන",
+        tv8_d: "<em>මල්බර දෙරණ</em> වැඩසටහනේ ආරාධිත ශිල්පීන් සමඟ සජීවී බේස් ගිටාර් වාදනය.",
+        prod1_t: "4th of February (Pvt.) Limited",
+        prod1_m: "නිෂ්පාදන කළමනාකරු සහ සංගීත ශිල්පී | 2016 සැප් – 2021 මැයි",
+        prod1_b1: "දෛනික නිෂ්පාදන ක්‍රියාවලි, තත්ත්ව පාලනය, සංස්කරණය සහ පිටපත් කළමනාකරණය.",
+        prod1_b2: "රචකයින්, අධ්‍යක්ෂකවරුන් සහ තාක්ෂණික කණ්ඩායම් සමඟ සම්බන්ධීකරණය.",
+        prod1_b3: "Mac පාදක සහ ජාලගත නිෂ්පාදන පරිසරවල මාධ්‍ය කළමනාකරණය.",
+        prod2_t: "Music Event Organizer — Dubai, UAE",
+        prod2_m: "සජීවී විනෝදාස්වාදය සහ මෙහෙයුම්",
+        prod2_b1: "සජීවී ප්‍රසංග, විනෝදාස්වාද නිෂ්පාදන සහ සංස්කෘතික උත්සව සැලසුම් කිරීම සහ කළමනාකරණය.",
+        prod2_b2: "කලාකරුවන්, ශබ්ද/වේදිකා කණ්ඩායම්, ස්ථාන සහ අනුග්‍රාහකයින් සම්බන්ධීකරණය.",
+        prod2_b3: "කාලසටහන්, මෙහෙයුම් සැපයුම් සහ වේදිකා ප්‍රමිතීන් අධීක්ෂණය.",
+        prod3_t: "ආඩම්බර සංගීත මොහොතක් — Orchestra",
+        prod3_m: "බේස් ගිටාර් වාදක | විශේෂ සන්ධිස්ථානය",
+        prod3_d: "දක්ෂ සංගීතඥයින් සමඟ Orchestra එකක බේස් ගිටාර් වාදකයෙකු ලෙස රඟ දැක්වීමට ලැබීම — රූපවාහිනී, ගුවන්විදුලි, ස්ටුඩියෝ සහ වේදිකා ගමනේ විශේෂ සන්ධිස්ථානයකි.",
+        music_tag: "මුල් ගීත සහ පටිගත කිරීම්",
+        music_title: "ස්ටුඩියෝ දායකත්ව, නිර්මාණ සහ සජීවී සැසි",
+        music_desc: "ස්වාධීන ගීත රචනා සහ ගායනය සමඟ වෘත්තීය ස්ටුඩියෝ බේස් පටිගත කිරීම්.",
+        song1_t: "මතකඩ",
+        song1_m: "මුල් ගීතය 01",
+        song1_d: "සංගීතය, තනුව සහ ගායනය — නිලුක් උස්වත්ත.",
+        song2_t: "මලක් සේ ඔබ",
+        song2_m: "මුල් ගීතය 02",
+        song2_d: "පද රචනය, සංගීතය, තනුව සහ ගායනය — නිලුක් උස්වත්ත.",
+        song3_t: "මුල් ගීත සහ තෝරණ ස්ටුඩියෝ",
+        song3_m: "බේස් ගිටාර් පටිගත කිරීම්",
+        song3_d: "මරියසෙල් ගුණතිලකගේ <em>“අපේ දද්දා”</em> සහ යොහානිගේ <em>“හාල් මැස්සා”</em> ඇතුළු ගීත සහ තෝරණ ස්ටුඩියෝ සැසි සඳහා බේස් ගිටාර් වාදනය.",
+        eu_title: "යුරෝපීය ප්‍රසංග",
+        tour_meta: "ජාත්‍යන්තර සංචාර",
+        me_title: "මැදපෙරදිග ප්‍රසංග",
+        reg_meta: "කලාපීය පැවැත්ම",
         press_tag: "මාධ්‍ය සහ පුවත්පත් ඇගයීම්",
         press_title: "The Island පුවත්පතේ පළ වූ ලිපි",
-        press_desc: "නිලුක් උස්වත්තගේ සංගීත දිවිය, Seven Notes Live Band Dubai සහ ජාත්‍යන්තර ජයග්‍රහණ පිළිබඳ මාධ්‍ය වාර්තා.",
-        awards_tag: "සම්මාන සහ නිල සුදුසුකම්",
-        awards_title: "සංගීත ක්ෂේත්‍රයට කළ දායකත්වය සඳහා ඇගයීම්",
+        press_desc: "නිලුක් උස්වත්ත, Seven Notes Live Band Dubai සහ ජාත්‍යන්තර සංගීත සන්ධිස්ථාන පිළිබඳ වාර්තා.",
+        press_src: "The Island",
+        press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
+        press1_d: "ඩුබායි හි ශ්‍රී ලාංකික පොප් සහ බයිලා ප්‍රසංගය පිළිබඳ වාර්තාව.",
+        press2_t: "02 — Memories of Milton: Live in Concert",
+        press2_d: "ඩුබායි ප්‍රේක්ෂකයින් වෙනුවෙන් පැවැත්වූ උපහාර ප්‍රසංගය පිළිබඳ විශේෂාංගය.",
+        press3_t: "03 — Seven Notes & Niluk Active in Dubai",
+        press3_d: "ඩුබායි හි සජීවී ප්‍රසංග කාලසටහන පිළිබඳ අවධානය.",
+        press4_t: "04 — Christmas & New Year Wishes",
+        press4_d: "උත්සව සමය වෙනුවෙන් කලාකරුවන් ඇගයූ මාධ්‍ය විශේෂාංගය.",
+        awards_tag: "සම්මාන සහ නිල අක්තපත්‍ර",
+        awards_title: "සංගීතයට කළ සේවය ඇගයීම",
         award1_title: "කලා විභූෂණ රන් සම්මානය 2025",
         award1_meta: "ජාතික ඇගයීම",
-        award1_desc: "ශ්‍රී ලාංකික සහ ජාත්‍යන්තර සංගීතය වෙනුවෙන් දශක දෙකකට අධික කාලයක් කළ කැපවීම සහ දායකත්වය වෙනුවෙන් පිරිනමන ලදී.",
+        award1_desc: "දශක දෙකකට අධික කැපවීම සහ ශ්‍රී ලාංකික හා ජාත්‍යන්තර සංගීතයට කළ දායකත්වය වෙනුවෙන්.",
         award2_title: "ශ්‍රී ලංකා රජයේ කලාකරු හැඳුනුම්පත",
-        award2_meta: "නිල කලා ක්ෂේත්‍ර සහතිකය",
-        award2_desc: "ප්‍රාසාංගික කලා ක්ෂේත්‍රයේ වෘත්තීය තත්ත්වය තහවුරු කරමින් ශ්‍රී ලංකා රජය විසින් නිකුත් කළ නිල කලාකරු හැඳුනුම්පත් හිමියෙකි.",
-        book_tag: "වෘත්තීය වෙන්කරවා ගැනීම් සහ සහයෝගීතා",
-        book_title: "නිලුක් උස්වත්ත වෙන්කරවා ගන්න",
-        book_desc: "සජීවී ප්‍රසංග, ආයතනික උත්සව, විවාහ මංගල්‍යයන්, රූපවාහිනී වැඩසටහන් සහ ස්ටුඩියෝ පටිගත කිරීම් සඳහා ලොව පුරා ලබා ගත හැක.",
-        avail_title: "ලබා ගත හැකි අවස්ථා",
-        lbl_email: "සෘජු විද්‍යුත් තැපෑල",
+        award2_meta: "නිල රංග කලා අක්තපත්‍රය",
+        award2_desc: "රංග කලා ක්ෂේත්‍රයේ වෘත්තීයභාවය තහවුරු කරන රජයේ නිල හැඳුනුම්පත.",
+        book_tag: "වෘත්තීය වෙන්කිරීම් සහ සහයෝගීතා",
+        book_title: "නිලුක් උස්වත්ත වෙන්කරන්න",
+        book_desc: "සජීවී ප්‍රසංග, ආයතනික උත්සව, මංගල උත්සව, රූපවාහිනී නිෂ්පාදන සහ ස්ටුඩියෝ බේස් සැසි සඳහා ලොව පුරා ලබා ගත හැක.",
+        avail_title: "ලබා ගත හැකි සේවා",
+        chip_1: "ප්‍රසංග",
+        chip_2: "ආයතනික උත්සව",
+        chip_3: "මංගල උත්සව",
+        chip_4: "පෞද්ගලික උත්සව",
+        chip_5: "ජාත්‍යන්තර උත්සව",
+        chip_6: "ස්ටුඩියෝ පටිගත කිරීම්",
+        chip_7: "රූපවාහිනී නිෂ්පාදන",
+        chip_8: "සජීවී කණ්ඩායම් ප්‍රසංග",
+        chip_9: "මුල් ගීත ව්‍යාපෘති",
+        lbl_email: "සෘජු ඊමේල්",
         lbl_wa: "WhatsApp (ශ්‍රී ලංකාව සහ ඩුබායි)",
-        lbl_base: "ස්ථානය",
+        lbl_base: "මූලස්ථානය",
         val_base: "ඩුබායි, එක්සත් අරාබි එමීර් රාජ්‍යය",
-        form_name: "ඔබගේ නම",
-        form_email: "ඊමේල් හෝ WhatsApp අංකය",
-        form_type: "විමසීමේ වර්ගය",
-        form_msg: "දිනය, ස්ථානය සහ විස්තර",
-        form_submit: "ඊමේල් මගින් යවන්න (nilukmusic@gmail.com)",
-        footer_tag: "වසර 24+ ක සංගීතය. එකම ආශාවක්. වේදිකාව මත ජීවිතයක්.",
-        footer_sub: "බේස් නාදයේ සිට වේදිකාවේ ආලෝකය දක්වා — ගමන තවමත් ඉදිරියට."
+        form_name: "ඔබේ නම",
+        form_email: "ඊමේල් හෝ WhatsApp",
+        form_type: "විමසීම් වර්ගය",
+        form_msg: "උත්සව දිනය, ස්ථානය සහ විස්තර",
+        form_submit: "ඊමේල් මඟින් යවන්න (nilukmusic@gmail.com)",
+        footer_tag: "වසර 24+ සංගීතය. එකම ආශාව. වේදිකාවේ ජීවිතයක්.",
+        footer_sub: "බේස් රිද්මයේ සිට ආලෝක ධාරාව දක්වා — ගමන නොනවතී."
       },
       ar: {
-        nav_profile: "نبذة",
+        nav_profile: "الملف الشخصي",
         nav_experience: "الخبرات",
         nav_music: "الموسيقى والاستوديو",
         nav_press: "الصحافة",
         nav_awards: "الجوائز",
         nav_booking: "الحجوزات",
         nav_cta: "احجز نيلوك",
-        hero_eyebrow: "2002 – الحاضر • دبي، الإمارات العربية المتحدة",
-        hero_title: "نيلوك أوسواثا",
-        hero_sub: "موسيقي | عازف باس جيتار | مغني | ملحن | مؤدي مباشر",
-        hero_desc: "أكثر من 24 عامًا من التميز المهني في الحفلات المباشرة، والإنتاج التلفزيوني الموسيقي، والتسجيل في الاستوديو، والمسارح الدولية في أوروبا وسريلانكا والشرق الأوسط. يقدم حاليًا عروضه مع فرقة <strong>Seven Notes Live Band Dubai</strong>.",
+        hero_eyebrow: "2002 – الآن • دبي، الإمارات",
+        hero_title: "نيلوك أوسواتا",
+        hero_sub: "موسيقي | عازف باس | مغنٍ | مؤلف موسيقي | فنان مباشر",
+        hero_desc: "أكثر من 24 عامًا من التميز الاحترافي في الحفلات المباشرة والإنتاج التلفزيوني والتسجيل في الاستوديو والمسارح الدولية في أوروبا وسريلانكا والشرق الأوسط. يشارك حاليًا مع <strong>Seven Notes Live Band Dubai</strong>.",
         hero_cta_primary: "احجز للفعاليات والاستوديو",
-        hero_cta_secondary: "التغطية الصحفية والتقدير",
+        hero_cta_secondary: "الصحافة والتكريم",
         stat1_val: "+24 سنة",
-        stat1_lbl: "مسيرة موسيقية",
+        stat1_lbl: "المسيرة الموسيقية",
         stat2_val: "+9 دول",
         stat2_lbl: "أوروبا والشرق الأوسط",
         stat3_val: "2025",
-        stat3_lbl: "جائزة كالا فيبوشان",
+        stat3_lbl: "جائزة كالا فيبهوشان",
         meta_name_lbl: "الاسم الكامل:",
-        meta_name_val: "أوسواثاغي دون نيلوك رانغا كومارا",
+        meta_name_val: "أوسواتاغي دون نيلوك رانغا كومارا",
         meta_dob_lbl: "تاريخ الميلاد:",
         meta_dob_val: "15 أبريل 1988",
-        meta_base_lbl: "مقر الإقامة:",
+        meta_base_lbl: "المقر:",
         meta_base_val: "دبي، الإمارات العربية المتحدة",
         meta_nat_lbl: "الجنسية:",
         meta_nat_val: "سريلانكي",
-        meta_id_lbl: "الاعتماد الرسمي:",
-        meta_id_val: "بطاقة فنان صادرة عن حكومة سريلانكا",
-        about_tag: "الملف الفني المهني",
+        meta_id_lbl: "الاعتماد:",
+        meta_id_val: "بطاقة فنان رسمية من حكومة سريلانكا",
+        about_tag: "الملف الفني الاحترافي",
         about_title: "عقدان من التراث والإيقاع والمسارح العالمية",
-        about_desc: "بدأ نيلوك أوسواثا مسيرته الموسيقية عام 2002، وبنى مسيرة متنوعة كعازف باس جيتار ومغني وملحن وعازف ليد جيتار وموسيقي تسجيلات ومؤدي مباشر.",
+        about_desc: "بدأ نيلوك أوسواتا مسيرته الموسيقية عام 2002 كعازف باس ومغنٍ ومؤلف وعازف غيتار رئيسي وفنان أداء مباشر.",
         bio_title: "السيرة الذاتية",
         bio_meta: "سريلانكا • أوروبا • الشرق الأوسط",
-        bio_p1: "طوال مسيرته، عزف نيلوك إلى جانب أبرز الفنانين السريلانكيين مثل راجيف سيباستيان، ماهيندا سيلفا، وسامان دي سيلفا، وشارك في أبرز البرامج التلفزيونية الموسيقية والتسجيلات الاستوديوية.",
-        bio_p2: "يقيم حاليًا في دبي حيث يعزف مع فرقة Seven Notes Live Band Dubai، بينما يواصل تطوير مسيرته المستقلة كمغني وملحن وكاتب أغاني.",
+        bio_p1: "شارك مع نخبة من الفنانين السريلانكيين منهم راجيف سيباستيان وماهيندا سيلفا وسامان دي سيلفا، وظهر في برامج تلفزيونية وتسجيلات استوديو بارزة.",
+        bio_p2: "يقيم حاليًا في دبي ويعمل مع Seven Notes Live Band Dubai إلى جانب مشاريعه الغنائية المستقلة.",
         skills_title: "الفلسفة الموسيقية والمهارات",
         skills_meta: "الخبرات الأساسية",
-        skill_1: "<strong>باس جيتار:</strong> الأداء المباشر، التسجيل في الاستوديو، الإيقاع والتوزيع الموسيقي",
-        skill_2: "<strong>الغناء:</strong> غناء رئيسي ومساند في البوب السريلانكي والأعمال المعاصرة",
-        skill_3: "<strong>مهارات إضافية:</strong> ليد جيتار، التلحين، كتابة الأغاني وموسيقى المسرح",
-        skill_4: "<strong>الإنتاج:</strong> تنظيم الحفلات المباشرة، تنسيق الفنانين وإدارة الإنتاج الإعلامي",
-        quote_text: "“الموسيقى ليست مجرد ما أفعله، بل هي اللغة التي أتواصل بها مع الناس.”",
-        quote_sub: "تعلم من كل موسيقي. احترم كل مسرح. أبدع بهدف. لا تتوقف عن التطور.",
-        exp_tag: "المسيرة المهنية",
-        exp_title: "الفرق، التلفزيون، الإذاعة والإنتاج",
-        exp_desc: "تصفح علامات التبويب لاستكشاف تاريخ نيلوك في الفرق المباشرة، والتلفزيون والإذاعة، وتنظيم الفعاليات.",
+        skill_1: "<strong>غيتار الباس:</strong> الأداء المباشر، التسجيل في الاستوديو، الإيقاع وتوزيع الفرق",
+        skill_2: "<strong>الغناء:</strong> غناء رئيسي ومساند في الريبرتوار السريلانكي والمعاصر",
+        skill_3: "<strong>إضافي:</strong> غيتار رئيسي، تأليف موسيقي، كتابة أغانٍ وموسيقى المسرح",
+        skill_4: "<strong>الإنتاج:</strong> تنظيم الفعاليات الحية وتنسيق الفنانين وإدارة الإنتاج",
+        quote_text: "“الموسيقى ليست مجرد ما أفعله؛ إنها اللغة التي أتواصل بها مع الناس.”",
+        quote_sub: "تعلّم من كل موسيقي. احترم كل مسرح. أبدع بهدف.",
+        exp_tag: "الخط الزمني للمسيرة",
+        exp_title: "الفرق والتعاونات والتلفزيون والإذاعة والإنتاج",
+        exp_desc: "تنقّل بين التبويبات لاستكشاف تاريخ نيلوك مع الفرق الحية والإعلام والإنتاج.",
         tab_bands: "الفرق والفنانون",
         tab_tv: "التلفزيون والإذاعة",
         tab_prod: "الإنتاج والفعاليات",
-        music_tag: "الأعمال الأصلية والتسجيلات",
-        music_title: "أعمال الاستوديو، الألحان والجلسات المباشرة",
-        music_desc: "أعمال غنائية وتأليف مستقل إلى جانب تسجيلات الباس جيتار الاحترافية في الاستوديو.",
-        press_tag: "التغطية الإعلامية والصحفية",
-        press_title: "مقالات مميزة في صحيفة The Island",
-        press_desc: "تغطية لمسيرة نيلوك أوسواثا وفرقة Seven Notes Live Band Dubai وإنجازاته الدولية.",
+        band1_t: "Seven Notes Live Band Dubai",
+        band1_m: "عازف باس | 2021 – الآن",
+        band1_d: "حفلات، فعاليات شركات، أعراس، عروض دولية وإنتاجات مسرحية معاصرة.",
+        band2_t: "Rajiv Sebastian — Rajiv and the Clan",
+        band2_m: "عازف باس | ديسمبر 2015 – يناير 2021",
+        band2_d: "حفلات وطنية ودولية وجلسات استوديو لموسيقى البوب والبايلا السريلانكية.",
+        band3_t: "Mahinda Silva with Superstars",
+        band3_m: "عازف باس | 2012 – نوفمبر 2014",
+        band3_d: "أداء تحت قيادة عازف الدرامز ماهيندا سيلفا مع إتقان الإيقاع والانضباط الجماعي.",
+        band4_t: "Saman and the Clan",
+        band4_m: "عازف باس | ~سنة واحدة",
+        band4_d: "عروض حية وإنتاجات موسيقية مع الفنان سامان دي سيلفا.",
+        band5_t: "Panadura Yes",
+        band5_m: "عازف باس | ~سنتان",
+        band5_d: "أداء مباشر متنوع على مسارح سريلانكا.",
+        band6_t: "Rhythm of the Universe — Jordan",
+        band6_m: "عازف غيتار رئيسي | 2007 – 2008",
+        band6_d: "خبرة دولية في الأردن أمام جماهير متعددة الثقافات.",
+        band7_t: "Cloud 9 Music Band",
+        band7_m: "فرقة مباشرة | 2009",
+        band7_d: "عروض حية وتوزيعات مسرحية خلال عام 2009.",
+        band8_t: "O2 Music Band",
+        band8_m: "فرقة مباشرة",
+        band8_d: "عروض حية ومختارات مسرحية معاصرة.",
+        band9_t: "Reset Music Band",
+        band9_m: "فرقة مباشرة",
+        band9_d: "حفلات ومشاركات مسرحية مباشرة.",
+        band10_t: "Downtown Live Music Band UAE (Dubai)",
+        band10_m: "فرقة مباشرة | 2021 – 2022",
+        band10_d: "عروض ترفيهية ومباشرة في دبي، الإمارات.",
+        tv1_t: "TNL TV — Dialog Ridma Rathriya",
+        tv1_m: "عازف باس رسمي | 2015 – 2020",
+        tv1_d: "خمس سنوات من العروض التلفزيونية المباشرة مع أبرز الفنانين.",
+        tv2_t: "Swarnavahini",
+        tv2_m: "Hathdinnath Tharu & My Family | 2014 – 2020",
+        tv2_d: "عازف باس منتظم في برامج الموسيقى والترفيه التلفزيونية.",
+        tv3_t: "Rupavahini — Thala Bashana",
+        tv3_m: "باس موسيقى مباشرة",
+        tv3_d: "عزف الباس مع الفرقة المباشرة لبرنامج <em>Thala Bashana</em>.",
+        tv4_t: "Rupavahini — Peo Rhythm Chat",
+        tv4_m: "Rajiv and the Clan",
+        tv4_d: "عزف الباس مع فرقة Rajiv and the Clan في برنامج <em>Peo Rhythm Chat</em>.",
+        tv5_t: "TV 1 — Roba Eve",
+        tv5_m: "برنامج موسيقي تلفزيوني مباشر",
+        tv5_d: "عزف الباس مع الفرقة المباشرة لبرنامج <em>Roba Eve</em>.",
+        tv6_t: "Y FM 92.1 — Y Unplugged",
+        tv6_m: "جلسة إذاعية مباشرة",
+        tv6_d: "عزف الباس في جلسة موسيقية مباشرة داخل استوديو Y FM.",
+        tv7_t: "Sirasa TV",
+        tv7_m: "برامج صباحية مباشرة",
+        tv7_d: "مشاركة في برامج صباحية وفقرات موسيقية تلفزيونية متعددة.",
+        tv8_t: "TV Derana — Malbara Derana",
+        tv8_m: "برنامج موسيقي صباحي",
+        tv8_d: "عزف الباس المباشر مع ضيوف برنامج <em>Malbara Derana</em>.",
+        prod1_t: "4th of February (Pvt.) Limited",
+        prod1_m: "مدير إنتاج وموسيقي مستقل | سبتمبر 2016 – مايو 2021",
+        prod1_b1: "إدارة سير العمل اليومي ومراقبة الجودة والتحرير والنسخ.",
+        prod1_b2: "التعاون مع الكتّاب والمخرجين والفرق التقنية.",
+        prod1_b3: "دعم إدارة الوسائط في بيئات إنتاج تعتمد على Mac.",
+        prod2_t: "منظم فعاليات موسيقية — دبي، الإمارات",
+        prod2_m: "الترفيه المباشر والعمليات",
+        prod2_b1: "تخطيط وإدارة الحفلات الحية والفعاليات الثقافية.",
+        prod2_b2: "تنسيق الفنانين وفرق الصوت والمسرح والمواقع والرعاة.",
+        prod2_b3: "الإشراف على الجداول واللوجستيات ومعايير الإنتاج.",
+        prod3_t: "لحظة موسيقية فخر — أوركسترا",
+        prod3_m: "عازف باس | محطة مميزة",
+        prod3_d: "شرف كبير بالمشاركة كعازف باس مع أوركسترا إلى جانب موسيقيين موهوبين — محطة مميزة تمتد عبر التلفزيون والإذاعة والاستوديو والمسرح.",
+        music_tag: "موسيقى أصلية وتسجيلات",
+        music_title: "أعمال الاستوديو والمؤلفات والجلسات الحية",
+        music_desc: "كتابة وغناء مستقل إلى جانب تسجيلات باس احترافية.",
+        song1_t: "Mathakada",
+        song1_m: "أغنية أصلية 01",
+        song1_d: "موسيقى ولحن وغناء نيلوك أوسواتا.",
+        song2_t: "Malak Se Oba",
+        song2_m: "أغنية أصلية 02",
+        song2_d: "كلمات وموسيقى ولحن وغناء نيلوك أوسواتا.",
+        song3_t: "أغانٍ أصلية واستوديو تورانا",
+        song3_m: "اعتمادات تسجيل غيتار الباس",
+        song3_d: "عزف الباس في تسجيلات أصلية منها <em>“Ape Dadda”</em> و<em>“Haal Massa”</em> وجلسات استوديو تورانا.",
+        eu_title: "جولات أوروبا",
+        tour_meta: "جولات دولية",
+        me_title: "عروض الشرق الأوسط",
+        reg_meta: "حضور إقليمي",
+        press_tag: "الصحافة والتقدير الإعلامي",
+        press_title: "تغطية صحيفة The Island",
+        press_desc: "تغطية لمسيرة نيلوك أوسواتا وفرقة Seven Notes Live Band Dubai.",
+        press_src: "The Island",
+        press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
+        press1_d: "تغطية حفل البوب والبايلا السريلانكي في دبي.",
+        press2_t: "02 — Memories of Milton: Live in Concert",
+        press2_d: "مقال عن الحفل التكريمي في دبي.",
+        press3_t: "03 — Seven Notes & Niluk Active in Dubai",
+        press3_d: "تسليط الضوء على جدول العروض المباشرة في دبي.",
+        press4_t: "04 — Christmas & New Year Wishes",
+        press4_d: "إضاءة إعلامية موسمية على الفنانين.",
         awards_tag: "الجوائز والاعتمادات الرسمية",
-        awards_title: "تقدير رسمي للإسهام الموسيقي",
-        award1_title: "جائزة كالا فيبوشان الذهبية 2025",
-        award1_meta: "تقدير وطني",
-        award1_desc: "تكريمًا لأكثر من عقدين من التفاني والإبداع والإسهام في الموسيقى السريلانكية والدولية.",
-        award2_title: "بطاقة فنان صادرة عن حكومة سريلانكا",
-        award2_meta: "اعتماد رسمي في الفنون الأدائية",
-        award2_desc: "حاصل على بطاقة فنان رسمية من حكومة سريلانكا تقديرًا لمكانته المهنية في الفنون الأدائية.",
-        book_tag: "الحجوزات المهنية والتعاون",
-        book_title: "احجز نيلوك أوسواثا",
-        book_desc: "متاح عالميًا للحفلات المباشرة، فعاليات الشركات، حفلات الزفاف، الإنتاج التلفزيوني، وجلسات الاستوديو.",
+        awards_title: "تقدير الإسهام في الموسيقى",
+        award1_title: "جائزة كالا فيبهوشان الذهبية 2025",
+        award1_meta: "تكريم وطني",
+        award1_desc: "تكريم لأكثر من عقدين من العطاء الفني في الموسيقى السريلانكية والدولية.",
+        award2_title: "بطاقة فنان رسمية من حكومة سريلانكا",
+        award2_meta: "اعتماد رسمي للفنون الأدائية",
+        award2_desc: "حاصل على بطاقة الفنان الرسمية المعتمدة من حكومة سريلانكا.",
+        book_tag: "الحجوزات والتعاونات المهنية",
+        book_title: "احجز نيلوك أوسواتا",
+        book_desc: "متاح عالميًا للحفلات والفعاليات والأعراس والإنتاج التلفزيوني وجلسات الباس.",
         avail_title: "متاح لـ",
-        lbl_email: "البريد الإلكتروني المباشر",
+        chip_1: "الحفلات",
+        chip_2: "فعاليات الشركات",
+        chip_3: "الأعراس",
+        chip_4: "المناسبات الخاصة",
+        chip_5: "الفعاليات الدولية",
+        chip_6: "التسجيل في الاستوديو",
+        chip_7: "الإنتاج التلفزيوني",
+        chip_8: "عروض الفرق الحية",
+        chip_9: "مشاريع موسيقية أصلية",
+        lbl_email: "البريد المباشر",
         lbl_wa: "واتساب (سريلانكا ودبي)",
         lbl_base: "المقر",
         val_base: "دبي، الإمارات العربية المتحدة",
-        form_name: "الاسم",
-        form_email: "البريد الإلكتروني أو الواتساب",
+        form_name: "اسمك",
+        form_email: "البريد الإلكتروني أو واتساب",
         form_type: "نوع الاستفسار",
-        form_msg: "التاريخ، الموقع والتفاصيل",
-        form_submit: "إرسال عبر البريد الإلكتروني (nilukmusic@gmail.com)",
+        form_msg: "تاريخ الفعالية والموقع والتفاصيل",
+        form_submit: "إرسال عبر البريد (nilukmusic@gmail.com)",
         footer_tag: "+24 عامًا من الموسيقى. شغف واحد. عمر على المسرح.",
-        footer_sub: "من نغمات الباس إلى أضواء المسرح — الرحلة مستمرة."
+        footer_sub: "من خط الباس إلى الأضواء — الرحلة مستمرة."
       }
     };
 
-    // Save default English HTML for every [data-i18n] element
-    document.querySelectorAll("[data-i18n]").forEach(el => {
-      translations.en[el.dataset.i18n] = el.innerHTML;
-    });
-
     const langSelect = document.getElementById("langSelect");
-    function setLanguage(lang) {
+    function applyLanguage(lang) {
       const dict = translations[lang] || translations.en;
       document.documentElement.lang = lang;
       document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        const key = el.dataset.i18n;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
         if (dict[key] !== undefined) {
           el.innerHTML = dict[key];
-        } else if (translations.en[key] !== undefined) {
-          el.innerHTML = translations.en[key];
         }
       });
       localStorage.setItem("niluk_lang", lang);
     }
 
-    langSelect.addEventListener("change", e => setLanguage(e.target.value));
-    const savedLang = localStorage.getItem("niluk_lang");
-    if (savedLang && translations[savedLang]) {
-      langSelect.value = savedLang;
-      setLanguage(savedLang);
+    const savedLang = localStorage.getItem("niluk_lang") || "en";
+    langSelect.value = savedLang;
+    applyLanguage(savedLang);
+    langSelect.addEventListener("change", (e) => applyLanguage(e.target.value));
+
+    // Mobile Menu
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    // Tabs
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabPanels = document.querySelectorAll(".tab-panel");
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        tabPanels.forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // Booking Form -> mailto
+    const bookingForm = document.getElementById("bookingForm");
+    const formStatus = document.getElementById("formStatus");
+    bookingForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const eventType = document.getElementById("eventType").value;
+      const message = document.getElementById("message").value.trim();
+
+      const subject = encodeURIComponent(`Booking Inquiry: ${eventType} — ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nContact: ${email}\nInquiry Type: ${eventType}\n\nDetails:\n${message}`
+      );
+      window.location.href = `mailto:nilukmusic@gmail.com?subject=${subject}&body=${body}`;
+      formStatus.textContent = "Opening your email client to send the inquiry to nilukmusic@gmail.com...";
+    });
+
+    // Lightbox with per-card gallery support
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+    const lightboxPrev = document.getElementById("lightboxPrev");
+    const lightboxNext = document.getElementById("lightboxNext");
+
+    let currentGallery = [];
+    let currentIndex = 0;
+    let currentBaseAlt = "";
+
+    function renderLightbox() {
+      const src = currentGallery[currentIndex] || "";
+      lightboxImg.src = src;
+      lightboxImg.alt = currentBaseAlt;
+      lightboxCaption.textContent =
+        currentGallery.length > 1
+          ? `${currentBaseAlt} (${currentIndex + 1} / ${currentGallery.length})`
+          : currentBaseAlt;
+      lightboxPrev.style.display = currentGallery.length > 1 ? "grid" : "none";
+      lightboxNext.style.display = currentGallery.length > 1 ? "grid" : "none";
     }
+
+    function openLightbox(gallery, index, alt) {
+      currentGallery = gallery;
+      currentIndex = index;
+      currentBaseAlt = alt;
+      renderLightbox();
+      lightbox.classList.add("open");
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+    }
+
+    document.querySelectorAll(".card-photo, .gallery-photo").forEach((img) => {
+      img.addEventListener("click", () => {
+        const rawGallery = img.getAttribute("data-gallery");
+        const alt = img.getAttribute("alt") || "Photo";
+        if (rawGallery) {
+          try {
+            const parsed = JSON.parse(rawGallery);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              openLightbox(parsed, 0, alt);
+              return;
+            }
+          } catch (_) {
+            // Fallback to single image
+          }
+        }
+        openLightbox([img.getAttribute("src")], 0, alt);
+      });
+    });
+
+    lightboxPrev.addEventListener("click", () => {
+      if (currentGallery.length > 1) {
+        currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+        renderLightbox();
+      }
+    });
+
+    lightboxNext.addEventListener("click", () => {
+      if (currentGallery.length > 1) {
+        currentIndex = (currentIndex + 1) % currentGallery.length;
+        renderLightbox();
+      }
+    });
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft" && currentGallery.length > 1) {
+        currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+        renderLightbox();
+      }
+      if (e.key === "ArrowRight" && currentGallery.length > 1) {
+        currentIndex = (currentIndex + 1) % currentGallery.length;
+        renderLightbox();
+      }
+    });
+
+    // Reveal on Scroll
+    const reveals = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach((el) => observer.observe(el));
   </script>
 </body>
 </html>
