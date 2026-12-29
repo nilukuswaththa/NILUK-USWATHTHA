@@ -481,53 +481,55 @@
       100% { transform: translateY(0); }
     }
 
-    /* Mobile Horizontal Strip */
-    .mobile-strip {
-      display: none;
+    /* Repeating Horizontal Photo Strip (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) */
+    .gallery-strip {
+      display: block;
+      overflow: hidden;
+      padding: 0.85rem 0;
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+      background: rgba(17, 17, 21, 0.75);
+      mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+    }
+
+    .gallery-track {
+      display: flex;
+      gap: 0.75rem;
+      width: max-content;
+      animation: stripLeft 42s linear infinite;
+    }
+
+    .gallery-strip:hover .gallery-track {
+      animation-play-state: paused;
+    }
+
+    .gallery-photo {
+      width: 104px;
+      height: 124px;
+      flex: 0 0 auto;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      display: block;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .gallery-photo:hover {
+      transform: scale(1.05);
+      border-color: var(--gold-light);
+    }
+
+    @keyframes stripLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
     }
 
     @media (max-width: 1380px) {
       .side-strips {
         display: none;
       }
-
-      .mobile-strip {
-        display: block;
-        overflow: hidden;
-        padding: 0.75rem 0;
-        border-top: 1px solid var(--border-soft);
-        border-bottom: 1px solid var(--border-soft);
-        background: rgba(17, 17, 21, 0.75);
-        mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
-        -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
-      }
-
-      .mobile-track {
-        display: flex;
-        gap: 0.65rem;
-        width: max-content;
-        animation: stripLeft 28s linear infinite;
-      }
-
-      .mobile-strip:hover .mobile-track {
-        animation-play-state: paused;
-      }
-
-      .mobile-photo {
-        width: 96px;
-        height: 116px;
-        flex: 0 0 auto;
-        object-fit: cover;
-        border-radius: 10px;
-        border: 1px solid var(--border);
-        cursor: zoom-in;
-        display: block;
-      }
-    }
-
-    @keyframes stripLeft {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
     }
 
     .profile-meta {
@@ -992,26 +994,36 @@
       </div>
     </section>
 
-    <!-- Mobile Horizontal Strip (under Hero) -->
-    <div class="mobile-strip" aria-label="Photo gallery strip">
-      <div class="mobile-track">
-        <img src="1.jpg" alt="Gallery Photo 1" class="mobile-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="mobile-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="mobile-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="mobile-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="mobile-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="mobile-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="mobile-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="mobile-photo" />
+    <!-- Gallery Strip 01 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <div class="gallery-strip" aria-label="Full photo gallery strip">
+      <div class="gallery-track">
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
-        <img src="1.jpg" alt="Gallery Photo 1" class="mobile-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="mobile-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="mobile-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="mobile-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="mobile-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="mobile-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="mobile-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="mobile-photo" />
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
       </div>
     </div>
 
@@ -1079,7 +1091,7 @@
         <div class="tab-panel active" id="tab-bands">
           <div class="grid-3">
             <div class="card">
-              <img src="island.jpeg" alt="Seven Notes Live Band Dubai" class="card-photo" />
+              <img src="seven.jpeg" alt="Seven Notes Live Band Dubai" class="card-photo" />
               <h3 data-i18n="band1_t">Seven Notes Live Band Dubai</h3>
               <span class="meta" data-i18n="band1_m">Bass Guitarist | 2021 – Present</span>
               <p data-i18n="band1_d">Concerts, corporate events, weddings, international shows, Sri Lankan cultural events, and contemporary stage productions.</p>
@@ -1097,16 +1109,19 @@
               <p data-i18n="band3_d">Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.</p>
             </div>
             <div class="card">
+              <img src="saman.jpeg" alt="Saman and the Clan" class="card-photo" />
               <h3 data-i18n="band4_t">Saman and the Clan</h3>
               <span class="meta" data-i18n="band4_m">Bass Guitarist | ~1 Year</span>
               <p data-i18n="band4_d">Live performances and professional musical productions alongside acclaimed Sri Lankan vocalist Saman de Silva.</p>
             </div>
             <div class="card">
+              <img src="panadura.jpeg" alt="Panadura Yes" class="card-photo" />
               <h3 data-i18n="band5_t">Panadura Yes</h3>
               <span class="meta" data-i18n="band5_m">Bass Guitarist | ~2 Years</span>
               <p data-i18n="band5_d">Professional live-band performance delivering diverse musical arrangements across Sri Lankan stages.</p>
             </div>
             <div class="card">
+              <img src="jordan.jpeg" alt="Rhythm of the Universe — Jordan" class="card-photo" />
               <h3 data-i18n="band6_t">Rhythm of the Universe — Jordan</h3>
               <span class="meta" data-i18n="band6_m">Lead Guitarist | 2007 – 2008</span>
               <p data-i18n="band6_d">International band experience in Jordan performing for multicultural audiences across diverse musical environments.</p>
@@ -1214,6 +1229,39 @@
       </div>
     </section>
 
+    <!-- Gallery Strip 02 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <div class="gallery-strip" aria-label="Full photo gallery strip">
+      <div class="gallery-track">
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <!-- Seamless loop duplicate -->
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+      </div>
+    </div>
+
     <!-- Original Music & Studio -->
     <section id="music">
       <div class="container reveal">
@@ -1286,6 +1334,39 @@
       </div>
     </section>
 
+    <!-- Gallery Strip 03 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <div class="gallery-strip" aria-label="Full photo gallery strip">
+      <div class="gallery-track">
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <!-- Seamless loop duplicate -->
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+      </div>
+    </div>
+
     <!-- Press & Media -->
     <section id="press">
       <div class="container reveal">
@@ -1332,6 +1413,39 @@
       </div>
     </section>
 
+    <!-- Gallery Strip 04 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <div class="gallery-strip" aria-label="Full photo gallery strip">
+      <div class="gallery-track">
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <!-- Seamless loop duplicate -->
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+      </div>
+    </div>
+
     <!-- Awards -->
     <section id="awards">
       <div class="container reveal">
@@ -1348,6 +1462,7 @@
             <p data-i18n="award1_desc">Honored for over two decades of dedication, artistry, and contribution to Sri Lankan and international music.</p>
           </div>
           <div class="card">
+            <img src="id.jpeg" alt="Sri Lankan Government–Issued Artist ID" class="card-photo" />
             <h3 data-i18n="award2_title">Sri Lankan Government–Issued Artist ID</h3>
             <span class="meta" data-i18n="award2_meta">Official Performing Arts Credential</span>
             <p data-i18n="award2_desc">Holder of an official Artist ID issued by the Government of Sri Lanka recognizing his professional standing in the performing arts.</p>
@@ -1355,6 +1470,39 @@
         </div>
       </div>
     </section>
+
+    <!-- Gallery Strip 05 (1.jpg - 6.jpg, 7.jpeg - 13.jpeg) -->
+    <div class="gallery-strip" aria-label="Full photo gallery strip">
+      <div class="gallery-track">
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+        <!-- Seamless loop duplicate -->
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
+      </div>
+    </div>
 
     <!-- Booking -->
     <section id="booking">
@@ -1508,7 +1656,7 @@
       document.body.style.overflow = "";
     }
 
-    document.querySelectorAll(".card-photo, .hero-photo, .side-photo, .mobile-photo").forEach(img => {
+    document.querySelectorAll(".card-photo, .hero-photo, .side-photo, .gallery-photo").forEach(img => {
       img.addEventListener("click", () => openLightbox(img));
     });
 
