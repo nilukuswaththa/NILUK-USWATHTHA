@@ -77,13 +77,8 @@
       will-change: transform;
     }
 
-    .side-strips.left .side-track {
-      animation: sideScrollUp 34s linear infinite;
-    }
-
-    .side-strips.right .side-track {
-      animation: sideScrollDown 38s linear infinite;
-    }
+    .side-strips.left .side-track { animation: sideScrollUp 34s linear infinite; }
+    .side-strips.right .side-track { animation: sideScrollDown 38s linear infinite; }
 
     .side-photo {
       width: 100%;
@@ -107,9 +102,7 @@
       100% { transform: translateY(0); }
     }
 
-    @media (max-width: 1380px) {
-      .side-strips { display: none; }
-    }
+    @media (max-width: 1380px) { .side-strips { display: none; } }
 
     /* Header */
     header {
@@ -179,10 +172,7 @@
       white-space: nowrap;
     }
 
-    .nav-cta:hover {
-      background: var(--gold);
-      color: #0b0b0d;
-    }
+    .nav-cta:hover { background: var(--gold); color: #0b0b0d; }
 
     .menu-btn {
       display: none;
@@ -196,10 +186,7 @@
     }
 
     /* Hero */
-    .hero {
-      padding: 4.5rem 0 3.2rem;
-      position: relative;
-    }
+    .hero { padding: 4.5rem 0 3.2rem; position: relative; }
 
     .hero-grid {
       display: grid;
@@ -230,25 +217,10 @@
       margin-bottom: 0.9rem;
     }
 
-    .hero-sub {
-      font-size: 1.08rem;
-      color: var(--gold);
-      font-weight: 500;
-      margin-bottom: 1.15rem;
-    }
+    .hero-sub { font-size: 1.08rem; color: var(--gold); font-weight: 500; margin-bottom: 1.15rem; }
+    .hero p { color: var(--muted); max-width: 62ch; margin-bottom: 1.7rem; }
 
-    .hero p {
-      color: var(--muted);
-      max-width: 62ch;
-      margin-bottom: 1.7rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-      margin-bottom: 2rem;
-    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 2rem; }
 
     .btn {
       display: inline-flex;
@@ -270,11 +242,7 @@
     .btn-outline { border-color: var(--border); color: var(--text); background: rgba(255, 255, 255, 0.02); }
     .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
 
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.9rem;
-    }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; }
 
     .stat-box {
       background: var(--surface);
@@ -283,16 +251,8 @@
       padding: 1rem;
     }
 
-    .stat-box strong {
-      display: block;
-      font-size: 1.35rem;
-      color: var(--gold);
-    }
-
-    .stat-box span {
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
+    .stat-box strong { display: block; font-size: 1.35rem; color: var(--gold); }
+    .stat-box span { font-size: 0.82rem; color: var(--muted); }
 
     .hero-card {
       background: linear-gradient(165deg, var(--surface-2), var(--surface));
@@ -313,11 +273,7 @@
       border: 1px solid var(--border);
     }
 
-    .profile-meta {
-      display: grid;
-      gap: 0.55rem;
-      font-size: 0.88rem;
-    }
+    .profile-meta { display: grid; gap: 0.55rem; font-size: 0.88rem; }
 
     .profile-meta div {
       display: flex;
@@ -349,9 +305,7 @@
       will-change: transform;
     }
 
-    .gallery-strip:hover .gallery-track {
-      animation-play-state: paused;
-    }
+    .gallery-strip:hover .gallery-track { animation-play-state: paused; }
 
     .gallery-photo {
       height: 118px;
@@ -366,10 +320,7 @@
       background: var(--surface-2);
     }
 
-    .gallery-photo:hover {
-      transform: translateY(-2px) scale(1.02);
-      border-color: var(--gold);
-    }
+    .gallery-photo:hover { transform: translateY(-2px) scale(1.02); border-color: var(--gold); }
 
     @keyframes galleryMarquee {
       0% { transform: translateX(0); }
@@ -377,11 +328,7 @@
     }
 
     /* Sections */
-    section {
-      padding: 4.5rem 0;
-      border-top: 1px solid var(--border);
-    }
-
+    section { padding: 4.5rem 0; border-top: 1px solid var(--border); }
     .section-head { margin-bottom: 2.2rem; }
 
     .section-tag {
@@ -394,16 +341,8 @@
       margin-bottom: 0.45rem;
     }
 
-    h2 {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.7rem, 3.4vw, 2.5rem);
-      margin-bottom: 0.65rem;
-    }
-
-    .section-head p {
-      color: var(--muted);
-      max-width: 66ch;
-    }
+    h2 { font-family: 'Cinzel', serif; font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin-bottom: 0.65rem; }
+    .section-head p { color: var(--muted); max-width: 66ch; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.35rem; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.35rem; }
@@ -416,15 +355,9 @@
       transition: 0.25s ease;
     }
 
-    .card:hover {
-      border-color: rgba(212, 175, 55, 0.45);
-      transform: translateY(-3px);
-    }
+    .card:hover { border-color: rgba(212, 175, 55, 0.45); transform: translateY(-3px); }
 
-    .card-photo-wrap {
-      position: relative;
-      margin-bottom: 1rem;
-    }
+    .card-photo-wrap { position: relative; margin-bottom: 1rem; }
 
     .card-photo {
       width: 100%;
@@ -439,9 +372,7 @@
       cursor: pointer;
     }
 
-    .card-photo-wrap .card-photo {
-      margin-bottom: 0;
-    }
+    .card-photo-wrap .card-photo { margin-bottom: 0; }
 
     .gallery-badge {
       position: absolute;
@@ -464,39 +395,14 @@
       margin-bottom: 1rem;
     }
 
-    .event-photo {
-      aspect-ratio: 4 / 3;
-      margin-bottom: 0;
-      cursor: pointer;
-    }
-
-    .card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 0.45rem;
-      color: var(--gold);
-    }
-
-    .card .meta {
-      font-size: 0.84rem;
-      color: var(--muted);
-      margin-bottom: 0.75rem;
-      display: block;
-    }
-
-    .card p, .card li {
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
+    .event-photo { aspect-ratio: 4 / 3; margin-bottom: 0; cursor: pointer; }
+    .card h3 { font-size: 1.12rem; margin-bottom: 0.45rem; color: var(--gold); }
+    .card .meta { font-size: 0.84rem; color: var(--muted); margin-bottom: 0.75rem; display: block; }
+    .card p, .card li { color: var(--muted); font-size: 0.94rem; }
     .card ul { padding-left: 1.15rem; display: grid; gap: 0.45rem; }
 
     /* Tabs */
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      margin-bottom: 1.5rem;
-    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 1.5rem; }
 
     .tab-btn {
       padding: 0.65rem 1.15rem;
@@ -510,12 +416,7 @@
       transition: 0.2s ease;
     }
 
-    .tab-btn.active, .tab-btn:hover {
-      background: var(--gold);
-      color: #0b0b0d;
-      border-color: var(--gold);
-    }
-
+    .tab-btn.active, .tab-btn:hover { background: var(--gold); color: #0b0b0d; border-color: var(--gold); }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
@@ -558,13 +459,7 @@
       text-align: center;
     }
 
-    .quote-box blockquote {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.15rem, 2.3vw, 1.55rem);
-      color: var(--text);
-      margin-bottom: 0.6rem;
-    }
-
+    .quote-box blockquote { font-family: 'Cinzel', serif; font-size: clamp(1.15rem, 2.3vw, 1.55rem); color: var(--text); margin-bottom: 0.6rem; }
     .quote-box p { color: var(--muted); font-size: 0.92rem; }
 
     /* Contact & Form */
@@ -595,7 +490,6 @@
     }
 
     .whatsapp-links a:hover { background: var(--gold); color: #0b0b0d; }
-
     .social-row { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem; }
 
     .social-pill {
@@ -611,26 +505,11 @@
       transition: 0.2s ease;
     }
 
-    .social-pill svg {
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
-    }
-
-    .social-pill:hover {
-      border-color: var(--gold);
-      color: var(--gold);
-      transform: translateY(-1px);
-    }
+    .social-pill svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .social-pill:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-1px); }
 
     .form-grid { display: grid; gap: 0.9rem; }
-
-    label {
-      display: block;
-      font-size: 0.84rem;
-      color: var(--muted);
-      margin-bottom: 0.35rem;
-    }
+    label { display: block; font-size: 0.84rem; color: var(--muted); margin-bottom: 0.35rem; }
 
     input, select, textarea {
       width: 100%;
@@ -643,40 +522,14 @@
       font-size: 0.94rem;
     }
 
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-    }
-
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
     textarea { min-height: 120px; resize: vertical; }
-
     .form-status { font-size: 0.88rem; color: var(--gold); min-height: 1.2rem; }
 
     /* Footer */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 2.6rem 0 3.4rem;
-      text-align: center;
-      color: var(--muted);
-    }
-
-    .closing-title {
-      font-family: 'Cinzel', serif;
-      color: var(--gold);
-      font-size: 1.35rem;
-      letter-spacing: 0.14em;
-      margin-bottom: 0.5rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 1.1rem;
-      margin-top: 1rem;
-      font-size: 0.88rem;
-    }
-
+    footer { border-top: 1px solid var(--border); padding: 2.6rem 0 3.4rem; text-align: center; color: var(--muted); }
+    .closing-title { font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.35rem; letter-spacing: 0.14em; margin-bottom: 0.5rem; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.1rem; margin-top: 1rem; font-size: 0.88rem; }
     .footer-links a:hover { color: var(--gold); }
 
     /* Lightbox Modal */
@@ -717,33 +570,10 @@
       -webkit-user-drag: none;
     }
 
-    .lightbox-caption {
-      color: var(--text);
-      font-size: 0.92rem;
-      text-align: center;
-    }
-
-    .lightbox-dots {
-      display: flex;
-      gap: 7px;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .lightbox-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.28);
-      border: none;
-      cursor: pointer;
-      padding: 0;
-    }
-
-    .lightbox-dot.active {
-      background: var(--gold);
-      width: 20px;
-    }
+    .lightbox-caption { color: var(--text); font-size: 0.92rem; text-align: center; }
+    .lightbox-dots { display: flex; gap: 7px; flex-wrap: wrap; justify-content: center; }
+    .lightbox-dot { width: 8px; height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.28); border: none; cursor: pointer; padding: 0; }
+    .lightbox-dot.active { background: var(--gold); width: 20px; }
 
     .lightbox-close,
     .lightbox-nav {
@@ -801,53 +631,51 @@
   <!-- Left & Right Side Photo Strips (Desktop) -->
   <aside class="side-strips left" aria-label="Gallery left">
     <div class="side-track">
-      <img src="p1.jpeg" alt="Gallery Photo P1" class="side-photo" />
-      <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
-      <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" />
-      <img src="p3.jpeg" alt="Gallery Photo P3" class="side-photo" />
-      <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
-      <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" />
-      <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
-      <img src="extra5.jpeg" alt="Extra Photo 5" class="side-photo" />
-      <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
-      <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" />
-      <!-- Seamless loop duplicate -->
-      <img src="p1.jpeg" alt="Gallery Photo P1" class="side-photo" />
-      <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
-      <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" />
-      <img src="p3.jpeg" alt="Gallery Photo P3" class="side-photo" />
-      <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
-      <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" />
-      <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
-      <img src="extra5.jpeg" alt="Extra Photo 5" class="side-photo" />
-      <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
-      <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" />
+      <img src="p1.jpeg" alt="Gallery Photo P1" class="side-photo" loading="lazy" />
+      <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" loading="lazy" />
+      <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" loading="lazy" />
+      <img src="p3.jpeg" alt="Gallery Photo P3" class="side-photo" loading="lazy" />
+      <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" loading="lazy" />
+      <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" loading="lazy" />
+      <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" loading="lazy" />
+      <img src="extra5.jpeg" alt="Extra Photo 5" class="side-photo" loading="lazy" />
+      <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" loading="lazy" />
+      <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" loading="lazy" />
+      <img src="p1.jpeg" alt="Gallery Photo P1" class="side-photo" loading="lazy" />
+      <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" loading="lazy" />
+      <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" loading="lazy" />
+      <img src="p3.jpeg" alt="Gallery Photo P3" class="side-photo" loading="lazy" />
+      <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" loading="lazy" />
+      <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" loading="lazy" />
+      <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" loading="lazy" />
+      <img src="extra5.jpeg" alt="Extra Photo 5" class="side-photo" loading="lazy" />
+      <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" loading="lazy" />
+      <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" loading="lazy" />
     </div>
   </aside>
 
   <aside class="side-strips right" aria-label="Gallery right">
     <div class="side-track">
-      <img src="p2.jpeg" alt="Gallery Photo P2" class="side-photo" />
-      <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
-      <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" />
-      <img src="p4.jpeg" alt="Gallery Photo P4" class="side-photo" />
-      <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
-      <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" />
-      <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
-      <img src="extra6.jpeg" alt="Extra Photo 6" class="side-photo" />
-      <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
-      <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" />
-      <!-- Seamless loop duplicate -->
-      <img src="p2.jpeg" alt="Gallery Photo P2" class="side-photo" />
-      <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
-      <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" />
-      <img src="p4.jpeg" alt="Gallery Photo P4" class="side-photo" />
-      <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
-      <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" />
-      <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
-      <img src="extra6.jpeg" alt="Extra Photo 6" class="side-photo" />
-      <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
-      <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" />
+      <img src="p2.jpeg" alt="Gallery Photo P2" class="side-photo" loading="lazy" />
+      <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" loading="lazy" />
+      <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" loading="lazy" />
+      <img src="p4.jpeg" alt="Gallery Photo P4" class="side-photo" loading="lazy" />
+      <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" loading="lazy" />
+      <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" loading="lazy" />
+      <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" loading="lazy" />
+      <img src="extra6.jpeg" alt="Extra Photo 6" class="side-photo" loading="lazy" />
+      <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" loading="lazy" />
+      <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" loading="lazy" />
+      <img src="p2.jpeg" alt="Gallery Photo P2" class="side-photo" loading="lazy" />
+      <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" loading="lazy" />
+      <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" loading="lazy" />
+      <img src="p4.jpeg" alt="Gallery Photo P4" class="side-photo" loading="lazy" />
+      <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" loading="lazy" />
+      <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" loading="lazy" />
+      <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" loading="lazy" />
+      <img src="extra6.jpeg" alt="Extra Photo 6" class="side-photo" loading="lazy" />
+      <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" loading="lazy" />
+      <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" loading="lazy" />
     </div>
   </aside>
 
@@ -927,25 +755,24 @@
     <!-- Gallery Strip 01 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="extra2.jpeg" alt="Extra Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
-        <!-- Seamless loop duplicate -->
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
-        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" />
-        <img src="extra2.jpeg" alt="Extra Photo 2" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" />
-        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" />
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" loading="lazy" />
+        <img src="extra2.jpeg" alt="Extra Photo 2" class="gallery-photo" loading="lazy" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" loading="lazy" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" loading="lazy" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" loading="lazy" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" loading="lazy" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" loading="lazy" />
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="2.jpg" alt="Gallery Photo 2" class="gallery-photo" loading="lazy" />
+        <img src="extra2.jpeg" alt="Extra Photo 2" class="gallery-photo" loading="lazy" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" loading="lazy" />
+        <img src="4.jpg" alt="Gallery Photo 4" class="gallery-photo" loading="lazy" />
+        <img src="5.jpg" alt="Gallery Photo 5" class="gallery-photo" loading="lazy" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" loading="lazy" />
+        <img src="7.jpeg" alt="Gallery Photo 7" class="gallery-photo" loading="lazy" />
       </div>
     </div>
 
@@ -994,7 +821,6 @@
         </div>
       </div>
     </section>
-
     <!-- Experience Tabs -->
     <section id="experience">
       <div class="container reveal">
@@ -1017,6 +843,7 @@
                 src="seven.jpeg"
                 alt="Seven Notes Live Band Dubai"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["seven.jpeg","seven1.jpeg","seven2.jpeg","seven3.jpeg","seven4.jpeg","seven5.jpeg","seven6.jpeg","seven7.jpeg","seven8.jpeg","seven9.jpeg"]'
               />
               <h3 data-i18n="band1_t">Seven Notes Live Band Dubai</h3>
@@ -1028,6 +855,7 @@
                 src="ravi-and-the-clan.jpg"
                 alt="Rajiv Sebastian — Rajiv and the Clan"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["ravi-and-the-clan.jpg","rajiv1.jpeg","rajiv2.jpeg","rajiv3.jpeg","rajiv4.jpeg","rajiv5.jpeg","rajiv6.jpeg","rajiv7.jpeg","rajiv8.jpeg"]'
               />
               <h3 data-i18n="band2_t">Rajiv Sebastian — Rajiv and the Clan</h3>
@@ -1039,6 +867,7 @@
                 src="supestarnew.jpeg"
                 alt="Mahinda Silva with Superstars"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["supestarnew.jpeg","star1.jpeg","star2.jpeg","superstar.jpg"]'
               />
               <h3 data-i18n="band3_t">Mahinda Silva with Superstars</h3>
@@ -1046,7 +875,7 @@
               <p data-i18n="band3_d">Performed under renowned drummer Mahinda Silva, building mastery in rhythm, timing, and ensemble discipline.</p>
             </div>
             <div class="card">
-              <img src="saman.jpeg" alt="Saman and the Clan" class="card-photo" />
+              <img src="saman.jpeg" alt="Saman and the Clan" class="card-photo" loading="lazy" />
               <h3 data-i18n="band4_t">Saman and the Clan</h3>
               <span class="meta" data-i18n="band4_m">Bass Guitarist | ~1 Year</span>
               <p data-i18n="band4_d">Live performances and professional musical productions alongside acclaimed Sri Lankan vocalist Saman de Silva.</p>
@@ -1056,6 +885,7 @@
                 src="panadura2.jpeg"
                 alt="Panadura Yes"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["panadura2.jpeg","panadura1.jpeg","panadura.jpeg","panadura3.jpeg","panadura4.jpeg","panadura5.jpeg","panadura6.jpeg"]'
               />
               <h3 data-i18n="band5_t">Panadura Yes</h3>
@@ -1067,6 +897,7 @@
                 src="jordan.jpeg"
                 alt="Rhythm of the Universe — Jordan"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["jordan.jpeg","maliban.jpeg"]'
               />
               <h3 data-i18n="band6_t">Rhythm of the Universe — Jordan</h3>
@@ -1078,6 +909,7 @@
                 src="cloud9.jpeg"
                 alt="Cloud 9 Music Band"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["cloud9.jpeg","cloud1.jpeg","cloud2.jpeg","cloud3.jpeg"]'
               />
               <h3 data-i18n="band7_t">Cloud 9 Music Band</h3>
@@ -1085,7 +917,7 @@
               <p data-i18n="band7_d">Live performances and ensemble stage arrangements during 2009.</p>
             </div>
             <div class="card">
-              <img src="o2.jpeg" alt="O2 Music Band" class="card-photo" />
+              <img src="o2.jpeg" alt="O2 Music Band" class="card-photo" loading="lazy" />
               <h3 data-i18n="band8_t">O2 Music Band</h3>
               <span class="meta" data-i18n="band8_m">Live Band</span>
               <p data-i18n="band8_d">Live-band performances and contemporary stage repertoire.</p>
@@ -1095,6 +927,7 @@
                 src="reset1.jpeg"
                 alt="Reset Music Band"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["reset1.jpeg"]'
               />
               <h3 data-i18n="band9_t">Reset Music Band</h3>
@@ -1106,6 +939,7 @@
                 src="downtown.jpeg"
                 alt="Downtown Live Music Band UAE (Dubai)"
                 class="card-photo"
+                loading="lazy"
                 data-gallery='["downtown.jpeg","down1.jpeg","down2.jpeg","down3.jpeg","down4.jpeg"]'
               />
               <h3 data-i18n="band10_t">Downtown Live Music Band UAE (Dubai)</h3>
@@ -1118,7 +952,7 @@
         <div class="tab-panel" id="tab-tv">
           <div class="grid-3">
             <div class="card">
-              <img src="tnl-ridma.jpg" alt="TNL TV Dialog Ridma Rathriya" class="card-photo" />
+              <img src="tnl-ridma.jpg" alt="TNL TV Dialog Ridma Rathriya" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv1_t">TNL TV — Dialog Ridma Rathriya</h3>
               <span class="meta" data-i18n="tv1_m">Official Bass Guitarist | 2015 – 2020</span>
               <p data-i18n="tv1_d">Five years performing alongside leading Sri Lankan artists in major televised live music presentations.</p>
@@ -1128,13 +962,13 @@
               </div>
             </div>
             <div class="card">
-              <img src="swarnavahini.jpg" alt="Swarnavahini" class="card-photo" />
+              <img src="swarnavahini.jpg" alt="Swarnavahini" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv2_t">Swarnavahini</h3>
               <span class="meta" data-i18n="tv2_m">Hathdinnath Tharu & My Family | 2014 – 2020</span>
               <p data-i18n="tv2_d">Regular performing bass guitarist with the live bands of prime-time television music and entertainment programs.</p>
             </div>
             <div class="card">
-              <img src="rupavahini-thala.jpg" alt="Rupavahini Thala Bashana" class="card-photo" />
+              <img src="rupavahini-thala.jpg" alt="Rupavahini Thala Bashana" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv3_t">Rupavahini — Thala Bashana</h3>
               <span class="meta" data-i18n="tv3_m">Live Music Bass Guitar</span>
               <p data-i18n="tv3_d">Performed bass guitar with the live band of <em>Thala Bashana</em>, telecast on Rupavahini.</p>
@@ -1143,7 +977,7 @@
               </div>
             </div>
             <div class="card">
-              <img src="rupavahini2-thala.jpg" alt="Rupavahini Peo Rhythm Chat" class="card-photo" />
+              <img src="rupavahini2-thala.jpg" alt="Rupavahini Peo Rhythm Chat" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv4_t">Rupavahini — Peo Rhythm Chat</h3>
               <span class="meta" data-i18n="tv4_m">Rajiv and the Clan</span>
               <p data-i18n="tv4_d">Played bass guitar with Rajiv and the Clan, the famous Sri Lankan pop band of the 1970s, on Rupavahini's <em>Peo Rhythm Chat</em>.</p>
@@ -1152,7 +986,7 @@
               </div>
             </div>
             <div class="card">
-              <img src="tv1.jpg" alt="TV 1 Roba Eve" class="card-photo" />
+              <img src="tv1.jpg" alt="TV 1 Roba Eve" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv5_t">TV 1 — Roba Eve</h3>
               <span class="meta" data-i18n="tv5_m">Live Music Television Programme</span>
               <p data-i18n="tv5_d">Played bass guitar with the programme's live band on <em>Roba Eve</em>, telecast on TV 1.</p>
@@ -1161,7 +995,7 @@
               </div>
             </div>
             <div class="card">
-              <img src="yfm.jpg" alt="Y FM 92.1 Y Unplugged" class="card-photo" />
+              <img src="yfm.jpg" alt="Y FM 92.1 Y Unplugged" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv6_t">Y FM 92.1 — Y Unplugged</h3>
               <span class="meta" data-i18n="tv6_m">Live Radio Studio Session</span>
               <p data-i18n="tv6_d">Played bass guitar for a live music programme in the Y FM studio with fellow musicians.</p>
@@ -1170,13 +1004,13 @@
               </div>
             </div>
             <div class="card">
-              <img src="sirasa.jpg" alt="Sirasa TV" class="card-photo" />
+              <img src="sirasa.jpg" alt="Sirasa TV" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv7_t">Sirasa TV</h3>
               <span class="meta" data-i18n="tv7_m">Live Morning Programmes</span>
               <p data-i18n="tv7_d">Participated in multiple live morning programmes and televised musical segments alongside established artists and production teams.</p>
             </div>
             <div class="card">
-              <img src="tvderana.jpg" alt="TV Derana Malbara Derana" class="card-photo" />
+              <img src="tvderana.jpg" alt="TV Derana Malbara Derana" class="card-photo" loading="lazy" />
               <h3 data-i18n="tv8_t">TV Derana — Malbara Derana</h3>
               <span class="meta" data-i18n="tv8_m">Morning Music Programme</span>
               <p data-i18n="tv8_d">Played bass guitar live with the programme's band alongside guest artists on <em>Malbara Derana</em>.</p>
@@ -1194,8 +1028,8 @@
           <div class="grid-3">
             <div class="card">
               <div class="event-gallery" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
-                <img src="february1.jpeg" alt="4th of February (Pvt.) Limited — Production 1" class="card-photo event-photo" />
-                <img src="february2.jpeg" alt="4th of February (Pvt.) Limited — Production 2" class="card-photo event-photo" />
+                <img src="february1.jpeg" alt="4th of February (Pvt.) Limited — Production 1" class="card-photo event-photo" loading="lazy" />
+                <img src="february2.jpeg" alt="4th of February (Pvt.) Limited — Production 2" class="card-photo event-photo" loading="lazy" />
               </div>
               <h3 data-i18n="prod1_t">4th of February (Pvt.) Limited</h3>
               <span class="meta" data-i18n="prod1_m">Production Manager & Music Freelancer | Sep 2016 – May 2021</span>
@@ -1207,12 +1041,12 @@
             </div>
             <div class="card">
               <div class="event-gallery">
-                <img src="event1.jpeg" alt="Music Event Organizer Dubai — Event 1" class="card-photo event-photo" />
-                <img src="event2.jpeg" alt="Music Event Organizer Dubai — Event 2" class="card-photo event-photo" />
-                <img src="event3.jpeg" alt="Music Event Organizer Dubai — Event 3" class="card-photo event-photo" />
-                <img src="event4.jpeg" alt="Music Event Organizer Dubai — Event 4" class="card-photo event-photo" />
-                <img src="event5.jpeg" alt="Music Event Organizer Dubai — Event 5" class="card-photo event-photo" />
-                <img src="event6.jpeg" alt="Music Event Organizer Dubai — Event 6" class="card-photo event-photo" />
+                <img src="event1.jpeg" alt="Music Event Organizer Dubai — Event 1" class="card-photo event-photo" loading="lazy" />
+                <img src="event2.jpeg" alt="Music Event Organizer Dubai — Event 2" class="card-photo event-photo" loading="lazy" />
+                <img src="event3.jpeg" alt="Music Event Organizer Dubai — Event 3" class="card-photo event-photo" loading="lazy" />
+                <img src="event4.jpeg" alt="Music Event Organizer Dubai — Event 4" class="card-photo event-photo" loading="lazy" />
+                <img src="event5.jpeg" alt="Music Event Organizer Dubai — Event 5" class="card-photo event-photo" loading="lazy" />
+                <img src="event6.jpeg" alt="Music Event Organizer Dubai — Event 6" class="card-photo event-photo" loading="lazy" />
               </div>
               <h3 data-i18n="prod2_t">Music Event Organizer — Dubai, UAE</h3>
               <span class="meta" data-i18n="prod2_m">Live Entertainment & Operations</span>
@@ -1223,7 +1057,7 @@
               </ul>
             </div>
             <div class="card">
-              <img src="orchestra.jpeg" alt="Orchestra Performance — Bass Guitarist" class="card-photo" />
+              <img src="orchestra.jpeg" alt="Orchestra Performance — Bass Guitarist" class="card-photo" loading="lazy" />
               <h3 data-i18n="prod3_t">A Proud Musical Moment — Orchestra</h3>
               <span class="meta" data-i18n="prod3_m">Bass Guitarist | Special Milestone</span>
               <p data-i18n="prod3_d">
@@ -1237,24 +1071,28 @@
                   src="live.jpeg"
                   alt="Live Musician — Sri Lankan 70s Legends Concerts & Events"
                   class="card-photo event-photo"
+                  loading="lazy"
                   data-gallery='["live.jpeg","live1.jpeg","live2.jpeg","live3.jpeg"]'
                 />
                 <img
                   src="live1.jpeg"
                   alt="Live Musician — Sri Lankan 70s Legends Concerts & Events 1"
                   class="card-photo event-photo"
+                  loading="lazy"
                   data-gallery='["live1.jpeg","live2.jpeg","live3.jpeg","live.jpeg"]'
                 />
                 <img
                   src="live2.jpeg"
                   alt="Live Musician — Sri Lankan 70s Legends Concerts & Events 2"
                   class="card-photo event-photo"
+                  loading="lazy"
                   data-gallery='["live2.jpeg","live3.jpeg","live.jpeg","live1.jpeg"]'
                 />
                 <img
                   src="live3.jpeg"
                   alt="Live Musician — Sri Lankan 70s Legends Concerts & Events 3"
                   class="card-photo event-photo"
+                  loading="lazy"
                   data-gallery='["live3.jpeg","live.jpeg","live1.jpeg","live2.jpeg"]'
                 />
               </div>
@@ -1280,24 +1118,24 @@
         </div>
       </div>
     </section>
+
     <!-- Gallery Strip 02 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="extra3.jpeg" alt="Extra Photo 3" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="extra5.jpeg" alt="Extra Photo 5" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
-        <!-- Seamless loop duplicate -->
-        <img src="extra3.jpeg" alt="Extra Photo 3" class="gallery-photo" />
-        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" />
-        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
-        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" />
-        <img src="extra5.jpeg" alt="Extra Photo 5" class="gallery-photo" />
-        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" />
-        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" />
+        <img src="extra3.jpeg" alt="Extra Photo 3" class="gallery-photo" loading="lazy" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" loading="lazy" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" loading="lazy" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" loading="lazy" />
+        <img src="extra5.jpeg" alt="Extra Photo 5" class="gallery-photo" loading="lazy" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" loading="lazy" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" loading="lazy" />
+        <img src="extra3.jpeg" alt="Extra Photo 3" class="gallery-photo" loading="lazy" />
+        <img src="8.jpeg" alt="Gallery Photo 8" class="gallery-photo" loading="lazy" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" loading="lazy" />
+        <img src="9.jpeg" alt="Gallery Photo 9" class="gallery-photo" loading="lazy" />
+        <img src="extra5.jpeg" alt="Extra Photo 5" class="gallery-photo" loading="lazy" />
+        <img src="10.jpeg" alt="Gallery Photo 10" class="gallery-photo" loading="lazy" />
+        <img src="11.jpeg" alt="Gallery Photo 11" class="gallery-photo" loading="lazy" />
       </div>
     </div>
 
@@ -1312,7 +1150,7 @@
 
         <div class="grid-3">
           <div class="card">
-            <img src="matakada.jpg" alt="Mathakada — Original Song 01" class="card-photo" />
+            <img src="matakada.jpg" alt="Mathakada — Original Song 01" class="card-photo" loading="lazy" />
             <h3 data-i18n="song1_t">Mathakada</h3>
             <span class="meta" data-i18n="song1_m">Original Song 01</span>
             <p data-i18n="song1_d">Music, Melody & Vocals by Niluk Uswaththa.</p>
@@ -1322,7 +1160,7 @@
             </div>
           </div>
           <div class="card">
-            <img src="malaksee.jpg" alt="Malak Se Oba — Original Song 02" class="card-photo" />
+            <img src="malaksee.jpg" alt="Malak Se Oba — Original Song 02" class="card-photo" loading="lazy" />
             <h3 data-i18n="song2_t">Malak Se Oba</h3>
             <span class="meta" data-i18n="song2_m">Original Song 02</span>
             <p data-i18n="song2_d">Lyrics, Music, Melody & Vocals by Niluk Uswaththa.</p>
@@ -1354,18 +1192,21 @@
                 src="Europe1.jpeg"
                 alt="Europe Performances — Tour 1"
                 class="card-photo event-photo"
+                loading="lazy"
                 data-gallery='["Europe1.jpeg","Europe2.jpeg","Europe3.jpeg"]'
               />
               <img
                 src="Europe2.jpeg"
                 alt="Europe Performances — Tour 2"
                 class="card-photo event-photo"
+                loading="lazy"
                 data-gallery='["Europe2.jpeg","Europe3.jpeg","Europe1.jpeg"]'
               />
               <img
                 src="Europe3.jpeg"
                 alt="Europe Performances — Tour 3"
                 class="card-photo event-photo"
+                loading="lazy"
                 data-gallery='["Europe3.jpeg","Europe1.jpeg","Europe2.jpeg"]'
               />
             </div>
@@ -1385,18 +1226,21 @@
                 src="dubai1.jpeg"
                 alt="Middle East Performances — Dubai 1"
                 class="card-photo event-photo"
+                loading="lazy"
                 data-gallery='["dubai1.jpeg","dubai2.jpeg","dubai3.jpeg"]'
               />
               <img
                 src="dubai2.jpeg"
                 alt="Middle East Performances — Dubai 2"
                 class="card-photo event-photo"
+                loading="lazy"
                 data-gallery='["dubai2.jpeg","dubai3.jpeg","dubai1.jpeg"]'
               />
               <img
                 src="dubai3.jpeg"
                 alt="Middle East Performances — Dubai 3"
                 class="card-photo event-photo"
+                loading="lazy"
                 data-gallery='["dubai3.jpeg","dubai1.jpeg","dubai2.jpeg"]'
               />
             </div>
@@ -1416,22 +1260,20 @@
     <!-- Gallery Strip 03 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="extra6.jpeg" alt="Extra Photo 6" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
-        <img src="extra8.jpeg" alt="Extra Photo 8" class="gallery-photo" />
-        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
-        <!-- Seamless loop duplicate -->
-        <img src="extra6.jpeg" alt="Extra Photo 6" class="gallery-photo" />
-        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" />
-        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
-        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" />
-        <img src="extra8.jpeg" alt="Extra Photo 8" class="gallery-photo" />
-        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
+        <img src="extra6.jpeg" alt="Extra Photo 6" class="gallery-photo" loading="lazy" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" loading="lazy" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" loading="lazy" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" loading="lazy" />
+        <img src="extra8.jpeg" alt="Extra Photo 8" class="gallery-photo" loading="lazy" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" loading="lazy" />
+        <img src="extra6.jpeg" alt="Extra Photo 6" class="gallery-photo" loading="lazy" />
+        <img src="12.jpeg" alt="Gallery Photo 12" class="gallery-photo" loading="lazy" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" loading="lazy" />
+        <img src="13.jpeg" alt="Gallery Photo 13" class="gallery-photo" loading="lazy" />
+        <img src="extra8.jpeg" alt="Extra Photo 8" class="gallery-photo" loading="lazy" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" loading="lazy" />
       </div>
     </div>
-
     <!-- Press & Media -->
     <section id="press">
       <div class="container reveal">
@@ -1538,19 +1380,18 @@
     <!-- Gallery Strip 04 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
-        <!-- Seamless loop duplicate -->
-        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
-        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" />
-        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
-        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" />
-        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" />
-        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" />
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" loading="lazy" />
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" loading="lazy" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" loading="lazy" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" loading="lazy" />
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" loading="lazy" />
+        <img src="1.jpg" alt="Gallery Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" loading="lazy" />
+        <img src="3.jpg" alt="Gallery Photo 3" class="gallery-photo" loading="lazy" />
+        <img src="extra1.jpeg" alt="Extra Photo 1" class="gallery-photo" loading="lazy" />
+        <img src="6.jpg" alt="Gallery Photo 6" class="gallery-photo" loading="lazy" />
       </div>
     </div>
 
@@ -1564,13 +1405,13 @@
 
         <div class="grid-2">
           <div class="card">
-            <img src="kumaran.jpeg" alt="Kala Vibhushan Golden Award 2025" class="card-photo" />
+            <img src="kumaran.jpeg" alt="Kala Vibhushan Golden Award 2025" class="card-photo" loading="lazy" />
             <h3 data-i18n="award1_title">Kala Vibhushan Golden Award 2025</h3>
             <span class="meta" data-i18n="award1_meta">National Recognition</span>
             <p data-i18n="award1_desc">Honored for over two decades of dedication, artistry, and contribution to Sri Lankan and international music.</p>
           </div>
           <div class="card">
-            <img src="id.jpeg" alt="Sri Lankan Government–Issued Artist ID" class="card-photo" />
+            <img src="id.jpeg" alt="Sri Lankan Government–Issued Artist ID" class="card-photo" loading="lazy" />
             <h3 data-i18n="award2_title">Sri Lankan Government–Issued Artist ID</h3>
             <span class="meta" data-i18n="award2_meta">Official Performing Arts Credential</span>
             <p data-i18n="award2_desc">Holder of an official Artist ID issued by the Government of Sri Lanka recognizing his professional standing in the performing arts.</p>
@@ -1582,25 +1423,24 @@
     <!-- Gallery Strip 05 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
-        <img src="p1.jpeg" alt="Gallery Photo P1" class="gallery-photo" />
-        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
-        <img src="p2.jpeg" alt="Gallery Photo P2" class="gallery-photo" />
-        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
-        <img src="p3.jpeg" alt="Gallery Photo P3" class="gallery-photo" />
-        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
-        <img src="p4.jpeg" alt="Gallery Photo P4" class="gallery-photo" />
-        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
-        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
-        <!-- Seamless loop duplicate -->
-        <img src="p1.jpeg" alt="Gallery Photo P1" class="gallery-photo" />
-        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
-        <img src="p2.jpeg" alt="Gallery Photo P2" class="gallery-photo" />
-        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
-        <img src="p3.jpeg" alt="Gallery Photo P3" class="gallery-photo" />
-        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
-        <img src="p4.jpeg" alt="Gallery Photo P4" class="gallery-photo" />
-        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
-        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
+        <img src="p1.jpeg" alt="Gallery Photo P1" class="gallery-photo" loading="lazy" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" loading="lazy" />
+        <img src="p2.jpeg" alt="Gallery Photo P2" class="gallery-photo" loading="lazy" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" loading="lazy" />
+        <img src="p3.jpeg" alt="Gallery Photo P3" class="gallery-photo" loading="lazy" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" loading="lazy" />
+        <img src="p4.jpeg" alt="Gallery Photo P4" class="gallery-photo" loading="lazy" />
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" loading="lazy" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" loading="lazy" />
+        <img src="p1.jpeg" alt="Gallery Photo P1" class="gallery-photo" loading="lazy" />
+        <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" loading="lazy" />
+        <img src="p2.jpeg" alt="Gallery Photo P2" class="gallery-photo" loading="lazy" />
+        <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" loading="lazy" />
+        <img src="p3.jpeg" alt="Gallery Photo P3" class="gallery-photo" loading="lazy" />
+        <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" loading="lazy" />
+        <img src="p4.jpeg" alt="Gallery Photo P4" class="gallery-photo" loading="lazy" />
+        <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" loading="lazy" />
+        <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" loading="lazy" />
       </div>
     </div>
 
@@ -1645,6 +1485,13 @@
                 <span data-i18n="val_base">Dubai, United Arab Emirates</span>
               </div>
             </div>
+
+            <div class="hero-actions" style="margin-top:1rem; margin-bottom:0.2rem;">
+              <button type="button" class="btn btn-outline" id="copyEmailBtn">Copy Email</button>
+              <a class="btn btn-primary" id="waDubaiBtn" href="https://wa.me/971506890280" target="_blank" rel="noopener">WhatsApp Dubai</a>
+              <a class="btn btn-outline" id="waLkBtn" href="https://wa.me/94779749339" target="_blank" rel="noopener">WhatsApp Sri Lanka</a>
+            </div>
+            <div class="form-status" id="actionStatus"></div>
 
             <div class="social-row">
               <a class="social-pill" href="https://www.facebook.com/share/1AAgJNfhY2/" target="_blank" rel="noopener">
@@ -2395,6 +2242,45 @@
       window.location.href = `mailto:nilukmusic@gmail.com?subject=${subject}&body=${body}`;
       formStatus.textContent = "Opening your email client to send the inquiry to nilukmusic@gmail.com...";
     });
+
+    // Copy Email + Dynamic WhatsApp Inquiry Links
+    const copyEmailBtn = document.getElementById("copyEmailBtn");
+    const actionStatus = document.getElementById("actionStatus");
+    const waDubaiBtn = document.getElementById("waDubaiBtn");
+    const waLkBtn = document.getElementById("waLkBtn");
+
+    function updateWhatsAppLinks() {
+      const name = document.getElementById("name")?.value.trim() || "";
+      const eventType = document.getElementById("eventType")?.value || "Booking Inquiry";
+      const message = document.getElementById("message")?.value.trim() || "";
+
+      const text = encodeURIComponent(
+        `Hello Niluk, booking inquiry (${eventType})` +
+        (name ? ` from ${name}` : "") +
+        (message ? `:\n${message}` : ".")
+      );
+
+      if (waDubaiBtn) waDubaiBtn.href = `https://wa.me/971506890280?text=${text}`;
+      if (waLkBtn) waLkBtn.href = `https://wa.me/94779749339?text=${text}`;
+    }
+
+    ["name", "eventType", "message"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("input", updateWhatsAppLinks);
+    });
+    updateWhatsAppLinks();
+
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener("click", async () => {
+        const email = "nilukmusic@gmail.com";
+        try {
+          await navigator.clipboard.writeText(email);
+          if (actionStatus) actionStatus.textContent = `Copied: ${email}`;
+        } catch (_) {
+          if (actionStatus) actionStatus.textContent = `Email: ${email}`;
+        }
+      });
+    }
 
     // Lightbox with per-card gallery support + finger swipe
     const lightbox = document.getElementById("lightbox");
