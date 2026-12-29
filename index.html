@@ -411,6 +411,11 @@
       transform: translateY(-3px);
     }
 
+    .card-photo-wrap {
+      position: relative;
+      margin-bottom: 1rem;
+    }
+
     .card-photo {
       width: 100%;
       aspect-ratio: 16 / 10;
@@ -422,6 +427,24 @@
       border: 1px solid var(--border);
       background: var(--surface-2);
       cursor: pointer;
+    }
+
+    .card-photo-wrap .card-photo {
+      margin-bottom: 0;
+    }
+
+    .gallery-badge {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(11, 11, 13, 0.84);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 999px;
+      padding: 0.22rem 0.65rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      pointer-events: none;
     }
 
     .event-gallery {
@@ -655,6 +678,8 @@
       flex-direction: column;
       align-items: center;
       gap: 0.75rem;
+      touch-action: pan-y;
+      user-select: none;
     }
 
     .lightbox-inner img {
@@ -665,12 +690,35 @@
       border: 1px solid rgba(212, 175, 55, 0.45);
       box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75);
       background: #0b0b0d;
+      -webkit-user-drag: none;
     }
 
     .lightbox-caption {
       color: var(--text);
       font-size: 0.92rem;
       text-align: center;
+    }
+
+    .lightbox-dots {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .lightbox-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.28);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .lightbox-dot.active {
+      background: var(--gold);
+      width: 20px;
     }
 
     .lightbox-close,
@@ -1225,6 +1273,26 @@
 
         <div class="grid-2" style="margin-top:1.5rem;">
           <div class="card">
+            <div class="event-gallery">
+              <img
+                src="Europe1.jpeg"
+                alt="Europe Performances — Tour 1"
+                class="card-photo event-photo"
+                data-gallery='["Europe1.jpeg","Europe2.jpeg","Europe3.jpeg"]'
+              />
+              <img
+                src="Europe2.jpeg"
+                alt="Europe Performances — Tour 2"
+                class="card-photo event-photo"
+                data-gallery='["Europe2.jpeg","Europe3.jpeg","Europe1.jpeg"]'
+              />
+              <img
+                src="Europe3.jpeg"
+                alt="Europe Performances — Tour 3"
+                class="card-photo event-photo"
+                data-gallery='["Europe3.jpeg","Europe1.jpeg","Europe2.jpeg"]'
+              />
+            </div>
             <h3 data-i18n="eu_title">Europe Performances</h3>
             <span class="meta" data-i18n="tour_meta">International Touring</span>
             <div class="chips">
@@ -1236,6 +1304,26 @@
             </div>
           </div>
           <div class="card">
+            <div class="event-gallery">
+              <img
+                src="dubai1.jpeg"
+                alt="Middle East Performances — Dubai 1"
+                class="card-photo event-photo"
+                data-gallery='["dubai1.jpeg","dubai2.jpeg","dubai3.jpeg"]'
+              />
+              <img
+                src="dubai2.jpeg"
+                alt="Middle East Performances — Dubai 2"
+                class="card-photo event-photo"
+                data-gallery='["dubai2.jpeg","dubai3.jpeg","dubai1.jpeg"]'
+              />
+              <img
+                src="dubai3.jpeg"
+                alt="Middle East Performances — Dubai 3"
+                class="card-photo event-photo"
+                data-gallery='["dubai3.jpeg","dubai1.jpeg","dubai2.jpeg"]'
+              />
+            </div>
             <h3 data-i18n="me_title">Middle East Performances</h3>
             <span class="meta" data-i18n="reg_meta">Regional Presence</span>
             <div class="chips">
@@ -1245,8 +1333,6 @@
               <span class="chip">Gulf Region</span>
             </div>
           </div>
-        </div>
-      </div>
     </section>
 
     <!-- Gallery Strip 03 -->
@@ -1370,6 +1456,7 @@
         </div>
       </div>
     </section>
+
     <!-- Gallery Strip 04 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
@@ -1536,9 +1623,10 @@
     <div class="lightbox-inner">
       <img id="lightboxImg" src="" alt="" />
       <div class="lightbox-caption" id="lightboxCaption"></div>
+      <div class="lightbox-dots" id="lightboxDots" aria-label="Gallery slides"></div>
     </div>
   </div>
-<script>
+  <script>
     const translations = {
       en: {
         nav_profile: "Profile",
@@ -1675,8 +1763,8 @@
         me_title: "Middle East Performances",
         reg_meta: "Regional Presence",
         press_tag: "Media & Newspaper Recognition",
-        press_title: "Featured in The Island",
-        press_desc: "Coverage of Niluk Uswaththa's career, Seven Notes Live Band Dubai, and international musical milestones.",
+        press_title: "Featured in The Island & Sunday Times",
+        press_desc: "Coverage of Niluk Uswaththa's career, Seven Notes Live Band Dubai, recording credits, and international musical milestones.",
         press_src: "The Island",
         press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
         press1_d: "Coverage of the 70s Pop Hits & Baila extravaganza celebrating Sri Lankan music in Dubai.",
@@ -1686,6 +1774,21 @@
         press3_d: "Spotlight on Niluk Uswaththa and Seven Notes Live Band Dubai's active live performance schedule.",
         press4_t: "04 — Christmas & New Year Wishes",
         press4_d: "Seasonal media feature highlighting artists and entertainers celebrating the festive season.",
+        press5_t: "05 — Success for Seven Notes in Dubai",
+        press5_d: "Read the full article — Success for Seven Notes in Dubai.",
+        press6_t: "06 — Back Home … For a Special Occasion",
+        press6_m: "The Island | 26 May 2026",
+        press6_d: "The article features Niluk Uswaththa of Seven Notes and discusses his return to Sri Lanka, his musical activities in Dubai, and the development of the Dubai entertainment scene.",
+        press7_t: "07 — Dubai Scene … Opening Up",
+        press7_d: "Read the full article — Dubai scene … opening up.",
+        press8_t: "08 — First International Tour for Seven Notes",
+        press8_d: "Music has taken me through many memorable journeys, collaborations and live performances. My work with Rajiv Sebastian, together with Seven Notes Live Band Dubai, has been another important chapter in that journey. From the 70’s Pop Hits & Baila extravaganza to the upcoming “Memories of Milton – Live in Concert”, it has been a privilege to be part of projects that celebrate and keep Sri Lankan music alive in Dubai. ❤🎶",
+        press9_t: "09 — Baila Time in Colombo — Rajiv and the Clan",
+        press9_m: "The Sunday Times",
+        press9_d: "Feature covering Rajiv and the Clan celebrating 30 years in showbiz.",
+        press10_t: "10 — Ape Dadda — Mariazelle Goonetilleke",
+        press10_m: "The Sunday Times | Recording Credits",
+        press10_d: "Beyond live television, U.D. Niluk Ranga Kumara has played bass guitar on original song recordings, including “Ape Dadda” by Mariazelle Goonetilleke and “Haal Massa (Viyole Viyole)” by Yohani, with music by Rajiv Sebastian. “Ape Dadda”, with bass guitar backed by Niluk Uswaththa, was featured in the Sunday Times newspaper.",
         awards_tag: "Awards & Official Credentials",
         awards_title: "Recognized Contribution to Music",
         award1_title: "Kala Vibhushan Golden Award 2025",
@@ -1854,8 +1957,8 @@
         me_title: "මැදපෙරදිග ප්‍රසංග",
         reg_meta: "කලාපීය පැවැත්ම",
         press_tag: "මාධ්‍ය සහ පුවත්පත් ඇගයීම්",
-        press_title: "The Island පුවත්පතේ පළ වූ ලිපි",
-        press_desc: "නිලුක් උස්වත්ත, Seven Notes Live Band Dubai සහ ජාත්‍යන්තර සංගීත සන්ධිස්ථාන පිළිබඳ වාර්තා.",
+        press_title: "The Island සහ Sunday Times පුවත්පත්වල ලිපි",
+        press_desc: "නිලුක් උස්වත්ත, Seven Notes Live Band Dubai, පටිගත කිරීම් සහ ජාත්‍යන්තර සංගීත සන්ධිස්ථාන පිළිබඳ වාර්තා.",
         press_src: "The Island",
         press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
         press1_d: "ඩුබායි හි ශ්‍රී ලාංකික පොප් සහ බයිලා ප්‍රසංගය පිළිබඳ වාර්තාව.",
@@ -1865,6 +1968,21 @@
         press3_d: "ඩුබායි හි සජීවී ප්‍රසංග කාලසටහන පිළිබඳ අවධානය.",
         press4_t: "04 — Christmas & New Year Wishes",
         press4_d: "උත්සව සමය වෙනුවෙන් කලාකරුවන් ඇගයූ මාධ්‍ය විශේෂාංගය.",
+        press5_t: "05 — Success for Seven Notes in Dubai",
+        press5_d: "ඩුබායි හි Seven Notes ලැබූ සාර්ථකත්වය පිළිබඳ සම්පූර්ණ ලිපිය.",
+        press6_t: "06 — Back Home … For a Special Occasion",
+        press6_m: "The Island | 26 May 2026",
+        press6_d: "Seven Notes හි නිලුක් උස්වත්තගේ ශ්‍රී ලංකා ආගමනය, ඩුබායි සංගීත කටයුතු සහ විනෝදාස්වාද ක්ෂේත්‍රයේ වර්ධනය ගැන ලිපිය.",
+        press7_t: "07 — Dubai Scene … Opening Up",
+        press7_d: "ඩුබායි සංගීත ක්ෂේත්‍රය පිළිබඳ සම්පූර්ණ ලිපිය.",
+        press8_t: "08 — First International Tour for Seven Notes",
+        press8_d: "Rajiv Sebastian සහ Seven Notes Live Band Dubai සමඟ සිදු වූ ජාත්‍යන්තර සංගීත සංචාර සහ මතකයන්.",
+        press9_t: "09 — Baila Time in Colombo — Rajiv and the Clan",
+        press9_m: "The Sunday Times",
+        press9_d: "Rajiv and the Clan වසර 30ක් සැමරූ විශේෂාංග ලිපිය.",
+        press10_t: "10 — Ape Dadda — Mariazelle Goonetilleke",
+        press10_m: "The Sunday Times | Recording Credits",
+        press10_d: "මරියසෙල් ගුණතිලකගේ “අපේ දද්දා” සහ යොහානිගේ “හාල් මැස්සා” ඇතුළු ගීත සඳහා නිලුක් උස්වත්තගේ බේස් ගිටාර් දායකත්වය.",
         awards_tag: "සම්මාන සහ නිල අක්තපත්‍ර",
         awards_title: "සංගීතයට කළ සේවය ඇගයීම",
         award1_title: "කලා විභූෂණ රන් සම්මානය 2025",
@@ -2033,7 +2151,7 @@
         me_title: "عروض الشرق الأوسط",
         reg_meta: "حضور إقليمي",
         press_tag: "الصحافة والتقدير الإعلامي",
-        press_title: "تغطية صحيفة The Island",
+        press_title: "تغطية The Island وSunday Times",
         press_desc: "تغطية لمسيرة نيلوك أوسواتا وفرقة Seven Notes Live Band Dubai.",
         press_src: "The Island",
         press1_t: "01 — Rajiv Sebastian: Pop & Baila Extravaganza",
@@ -2044,6 +2162,21 @@
         press3_d: "تسليط الضوء على جدول العروض المباشرة في دبي.",
         press4_t: "04 — Christmas & New Year Wishes",
         press4_d: "إضاءة إعلامية موسمية على الفنانين.",
+        press5_t: "05 — Success for Seven Notes in Dubai",
+        press5_d: "المقال الكامل حول نجاح Seven Notes في دبي.",
+        press6_t: "06 — Back Home … For a Special Occasion",
+        press6_m: "The Island | 26 May 2026",
+        press6_d: "مقال حول عودة نيلوك أوسواتا إلى سريلانكا وأنشطته الموسيقية في دبي.",
+        press7_t: "07 — Dubai Scene … Opening Up",
+        press7_d: "المقال الكامل حول المشهد الموسيقي في دبي.",
+        press8_t: "08 — First International Tour for Seven Notes",
+        press8_d: "رحلات وتعاونات وعروض حية مع Rajiv Sebastian وSeven Notes Live Band Dubai.",
+        press9_t: "09 — Baila Time in Colombo — Rajiv and the Clan",
+        press9_m: "The Sunday Times",
+        press9_d: "تغطية احتفال Rajiv and the Clan بمرور 30 عامًا في الفن.",
+        press10_t: "10 — Ape Dadda — Mariazelle Goonetilleke",
+        press10_m: "The Sunday Times | Recording Credits",
+        press10_d: "عزف الباس لنيلوك أوسواتا في تسجيلات “Ape Dadda” و“Haal Massa (Viyole Viyole)”.",
         awards_tag: "الجوائز والاعتمادات الرسمية",
         awards_title: "تقدير الإسهام في الموسيقى",
         award1_title: "جائزة كالا فيبهوشان الذهبية 2025",
@@ -2134,10 +2267,12 @@
       formStatus.textContent = "Opening your email client to send the inquiry to nilukmusic@gmail.com...";
     });
 
-    // Lightbox with per-card gallery support
+    // Lightbox with per-card gallery support + finger swipe
     const lightbox = document.getElementById("lightbox");
+    const lightboxInner = lightbox.querySelector(".lightbox-inner");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxDots = document.getElementById("lightboxDots");
     const lightboxClose = document.getElementById("lightboxClose");
     const lightboxPrev = document.getElementById("lightboxPrev");
     const lightboxNext = document.getElementById("lightboxNext");
@@ -2146,16 +2281,37 @@
     let currentIndex = 0;
     let currentBaseAlt = "";
 
+    function renderDots() {
+      if (!lightboxDots) return;
+      lightboxDots.innerHTML = "";
+      if (currentGallery.length <= 1) return;
+      currentGallery.forEach((_, idx) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "lightbox-dot" + (idx === currentIndex ? " active" : "");
+        dot.setAttribute("aria-label", `Photo ${idx + 1}`);
+        dot.addEventListener("click", () => {
+          currentIndex = idx;
+          renderLightbox();
+        });
+        lightboxDots.appendChild(dot);
+      });
+    }
+
     function renderLightbox() {
       const src = currentGallery[currentIndex] || "";
+      lightboxImg.style.transition = "none";
+      lightboxImg.style.transform = "translateX(0px)";
+      lightboxImg.style.opacity = "1";
       lightboxImg.src = src;
       lightboxImg.alt = currentBaseAlt;
       lightboxCaption.textContent =
         currentGallery.length > 1
-          ? `${currentBaseAlt} (${currentIndex + 1} / ${currentGallery.length})`
+          ? `${currentBaseAlt} (${currentIndex + 1} / ${currentGallery.length}) — Swipe or use arrows`
           : currentBaseAlt;
       lightboxPrev.style.display = currentGallery.length > 1 ? "grid" : "none";
       lightboxNext.style.display = currentGallery.length > 1 ? "grid" : "none";
+      renderDots();
     }
 
     function openLightbox(gallery, index, alt) {
@@ -2169,11 +2325,29 @@
     function closeLightbox() {
       lightbox.classList.remove("open");
       lightboxImg.src = "";
+      if (lightboxDots) lightboxDots.innerHTML = "";
     }
 
     document.querySelectorAll(".card-photo, .gallery-photo").forEach((img) => {
+      const rawGallery = img.getAttribute("data-gallery");
+      if (rawGallery && img.classList.contains("card-photo") && !img.classList.contains("event-photo")) {
+        try {
+          const parsed = JSON.parse(rawGallery);
+          if (Array.isArray(parsed) && parsed.length > 1) {
+            const wrap = document.createElement("div");
+            wrap.className = "card-photo-wrap";
+            img.parentNode.insertBefore(wrap, img);
+            wrap.appendChild(img);
+
+            const badge = document.createElement("span");
+            badge.className = "gallery-badge";
+            badge.textContent = `${parsed.length} photos`;
+            wrap.appendChild(badge);
+          }
+        } catch (_) {}
+      }
+
       img.addEventListener("click", () => {
-        const rawGallery = img.getAttribute("data-gallery");
         const alt = img.getAttribute("alt") || "Photo";
         if (rawGallery) {
           try {
@@ -2190,36 +2364,72 @@
       });
     });
 
-    lightboxPrev.addEventListener("click", () => {
-      if (currentGallery.length > 1) {
-        currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
-        renderLightbox();
-      }
-    });
-
-    lightboxNext.addEventListener("click", () => {
+    function showNext() {
       if (currentGallery.length > 1) {
         currentIndex = (currentIndex + 1) % currentGallery.length;
         renderLightbox();
       }
-    });
+    }
 
+    function showPrev() {
+      if (currentGallery.length > 1) {
+        currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+        renderLightbox();
+      }
+    }
+
+    lightboxPrev.addEventListener("click", showPrev);
+    lightboxNext.addEventListener("click", showNext);
     lightboxClose.addEventListener("click", closeLightbox);
     lightbox.addEventListener("click", (e) => {
       if (e.target === lightbox) closeLightbox();
     });
 
+    // Finger / Pointer Swipe inside Lightbox
+    let swipeStartX = 0;
+    let swipeDeltaX = 0;
+    let isSwiping = false;
+
+    lightboxInner.addEventListener("pointerdown", (e) => {
+      if (currentGallery.length <= 1) return;
+      if (e.target.closest("button")) return;
+      isSwiping = true;
+      swipeStartX = e.clientX;
+      swipeDeltaX = 0;
+      lightboxImg.style.transition = "none";
+      lightboxInner.setPointerCapture(e.pointerId);
+    });
+
+    lightboxInner.addEventListener("pointermove", (e) => {
+      if (!isSwiping) return;
+      swipeDeltaX = e.clientX - swipeStartX;
+      lightboxImg.style.transform = `translateX(${swipeDeltaX}px)`;
+      lightboxImg.style.opacity = String(Math.max(0.45, 1 - Math.abs(swipeDeltaX) / 360));
+    });
+
+    function finishSwipe() {
+      if (!isSwiping) return;
+      isSwiping = false;
+      lightboxImg.style.transition = "transform 0.22s ease, opacity 0.22s ease";
+      if (swipeDeltaX < -55) {
+        showNext();
+      } else if (swipeDeltaX > 55) {
+        showPrev();
+      } else {
+        lightboxImg.style.transform = "translateX(0px)";
+        lightboxImg.style.opacity = "1";
+      }
+      swipeDeltaX = 0;
+    }
+
+    lightboxInner.addEventListener("pointerup", finishSwipe);
+    lightboxInner.addEventListener("pointercancel", finishSwipe);
+
     document.addEventListener("keydown", (e) => {
       if (!lightbox.classList.contains("open")) return;
       if (e.key === "Escape") closeLightbox();
-      if (e.key === "ArrowLeft" && currentGallery.length > 1) {
-        currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
-        renderLightbox();
-      }
-      if (e.key === "ArrowRight" && currentGallery.length > 1) {
-        currentIndex = (currentIndex + 1) % currentGallery.length;
-        renderLightbox();
-      }
+      if (e.key === "ArrowLeft" && currentGallery.length > 1) showPrev();
+      if (e.key === "ArrowRight" && currentGallery.length > 1) showNext();
     });
 
     // Reveal on Scroll
