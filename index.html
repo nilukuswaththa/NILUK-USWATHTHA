@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="JEH2JVOEA-Nls1bk1eFFzx_-Bgk5zRjkcUKCgFRfIl4" />
+  <meta name="description" content="Niluk Uswaththa — Bass guitarist, vocalist, composer, and live performer based in Dubai. Official EPK, Seven Notes Live Band Dubai, TV credits, press, and bookings." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nilukuswaththa.github.io/" />
+  <meta property="og:site_name" content="Niluk Uswaththa" />
+  <meta property="og:title" content="Niluk Uswaththa — Official Artist Profile &amp; EPK" />
+  <meta property="og:description" content="24+ years of live concerts, TV music productions, studio bass recording, and international stages." />
+  <meta property="og:image" content="https://nilukuswaththa.github.io/niluk-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://nilukuswaththa.github.io/niluk-portrait.jpg" />
   <title>Niluk Uswaththa — Official Artist Profile & EPK</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -590,15 +599,29 @@
     .social-row { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1rem; }
 
     .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
       padding: 0.55rem 0.95rem;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface-2);
       font-size: 0.86rem;
       font-weight: 600;
+      transition: 0.2s ease;
     }
 
-    .social-pill:hover { border-color: var(--gold); color: var(--gold); }
+    .social-pill svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .social-pill:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-1px);
+    }
 
     .form-grid { display: grid; gap: 0.9rem; }
 
@@ -778,8 +801,10 @@
   <!-- Left & Right Side Photo Strips (Desktop) -->
   <aside class="side-strips left" aria-label="Gallery left">
     <div class="side-track">
+      <img src="p1.jpeg" alt="Gallery Photo P1" class="side-photo" />
       <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
       <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" />
+      <img src="p3.jpeg" alt="Gallery Photo P3" class="side-photo" />
       <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
       <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" />
       <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
@@ -787,8 +812,10 @@
       <img src="4.jpg" alt="Gallery Photo 4" class="side-photo" />
       <img src="extra7.jpeg" alt="Extra Photo 7" class="side-photo" />
       <!-- Seamless loop duplicate -->
+      <img src="p1.jpeg" alt="Gallery Photo P1" class="side-photo" />
       <img src="1.jpg" alt="Gallery Photo 1" class="side-photo" />
       <img src="extra1.jpeg" alt="Extra Photo 1" class="side-photo" />
+      <img src="p3.jpeg" alt="Gallery Photo P3" class="side-photo" />
       <img src="2.jpg" alt="Gallery Photo 2" class="side-photo" />
       <img src="extra3.jpeg" alt="Extra Photo 3" class="side-photo" />
       <img src="3.jpg" alt="Gallery Photo 3" class="side-photo" />
@@ -800,8 +827,10 @@
 
   <aside class="side-strips right" aria-label="Gallery right">
     <div class="side-track">
+      <img src="p2.jpeg" alt="Gallery Photo P2" class="side-photo" />
       <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
       <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" />
+      <img src="p4.jpeg" alt="Gallery Photo P4" class="side-photo" />
       <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
       <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" />
       <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
@@ -809,8 +838,10 @@
       <img src="8.jpeg" alt="Gallery Photo 8" class="side-photo" />
       <img src="extra8.jpeg" alt="Extra Photo 8" class="side-photo" />
       <!-- Seamless loop duplicate -->
+      <img src="p2.jpeg" alt="Gallery Photo P2" class="side-photo" />
       <img src="5.jpg" alt="Gallery Photo 5" class="side-photo" />
       <img src="extra2.jpeg" alt="Extra Photo 2" class="side-photo" />
+      <img src="p4.jpeg" alt="Gallery Photo P4" class="side-photo" />
       <img src="6.jpg" alt="Gallery Photo 6" class="side-photo" />
       <img src="extra4.jpeg" alt="Extra Photo 4" class="side-photo" />
       <img src="7.jpeg" alt="Gallery Photo 7" class="side-photo" />
@@ -1245,10 +1276,10 @@
                 <span class="chip">Concert Productions</span>
               </div>
             </div>
+          </div>
         </div>
       </div>
     </section>
-
     <!-- Gallery Strip 02 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
@@ -1378,6 +1409,8 @@
               <span class="chip">Gulf Region</span>
             </div>
           </div>
+        </div>
+      </div>
     </section>
 
     <!-- Gallery Strip 03 -->
@@ -1549,15 +1582,23 @@
     <!-- Gallery Strip 05 -->
     <div class="gallery-strip" aria-label="Full photo gallery strip">
       <div class="gallery-track">
+        <img src="p1.jpeg" alt="Gallery Photo P1" class="gallery-photo" />
         <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
+        <img src="p2.jpeg" alt="Gallery Photo P2" class="gallery-photo" />
         <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
+        <img src="p3.jpeg" alt="Gallery Photo P3" class="gallery-photo" />
         <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
+        <img src="p4.jpeg" alt="Gallery Photo P4" class="gallery-photo" />
         <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
         <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
         <!-- Seamless loop duplicate -->
+        <img src="p1.jpeg" alt="Gallery Photo P1" class="gallery-photo" />
         <img src="extra4.jpeg" alt="Extra Photo 4" class="gallery-photo" />
+        <img src="p2.jpeg" alt="Gallery Photo P2" class="gallery-photo" />
         <img src="extra7.jpeg" alt="Extra Photo 7" class="gallery-photo" />
+        <img src="p3.jpeg" alt="Gallery Photo P3" class="gallery-photo" />
         <img src="extra9.jpeg" alt="Extra Photo 9" class="gallery-photo" />
+        <img src="p4.jpeg" alt="Gallery Photo P4" class="gallery-photo" />
         <img src="extra11.jpeg" alt="Extra Photo 11" class="gallery-photo" />
         <img src="extra12.jpeg" alt="Extra Photo 12" class="gallery-photo" />
       </div>
@@ -1606,11 +1647,30 @@
             </div>
 
             <div class="social-row">
-              <a class="social-pill" href="https://www.facebook.com/share/1AAgJNfhY2/" target="_blank" rel="noopener">Facebook Page &#8599;</a>
-              <a class="social-pill" href="https://www.facebook.com/share/1Ea9PrwEVE/" target="_blank" rel="noopener">Facebook Profile &#8599;</a>
-              <a class="social-pill" href="https://www.instagram.com/niluk_uswaththa?knvt=c2V4cWlrMjIydzU4" target="_blank" rel="noopener">Instagram &#8599;</a>
-              <a class="social-pill" href="https://www.threads.com/@niluk_uswaththa" target="_blank" rel="noopener">Threads &#8599;</a>
-              <a class="social-pill" href="https://youtube.com/@nilukuswaththa6752?si=euYkgKtorLicpLfC" target="_blank" rel="noopener">YouTube Channel &#8599;</a>
+              <a class="social-pill" href="https://www.facebook.com/share/1AAgJNfhY2/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.7v3.2h2.8V22h3z"/></svg>
+                Facebook Page &#8599;
+              </a>
+              <a class="social-pill" href="https://www.facebook.com/share/1Ea9PrwEVE/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.7v3.2h2.8V22h3z"/></svg>
+                Facebook Profile &#8599;
+              </a>
+              <a class="social-pill" href="https://www.instagram.com/niluk_uswaththa?knvt=c2V4cWlrMjIydzU4" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                Instagram &#8599;
+              </a>
+              <a class="social-pill" href="https://www.threads.com/@niluk_uswaththa" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12.2c0-4.2-2.7-7.2-6.8-7.2C7.8 5 5 8.1 5 12s2.8 7 7.2 7c2.9 0 5.1-1.3 6-3.3"/><path d="M15.3 11.7c0-1.7-1.1-2.8-2.9-2.8-1.8 0-3 1.1-3 2.7 0 1.6 1.1 2.6 2.8 2.6 1.6 0 2.7-.8 3.1-2.1l2.4 1.1"/></svg>
+                Threads &#8599;
+              </a>
+              <a class="social-pill" href="https://www.tiktok.com/@nilukuswaththa?_r=1&_t=ZS-9CdORW0vIzE" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.1-1.1V15a6.5 6.5 0 1 1-6.5-6.5c.3 0 .7 0 1 .1v3.3a3.2 3.2 0 1 0 2.2 3V2h3.3a4.8 4.8 0 0 0 3.1 4.7z"/></svg>
+                TikTok &#8599;
+              </a>
+              <a class="social-pill" href="https://youtube.com/@nilukuswaththa6752?si=euYkgKtorLicpLfC" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.9 2.9 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.9 2.9 0 0 0-2 2A30 30 0 0 0 2 12a30 30 0 0 0 .4 4.8 2.9 2.9 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.9 2.9 0 0 0 2-2A30 30 0 0 0 22 12a30 30 0 0 0-.4-4.8zM10 15.2V8.8l5.5 3.2L10 15.2z"/></svg>
+                YouTube Channel &#8599;
+              </a>
             </div>
           </div>
 
@@ -1656,6 +1716,7 @@
         <a href="https://www.facebook.com/share/1ATiZVi2gU/" target="_blank" rel="noopener">Facebook</a>
         <a href="https://www.instagram.com/niluk_uswaththa?knvt=c2V4cWlrMjIydzU4" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.threads.com/@niluk_uswaththa" target="_blank" rel="noopener">Threads</a>
+        <a href="https://www.tiktok.com/@nilukuswaththa?_r=1&_t=ZS-9CdORW0vIzE" target="_blank" rel="noopener">TikTok</a>
         <a href="https://youtube.com/@nilukuswaththa6752?si=euYkgKtorLicpLfC" target="_blank" rel="noopener">YouTube</a>
       </div>
       <p style="margin-top:0.85rem; font-size:0.82rem;" data-i18n="footer_sub">From the bass line to the spotlight — the journey continues.</p>
@@ -1793,6 +1854,13 @@
         prod3_t: "A Proud Musical Moment — Orchestra",
         prod3_m: "Bass Guitarist | Special Milestone",
         prod3_d: "Honoured to have performed with an orchestra as a bass guitarist alongside talented musicians — a special milestone spanning television, radio, studio recordings, and live stages.",
+        prod4_t: "Live Musician – Sri Lankan 70s Legends Concerts & Events",
+        prod4_m: "Role: Bass Guitarist | Live Backing Musician",
+        prod4_d: "Proud to have been part of live musical events featuring legendary Sri Lankan artists from the golden era of 70s music, contributing as a professional bass guitarist and live band musician.",
+        prod4_b1: "Performed as a backing musician for legendary Sri Lankan 70s artists.",
+        prod4_b2: "Provided live bass guitar accompaniment for iconic songs and performances.",
+        prod4_b3: "Collaborated with experienced artists and professional musicians.",
+        prod4_b4: "Contributed to delivering authentic live music experiences, celebrating the golden era of Sri Lankan music.",
         music_tag: "Original Music & Recording",
         music_title: "Studio Credits, Compositions & Live Sessions",
         music_desc: "Independent songwriting and vocals alongside professional studio bass recording credits.",
@@ -1987,6 +2055,13 @@
         prod3_t: "ආඩම්බර සංගීත මොහොතක් — Orchestra",
         prod3_m: "බේස් ගිටාර් වාදක | විශේෂ සන්ධිස්ථානය",
         prod3_d: "දක්ෂ සංගීතඥයින් සමඟ Orchestra එකක බේස් ගිටාර් වාදකයෙකු ලෙස රඟ දැක්වීමට ලැබීම — රූපවාහිනී, ගුවන්විදුලි, ස්ටුඩියෝ සහ වේදිකා ගමනේ විශේෂ සන්ධිස්ථානයකි.",
+        prod4_t: "Live Musician – Sri Lankan 70s Legends Concerts & Events",
+        prod4_m: "භූමිකාව: බේස් ගිටාර් වාදක | සජීවී සහාය වාදක",
+        prod4_d: "70 දශකයේ ශ්‍රී ලාංකික සංගීතයේ ස්වර්ණමය යුගයේ ප්‍රවීණ කලාකරුවන් සමඟ සජීවී ප්‍රසංගවල බේස් ගිටාර් වාදකයෙකු ලෙස දායක වීම.",
+        prod4_b1: "70 දශකයේ ප්‍රවීණ ශ්‍රී ලාංකික කලාකරුවන් සඳහා සහාය වාදකයෙකු ලෙස රඟ දැක්වීම.",
+        prod4_b2: "ප්‍රකට ගීත සහ ප්‍රසංග සඳහා සජීවී බේස් ගිටාර් සහාය ලබා දීම.",
+        prod4_b3: "පළපුරුදු කලාකරුවන් සහ වෘත්තීය සංගීතඥයින් සමඟ සහයෝගයෙන් කටයුතු කිරීම.",
+        prod4_b4: "ශ්‍රී ලාංකික සංගීතයේ ස්වර්ණමය යුගය සමරන සජීවී අත්දැකීම් ලබා දීමට දායක වීම.",
         music_tag: "මුල් ගීත සහ පටිගත කිරීම්",
         music_title: "ස්ටුඩියෝ දායකත්ව, නිර්මාණ සහ සජීවී සැසි",
         music_desc: "ස්වාධීන ගීත රචනා සහ ගායනය සමඟ වෘත්තීය ස්ටුඩියෝ බේස් පටිගත කිරීම්.",
@@ -2181,6 +2256,13 @@
         prod3_t: "لحظة موسيقية فخر — أوركسترا",
         prod3_m: "عازف باس | محطة مميزة",
         prod3_d: "شرف كبير بالمشاركة كعازف باس مع أوركسترا إلى جانب موسيقيين موهوبين — محطة مميزة تمتد عبر التلفزيون والإذاعة والاستوديو والمسرح.",
+        prod4_t: "Live Musician – Sri Lankan 70s Legends Concerts & Events",
+        prod4_m: "الدور: عازف باس | عازف مرافقة مباشر",
+        prod4_d: "مشاركة فخر في حفلات موسيقية حية تضم رموز الموسيقى السريلانكية في السبعينيات كعازف باس محترف.",
+        prod4_b1: "الأداء كعازف مرافقة لرموز الموسيقى السريلانكية في السبعينيات.",
+        prod4_b2: "تقديم مرافقة حية بغيتار الباس للأغاني والعروض الشهيرة.",
+        prod4_b3: "التعاون مع فنانين وموسيقيين محترفين ذوي خبرة.",
+        prod4_b4: "المساهمة في تقديم تجارب موسيقية حية أصيلة تحتفي بعصر السبعينيات.",
         music_tag: "موسيقى أصلية وتسجيلات",
         music_title: "أعمال الاستوديو والمؤلفات والجلسات الحية",
         music_desc: "كتابة وغناء مستقل إلى جانب تسجيلات باس احترافية.",
